@@ -25,7 +25,7 @@ from pathlib import Path
 HERE = Path(__file__).parent
 CONFIG = tomllib.loads((HERE / "config.toml").read_text(encoding="utf-8"))
 STATE_FILE = HERE / "state.json"  # our memory between runs
-MENU_FILE = HERE / "MENU.md"      # everything BookMyShow offers right now
+MENU_FILE = HERE / "MENU.md"      # everything BookMyShow has offered
 
 SITE = "https://in.bookmyshow.com"
 API = SITE + "/api/movies-data/v4/showtimes-by-event/primary-dynamic"
@@ -34,12 +34,13 @@ CITIES = {"hyderabad": ("HYD", "17.385", "78.487", "tep")}
 # BookMyShow describes how full a show is with a number. These are the meanings.
 STATUS = {"0": "sold out", "1": "almost full", "2": "filling fast", "3": "available"}
 INDIA_TIME = timezone(timedelta(hours=5, minutes=30))
-# Seconds to wait between questions. Asking once a second made BookMyShow reply
-# "429 Too Many Requests" on the 21st question, so it seems to allow about
-# 20 a minute. Four seconds apart keeps us comfortably under that.
-PAUSE = 4
-# Questions BookMyShow would not answer this run. They get asked again next run.
-SKIPPED = []
+
+# BookMyShow answers 20 questions from one computer, then replies "429 Too Many
+# Requests" for several minutes, however slowly they are asked. So each run asks
+# at most this many, and the next run carries on with whatever has waited longest.
+BUDGET = 18
+PAUSE = 2      # seconds between questions, to be polite
+PROBLEMS = []  # what went wrong while asking during this run, if anything
 
 
 # ══════════════════════════════════════════════════════════════
@@ -50,12 +51,8 @@ def ask(event_code, date):
     """One question to BookMyShow: which shows does this film have on this date?
 
     event_code is the film+format code (ET…), date looks like 20261219.
-    Returns None if BookMyShow will not answer; the caller then skips that piece.
+    Returns None if BookMyShow will not answer.
     """
-    if SKIPPED:
-        # BookMyShow already refused us once this run. Stop bothering it until next run.
-        SKIPPED.append((event_code, date))
-        return None
     city = CONFIG["city"]
     region, lat, lon, geohash = CITIES[city]
     question = urllib.parse.urlencode({
@@ -84,7 +81,6 @@ def ask(event_code, date):
     }
     request = urllib.request.Request(f"{API}?{question}", headers=headers)
     for attempt in (1, 2, 3):
-        wait = 10
         try:
             with urllib.request.urlopen(request, timeout=25) as reply:
                 answer = json.load(reply)["data"]
@@ -92,16 +88,17 @@ def ask(event_code, date):
             time.sleep(PAUSE)
             return answer
         except urllib.error.HTTPError as problem:
-            print(f"  attempt {attempt} failed for {event_code} on {date}: {problem}", flush=True)
+            print(f"  {event_code} for {date}: {problem}", flush=True)
             if problem.code == 429:
-                # "Too many requests." Wait as long as BookMyShow asks, or a minute.
-                asked_for = problem.headers.get("Retry-After", "")
-                wait = min(int(asked_for), 120) if asked_for.isdigit() else 60
+                # "Too many requests." Waiting a few seconds does not help, so stop for this run.
+                print(f"  BookMyShow asks us to wait {problem.headers.get('Retry-After', '?')} seconds.")
+                PROBLEMS.append("too many requests")
+                return None
         except (urllib.error.URLError, TimeoutError, ValueError, KeyError) as problem:
-            print(f"  attempt {attempt} failed for {event_code} on {date}: {problem}", flush=True)
+            print(f"  {event_code} for {date}: {problem}", flush=True)
         if attempt < 3:
-            time.sleep(wait)
-    SKIPPED.append((event_code, date))
+            time.sleep(10)
+    PROBLEMS.append("no answer")
     return None
 
 
@@ -129,7 +126,7 @@ def read_dates(answer):
     return []
 
 
-def read_shows(answer, movie, language, kind, event_code, web_name):
+def read_shows(answer, question, event_code):
     """Turn BookMyShow's deeply nested answer into a flat, simple list of shows."""
     shows = []
     for widget in answer.get("showtimeWidgets", []):
@@ -150,9 +147,9 @@ def read_shows(answer, movie, language, kind, event_code, web_name):
                     shows.append({
                         "id": "|".join([event_code, venue.get("venueCode", ""), date,
                                         info.get("sessionId", clock)]),
-                        "movie": movie["name"],
-                        "language": language,
-                        "type": kind,
+                        "movie": question["movie"],
+                        "language": question["language"],
+                        "type": question["type"],
                         "theatre": venue.get("venueName", ""),
                         "screen": chip.get("screenAttr") or "",
                         "date": f"{date[:4]}-{date[4:6]}-{date[6:]}",
@@ -162,40 +159,94 @@ def read_shows(answer, movie, language, kind, event_code, web_name):
                                    "price": float(seat.get("curPrice") or 0),
                                    "status": STATUS.get(seat.get("availStatus"), "unknown")}
                                   for seat in info.get("categories", [])],
-                        "link": f"{SITE}/movies/{CONFIG['city']}/{web_name}/buytickets/{event_code}/{date}",
+                        "link": f"{SITE}/movies/{CONFIG['city']}/{question['web_name']}"
+                                f"/buytickets/{event_code}/{date}",
                     })
     return shows
 
 
-def collect(movie):
-    """Ask about every language, type and date we care about. Returns every show found."""
-    first = CONFIG["from_date"].replace("-", "")
-    last = CONFIG.get("to_date", "").replace("-", "") or "99999999"
-    plain_name = re.sub(r"[^a-z0-9]+", "-", movie["name"].lower()).strip("-")
+def collect(questions):
+    """Ask up to BUDGET questions, taking turns so every question gets asked in the end.
 
-    start = ask(movie["code"], first)
-    if start is None:
-        return []
-    formats = read_formats(start) or [("", "2D", movie["code"], plain_name)]
-    shows = []
-    for language, kind, event_code, web_name in formats:
-        if language and CONFIG.get("languages") and language not in CONFIG["languages"]:
+    `questions` is kept in memory between runs. Each entry is one film + format + day
+    we know about. Formats and days that turn up in the answers are added, so the
+    list grows by itself as BookMyShow opens more.
+
+    Returns (every show found in this run's answers, how many questions were answered).
+    """
+    today = datetime.now(INDIA_TIME).strftime("%Y%m%d")
+    first = max(CONFIG["from_date"].replace("-", ""), today)  # never ask about days gone by
+    last = CONFIG.get("to_date", "").replace("-", "") or "99999999"
+    movies = {movie["name"]: movie for movie in CONFIG["movies"] if movie.get("watch", True)}
+    languages = CONFIG.get("languages") or []
+
+    # Drop questions that no longer apply: a film switched off, or a day outside the range.
+    for key in list(questions):
+        if questions[key]["movie"] not in movies or not first <= key.split("|")[1] <= last:
+            del questions[key]
+    # Every film needs one question to start from. Its answer reveals the others.
+    for movie in movies.values():
+        plain_name = re.sub(r"[^a-z0-9]+", "-", movie["name"].lower()).strip("-")
+        questions.setdefault(f"{movie['code']}|{first}", {
+            "movie": movie["name"], "language": "", "type": "2D", "web_name": plain_name})
+
+    # Take turns. The questions sit in a fixed order, and each run starts where the
+    # previous run stopped, going round and round. GitHub numbers its runs 1, 2, 3 …,
+    # which tells us whose turn it is without having to save anything.
+    order = sorted(questions)
+    turn = int(os.environ.get("GITHUB_RUN_NUMBER") or time.time() // 300)
+    start = (turn * BUDGET) % len(order) if order else 0
+    queue = order[start:] + order[:start]
+
+    shows, answered, done = [], 0, set()
+    while queue and answered < BUDGET:
+        key = queue.pop(0)
+        if key in done or key not in questions:
             continue
-        answer = start if event_code == movie["code"] else ask(event_code, first)
+        event_code, date = key.split("|")
+        answer = ask(event_code, date)
         if answer is None:
-            continue
-        for date in read_dates(answer):
-            if not first <= date <= last:
+            break
+        answered += 1
+        done.add(key)
+        question = questions[key]
+        discovered = []
+
+        # Learn which formats exist. Each format has its own code, so its own questions.
+        for language, kind, code, web_name in read_formats(answer):
+            wanted = not languages or not language or language in languages
+            for other in [k for k in questions if k.startswith(code + "|")]:
+                if wanted:
+                    questions[other].update(language=language, type=kind, web_name=web_name)
+                else:
+                    del questions[other]
+            if wanted and f"{code}|{first}" not in questions:
+                questions[f"{code}|{first}"] = {"movie": question["movie"], "language": language,
+                                                "type": kind, "web_name": web_name}
+                discovered.append(f"{code}|{first}")
+        if key not in questions:
+            continue  # this format turned out to be in a language we are not watching
+
+        # Learn which days this format has opened.
+        open_days = [day for day in read_dates(answer) if first <= day <= last]
+        for day in open_days:
+            if f"{event_code}|{day}" not in questions:
+                questions[f"{event_code}|{day}"] = dict(question)
+                discovered.append(f"{event_code}|{day}")
+        # A format or day we have never seen before is the most interesting thing
+        # there is (it may be a new screen opening), so ask about it straight away.
+        queue = discovered + queue
+
+        # When the day we asked about has no shows, BookMyShow answers about another day.
+        answered_day = answer.get("additionalData", {}).get("dateCode", "")
+        if answered_day != date:
+            if date not in open_days:
+                del questions[key]
+            if f"{event_code}|{answered_day}" not in questions:
                 continue
-            if answer["additionalData"].get("dateCode") != date:
-                fresh = ask(event_code, date)
-                if fresh is None:
-                    continue
-                answer = fresh
-            # BookMyShow sometimes answers about a different day than we asked. Skip those.
-            if answer["additionalData"].get("dateCode") == date:
-                shows += read_shows(answer, movie, language, kind, event_code, web_name or plain_name)
-    return shows
+            done.add(f"{event_code}|{answered_day}")  # this answer counts for that day instead
+        shows += read_shows(answer, question, event_code)
+    return shows, answered
 
 
 # ══════════════════════════════════════════════════════════════
@@ -233,11 +284,21 @@ def pick_rule(show):
 # 3. COMPARE
 # ══════════════════════════════════════════════════════════════
 
-def compare(watched, memory):
+def load_memory():
+    """Read state.json: the shows we have seen, the questions we ask, and the menu."""
+    memory = json.loads(STATE_FILE.read_text(encoding="utf-8")) if STATE_FILE.exists() else {}
+    if memory and "shows" not in memory:
+        memory = {"shows": memory}  # the first version of this file held only the shows
+    for part in ("shows", "questions", "menu"):
+        memory.setdefault(part, {})
+    return memory
+
+
+def compare(watched, remembered):
     """What is bookable now that was not bookable last time we looked?"""
     news = []
     for show in watched:
-        last_time = memory.get(show["id"])
+        last_time = remembered.get(show["id"])
         if show["open"] and last_time is None:
             news.append(("NEW SHOW", show))
         elif show["open"] and not last_time["open"]:
@@ -333,32 +394,39 @@ def tell(news):
     print(f"\nSent {len(news)} thing(s) to Discord in {len(messages)} message(s).")
 
 
-def write_menu(all_shows):
-    """Write MENU.md: every option BookMyShow has right now, for filling in config.toml."""
-    lines = ["# Menu: what BookMyShow has right now", "",
+def update_menu(menu, shows):
+    """Add what this run saw to the menu we keep in memory, and drop days that have passed."""
+    today = datetime.now(INDIA_TIME).strftime("%Y-%m-%d")
+    for show in shows:
+        key = " | ".join([show["movie"], show["theatre"], show["type"], show["screen"] or "(no label)"])
+        row = menu.setdefault(key, {"seats": [], "dates": []})
+        row["seats"] = sorted(set(row["seats"]) | {f"{seat['name']} ₹{seat['price']:.0f}" for seat in show["seats"]})
+        row["dates"] = sorted(set(row["dates"]) | {show["date"]})
+    for key in list(menu):
+        menu[key]["dates"] = [date for date in menu[key]["dates"] if date >= today]
+        if not menu[key]["dates"]:
+            del menu[key]
+
+
+def write_menu(menu):
+    """Write MENU.md: every option BookMyShow has offered, for filling in config.toml."""
+    rows = [key.split(" | ") + [value] for key, value in sorted(menu.items())]
+    lines = ["# Menu: what BookMyShow has on offer", "",
              f"{CONFIG['city'].title()}, from {CONFIG['from_date']}. Rewritten whenever something changes.", "",
              "Anything in this file can be typed into a rule in `config.toml`.", "",
              "## Movies", ""]
     lines += [f"- {movie['name']} (`{movie['code']}`): {'watching' if movie.get('watch', True) else 'not watching'}"
               for movie in CONFIG["movies"]]
     lines += ["", "## Dates open", "",
-              ", ".join(nice_date(d) for d in sorted({s["date"] for s in all_shows})) or "none yet", "",
+              ", ".join(nice_date(d) for d in sorted({d for row in rows for d in row[4]["dates"]})) or "none yet", "",
               "## Types (formats)", "",
-              ", ".join(sorted({s["type"] for s in all_shows})) or "none yet", "",
+              ", ".join(sorted({row[2] for row in rows})) or "none yet", "",
               "## Theatres and screens", "",
-              "| Movie | Theatre | Type | Screen | Seat classes | Dates | Shows |",
-              "|---|---|---|---|---|---|---|"]
-    groups = {}
-    for show in all_shows:
-        key = (show["movie"], show["theatre"], show["type"], show["screen"] or "(no label)")
-        group = groups.setdefault(key, {"seats": set(), "dates": set(), "count": 0})
-        group["seats"] |= {f"{seat['name']} ₹{seat['price']:.0f}" for seat in show["seats"]}
-        group["dates"].add(show["date"])
-        group["count"] += 1
-    for (movie, theatre, kind, screen), group in sorted(groups.items()):
-        dates = ", ".join(nice_date(d) for d in sorted(group["dates"]))
-        lines.append(f"| {movie} | {theatre} | {kind} | {screen} | "
-                     f"{', '.join(sorted(group['seats']))} | {dates} | {group['count']} |")
+              "| Movie | Theatre | Type | Screen | Seat classes | Dates |",
+              "|---|---|---|---|---|---|"]
+    for movie, theatre, kind, screen, value in rows:
+        dates = ", ".join(nice_date(d) for d in value["dates"])
+        lines.append(f"| {movie} | {theatre} | {kind} | {screen} | {', '.join(value['seats'])} | {dates} |")
     MENU_FILE.write_text("\n".join(lines) + "\n", encoding="utf-8")
 
 
@@ -367,21 +435,22 @@ def write_menu(all_shows):
 # ══════════════════════════════════════════════════════════════
 
 def main():
+    memory = load_memory()
+
     # 1. ASK
-    all_shows = []
-    for movie in CONFIG["movies"]:
-        if movie.get("watch", True):
-            print(f"Asking BookMyShow about {movie['name']} …", flush=True)
-            all_shows += collect(movie)
-    if SKIPPED and not all_shows:
-        raise SystemExit("BookMyShow answered none of our questions. Memory left untouched.")
-    if SKIPPED:
-        # Carry on with what we did learn. A skipped piece can never cause a false alert:
-        # we only announce shows we actually saw, and memory keeps everything it knew.
-        print(f"::warning::BookMyShow did not answer {len(SKIPPED)} question(s) this run. "
-              "They will be asked again next run.")
-    else:
-        write_menu(all_shows)  # only rewrite the menu from a complete picture
+    print("Asking BookMyShow …", flush=True)
+    all_shows, answered = collect(memory["questions"])
+    print(f"Got {answered} answer(s) out of the {len(memory['questions'])} questions we know. "
+          "The next run carries on from where this one stopped.")
+    if "too many requests" in PROBLEMS:
+        # Not a failure: we simply carry on next run. A skipped question can never cause a
+        # false alert, because we only announce shows we actually saw.
+        print("::warning::BookMyShow said 'too many requests' after "
+              f"{answered} question(s). Carrying on next run.")
+    elif PROBLEMS and not answered:
+        raise SystemExit("BookMyShow did not answer at all. Memory left untouched.")
+    update_menu(memory["menu"], all_shows)
+    write_menu(memory["menu"])
 
     # 2. FILTER
     watched = []
@@ -391,13 +460,12 @@ def main():
             show["rule"], seats = picked
             show["open"] = [seat for seat in seats if seat["status"] != "sold out"]
             watched.append(show)
-    print(f"\nBookMyShow lists {len(all_shows)} shows. Your rules want {len(watched)} of them:")
+    print(f"\nThose answers list {len(all_shows)} shows. Your rules want {len(watched)} of them:")
     for show in sorted(watched, key=lambda s: (s["rule"], s["date"], s["time24"])):
         print(f"  {'OPEN' if show['open'] else 'full'}  [{show['rule']}] {describe(show)}")
 
     # 3. COMPARE
-    memory = json.loads(STATE_FILE.read_text(encoding="utf-8")) if STATE_FILE.exists() else {}
-    news = compare(watched, memory)
+    news = compare(watched, memory["shows"])
 
     # 4. TELL
     tell(news)
@@ -405,7 +473,7 @@ def main():
     # Remember what we saw, for next time. Shows are never forgotten, so one that
     # briefly disappears and returns is not announced twice.
     for show in watched:
-        memory[show["id"]] = {"what": f"[{show['rule']}] {name_of(show)}", "open": bool(show["open"])}
+        memory["shows"][show["id"]] = {"what": f"[{show['rule']}] {name_of(show)}", "open": bool(show["open"])}
     STATE_FILE.write_text(json.dumps(memory, indent=1, ensure_ascii=False, sort_keys=True) + "\n",
                           encoding="utf-8")
     print(f"Checked at {datetime.now(INDIA_TIME).strftime('%d %b %Y, %I:%M %p')} India time.")

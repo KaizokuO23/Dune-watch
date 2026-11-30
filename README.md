@@ -58,4 +58,9 @@ Without a `DISCORD_WEBHOOK` it prints the messages instead of sending them.
 ## Good to know
 
 This uses BookMyShow's website data feed unofficially, so it can stop working whenever they
-change something. It asks gently (one question every four seconds, about two minutes per check).
+change something.
+
+BookMyShow answers about 20 questions from one computer and then refuses for a while. One
+question covers one film, in one format, on one day. So each run asks at most 18, and the
+next run carries on where the last one stopped. With the timer at every 5 minutes, every
+theatre and day gets checked about every 10.
