@@ -1,0 +1,46 @@
+# The timer. GitHub lends a fresh computer, runs watch.py on it, then throws it away.
+name: Watch tickets
+
+on:
+  # The "Run workflow" button on the Actions tab.
+  workflow_dispatch:
+
+  # The automatic timer. It is switched OFF while these two lines start with "#".
+  # To switch it on, delete the "# " in front of both lines (keep the spaces before them).
+  # schedule:
+  #   - cron: "*/10 * * * *"   # every 10 minutes (GitHub sometimes runs a few minutes late)
+
+# Allow this job to save its memory back into the repository.
+permissions:
+  contents: write
+
+# Never run two checks at the same time.
+concurrency:
+  group: watch
+  cancel-in-progress: false
+
+jobs:
+  watch:
+    runs-on: ubuntu-latest
+    timeout-minutes: 15
+    steps:
+      - name: Get the project files
+        uses: actions/checkout@v4
+
+      - name: Install Python
+        uses: actions/setup-python@v5
+        with:
+          python-version: "3.13"
+
+      - name: Check BookMyShow and tell Discord
+        env:
+          # The secret link, read from the repo's settings. It never appears in the code or logs.
+          DISCORD_WEBHOOK: ${{ secrets.DISCORD_WEBHOOK }}
+        run: python watch.py
+
+      - name: Save memory for next time
+        run: |
+          git config user.name "dune-watch"
+          git config user.email "dune-watch@users.noreply.github.com"
+          git add state.json MENU.md
+          git diff --cached --quiet || (git commit -m "Remember what was seen" && git pull --rebase && git push)

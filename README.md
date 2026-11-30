@@ -1,0 +1,61 @@
+# dune-watch
+
+Watches BookMyShow for *Dune: Part Three* and *Avengers: Doomsday* tickets in Hyderabad and
+posts to Discord when seats appear at the theatres we care about.
+
+It only sends alerts. Booking is done by a person, on BookMyShow.
+
+## How it works
+
+Every run, `watch.py` does four things:
+
+1. **Ask** BookMyShow which shows exist, for every format and date.
+2. **Filter** down to the shows the rules in `config.toml` want.
+3. **Compare** with what it saw last time (`state.json`).
+4. **Tell** Discord about anything newly bookable: a new show, or a sold-out show with seats again.
+
+GitHub Actions runs it on a timer (`.github/workflows/watch.yml`).
+
+## The files
+
+| File | What it is |
+|---|---|
+| `config.toml` | What to watch: dates, movies, theatres, formats, screens, seats. The only file to edit. |
+| `watch.py` | The checker. |
+| `MENU.md` | Written by the checker: everything BookMyShow currently offers. Use it to fill in `config.toml`. |
+| `state.json` | Written by the checker: its memory between runs. |
+| `.github/workflows/watch.yml` | The timer. |
+
+## Changing what is watched
+
+Edit `config.toml`. Each `[[rule]]` is one thing to hear about, for example:
+
+```toml
+[[rule]]
+label   = "Prasads PCX, evening only"
+theatre = "Prasads"
+screen  = "PCX"
+after   = "17:00"
+```
+
+## Setup
+
+1. In Discord: channel settings → Integrations → Webhooks → New Webhook → Copy Webhook URL.
+2. In this repo: Settings → Secrets and variables → Actions → New repository secret,
+   named `DISCORD_WEBHOOK`, with that URL as the value.
+3. Actions tab → Watch tickets → Run workflow.
+
+## Running it on your own computer
+
+Needs Python 3.11 or newer and nothing else.
+
+```bash
+python watch.py
+```
+
+Without a `DISCORD_WEBHOOK` it prints the messages instead of sending them.
+
+## Good to know
+
+This uses BookMyShow's website data feed unofficially, so it can stop working whenever they
+change something. It asks gently (one question a second, every ten minutes).

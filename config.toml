@@ -1,0 +1,72 @@
+# ══════════════════════════════════════════════════════════════
+#  dune-watch — WHAT TO WATCH FOR
+#  This is the only file you ever need to edit.
+#  MENU.md (written on every run) lists everything BookMyShow
+#  currently offers, so you know what you can type in here.
+# ══════════════════════════════════════════════════════════════
+
+city = "hyderabad"
+
+# ── DATES ─────────────────────────────────────────────────────
+# Watch from this day onwards. Leave to_date empty for "no end".
+from_date = "2026-12-19"
+to_date   = ""
+
+# ── WHO TO PING ───────────────────────────────────────────────
+# Put at the start of every Discord message so phones buzz.
+# "@everyone" pings the whole server. "" means no ping.
+ping = "@everyone"
+
+# ── LANGUAGES ─────────────────────────────────────────────────
+# Spelled the way BookMyShow spells them. Empty list = every language.
+languages = ["English"]
+
+# ── MOVIES ────────────────────────────────────────────────────
+# Flip watch to true / false. The code is the ET… part of the
+# film's BookMyShow web address.
+[[movies]]
+name  = "Dune: Part Three"
+code  = "ET00491771"
+watch = true
+
+[[movies]]
+name  = "Avengers: Doomsday"
+code  = "ET00439706"
+watch = true
+
+# ── RULES ─────────────────────────────────────────────────────
+# Each [[rule]] is one thing you want to hear about.
+# A show counts when it passes EVERY line in a rule.
+# A show is checked against the rules top to bottom; first match wins.
+#
+# Lines you can use (only `label` is required):
+#   movie     = "Dune"          film name contains this
+#   theatre   = "Prasads"       theatre name contains this
+#                               (["AMB", "RTC"] means it contains both)
+#   type      = "Barco"         format: 2D, 4DX, EPIQ, HDR By Barco, IMAX …
+#   screen    = "PCX"           screen label on the showtime: PCX Screen, PXL …
+#   seat      = "Recliner"      only count this seat class
+#   max_price = 400             only count seats at or under this price
+#   after     = "17:00"         show starts at or after this (24-hour clock)
+#   before    = "23:00"         show starts at or before this
+
+[[rule]]
+label   = "Prasads PCX"
+theatre = "Prasads"
+screen  = "PCX"
+
+[[rule]]
+label = "Barco"
+type  = "Barco"
+
+[[rule]]
+label   = "Allu Cinemas"
+theatre = "Allu"
+
+[[rule]]
+label   = "AMB RTC X Roads"
+theatre = ["AMB", "RTC"]
+
+[[rule]]
+label = "IMAX in Hyderabad"
+type  = "IMAX"
