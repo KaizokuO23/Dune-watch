@@ -50,14 +50,16 @@ watch = true
 #   after     = "17:00"         show starts at or after this (24-hour clock)
 #   before    = "23:00"         show starts at or before this
 
-[[rule]]
-label   = "Prasads PCX"
-theatre = "Prasads"
-screen  = "PCX"
+
+# Every screen at these theatres, whatever the format.
 
 [[rule]]
-label = "Barco"
-type  = "Barco"
+label   = "Prasads"
+theatre = "Prasads"
+
+[[rule]]
+label   = "AMB Gachibowli"
+theatre = ["AMB", "Gachibowli"]
 
 [[rule]]
 label   = "Allu Cinemas"
@@ -67,6 +69,8 @@ theatre = "Allu"
 label   = "AMB RTC X Roads"
 theatre = ["AMB", "RTC"]
 
+# Safety net: the RTC X Roads IMAX has not opened yet, so its exact name on
+# BookMyShow is unknown. Any IMAX show appearing in Hyderabad will be that screen.
 [[rule]]
 label = "IMAX in Hyderabad"
 type  = "IMAX"
