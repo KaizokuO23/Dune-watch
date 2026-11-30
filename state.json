@@ -1,106 +1,760 @@
 {
- "ET00439706|PRHN|20261219|259350": {
-  "open": true,
-  "what": "[Prasads] Avengers: Doomsday · Prasads Multiplex: Hyderabad · Sat 19 Dec 08:00 AM · 2D"
+ "menu": {
+  "Avengers: Doomsday | AAA Cinemas: Ameerpet | MS - Infinity Vision | LASER DOLBY ATMOS": {
+   "dates": [
+    "2026-12-19",
+    "2026-12-20"
+   ],
+   "seats": [
+    "GOLD ₹295",
+    "LOUNGERS ₹295",
+    "RECLINER ₹350"
+   ]
+  },
+  "Avengers: Doomsday | ALLU Cinemas: Kokapet | MS-Infinity Vsn 3d | LASER 4K ATMOS": {
+   "dates": [
+    "2026-12-19",
+    "2026-12-20",
+    "2026-12-21",
+    "2026-12-22",
+    "2026-12-23"
+   ],
+   "seats": [
+    "3D GOLD ₹335",
+    "3D PLATINUM ₹390"
+   ]
+  },
+  "Avengers: Doomsday | AMB Cinemas: Gachibowli | MS - Infinity Vision | BARCO FLAGSHIP LASER DOLBY ATMOS": {
+   "dates": [
+    "2026-12-19",
+    "2026-12-20"
+   ],
+   "seats": [
+    "GOLD ₹295",
+    "LOUNGERS ₹295",
+    "PLATINUM ₹350"
+   ]
+  },
+  "Avengers: Doomsday | AMB Cinemas: Gachibowli | MS - Infinity Vision | HDR BY BARCO": {
+   "dates": [
+    "2026-12-19",
+    "2026-12-20"
+   ],
+   "seats": [
+    "GOLD ₹295",
+    "LOUNGERS ₹295",
+    "PLATINUM ₹350"
+   ]
+  },
+  "Avengers: Doomsday | ART CINEMAS: Vanasthalipuram | MS-Infinity Vsn 3d | EPIQ": {
+   "dates": [
+    "2026-12-19",
+    "2026-12-20"
+   ],
+   "seats": [
+    "3D GOLD ₹345",
+    "3D LOUNGERS ₹345",
+    "3D RECLINERS ₹400"
+   ]
+  },
+  "Avengers: Doomsday | Aparna Cinemas: Nallagandla | 2D | INFINITY VISION DOLBY ATMOS": {
+   "dates": [
+    "2026-12-19",
+    "2026-12-20"
+   ],
+   "seats": [
+    "EXECUTIVE ₹295",
+    "GOLD ₹350",
+    "LOUNGES ₹295"
+   ]
+  },
+  "Avengers: Doomsday | Aparna Cinemas: Shamshabad | 2D | Infinity Vision Dolby Atmos": {
+   "dates": [
+    "2026-12-19",
+    "2026-12-20"
+   ],
+   "seats": [
+    "CLASSIC ₹295",
+    "GOLD ₹350",
+    "LOUNGES ₹295"
+   ]
+  },
+  "Avengers: Doomsday | Cinepolis: DSL Virtue Mall Uppal, Hyderabad | MS-Infinity Vsn 3d | (no label)": {
+   "dates": [
+    "2026-12-19",
+    "2026-12-20"
+   ],
+   "seats": [
+    "EXECUTIVE ₹345",
+    "NORMAL ₹345",
+    "VIP ₹400"
+   ]
+  },
+  "Avengers: Doomsday | Cinepolis: Lulu Mall, Hyderabad | MS-Infinity Vsn 3d | 2K LASER DOLBY 7.1": {
+   "dates": [
+    "2026-12-19",
+    "2026-12-20"
+   ],
+   "seats": [
+    "NORMAL ₹345",
+    "VIP ₹400"
+   ]
+  },
+  "Avengers: Doomsday | Cinepolis: Mantra Mall, Attapur | MS-Infinity Vsn 3d | (no label)": {
+   "dates": [
+    "2026-12-19",
+    "2026-12-20"
+   ],
+   "seats": [
+    "NORMAL ₹345",
+    "VIP ₹404"
+   ]
+  },
+  "Avengers: Doomsday | Cinepolis: TNR North City, Suchitra, Hyderabad | MS-Infinity Vsn 3d | (no label)": {
+   "dates": [
+    "2026-12-19",
+    "2026-12-20"
+   ],
+   "seats": [
+    "EXECUTIVE ₹345",
+    "VIP ₹400"
+   ]
+  },
+  "Avengers: Doomsday | Cinepolis: TNR North City, Suchitra, Hyderabad | MS-Infinity Vsn 3d | MACRO XE": {
+   "dates": [
+    "2026-12-19",
+    "2026-12-20"
+   ],
+   "seats": [
+    "EXECUTIVE ₹345"
+   ]
+  },
+  "Avengers: Doomsday | Cineverse Multiplex: Uppal | MS - Infinity Vision | 4K RGB LASER LARGE SCREEN DOLBY 7.1": {
+   "dates": [
+    "2026-12-19",
+    "2026-12-20"
+   ],
+   "seats": [
+    "GOLD ₹295",
+    "PLATINUM SOFA ₹354"
+   ]
+  },
+  "Avengers: Doomsday | Cineverse Multiplex: Uppal | MS-Infinity Vsn 3d | 4K RGB LASER LARGE SCREEN DOLBY ATMOS": {
+   "dates": [
+    "2026-12-19",
+    "2026-12-20"
+   ],
+   "seats": [
+    "3D GOLD ₹345",
+    "3D PLATINUM SOFA ₹404"
+   ]
+  },
+  "Avengers: Doomsday | INOX: Ashoka One, 4K LASER Dolby ATMOS: Kukatpally | MS-Infinity Vsn 3d | (no label)": {
+   "dates": [
+    "2026-12-19",
+    "2026-12-20"
+   ],
+   "seats": [
+    "EXECUTIVE ₹345",
+    "ROYALE ₹404"
+   ]
+  },
+  "Avengers: Doomsday | Miraj Cinemas: CineTown, Miyapur | MS-Infinity Vsn 3d | (no label)": {
+   "dates": [
+    "2026-12-19",
+    "2026-12-20"
+   ],
+   "seats": [
+    "3D EXECUTIVE ₹225",
+    "3D EXECUTIVEP ₹225",
+    "3D GOLD ₹285"
+   ]
+  },
+  "Avengers: Doomsday | Miraj Cinemas: Geeta, Chandanagar | MS-Infinity Vsn 3d | (no label)": {
+   "dates": [
+    "2026-12-19",
+    "2026-12-20"
+   ],
+   "seats": [
+    "3D EXECUTIVE ₹345"
+   ]
+  },
+  "Avengers: Doomsday | Miraj Cinemas: Raghavendra, Malkajgiri | MS-Infinity Vsn 3d | (no label)": {
+   "dates": [
+    "2026-12-19",
+    "2026-12-20"
+   ],
+   "seats": [
+    "3D EXECUTIVE ₹225",
+    "3D EXECUTIVEP ₹225",
+    "3D GOLD ₹285"
+   ]
+  },
+  "Avengers: Doomsday | Miraj Cinemas: Shalini Shivani, Kothapet | MS-Infinity Vsn 3d | (no label)": {
+   "dates": [
+    "2026-12-19",
+    "2026-12-20"
+   ],
+   "seats": [
+    "3D EXECUTIVE ₹345",
+    "3D GOLD ₹400"
+   ]
+  },
+  "Avengers: Doomsday | MovieMax: AMR, ECIL Secunderabad | MS-Infinity Vsn 3d | LASER & 7.1": {
+   "dates": [
+    "2026-12-19",
+    "2026-12-20"
+   ],
+   "seats": [
+    "3D CLASSIC ₹345",
+    "3D PRIME ₹345",
+    "3D RECLINER ₹404"
+   ]
+  },
+  "Avengers: Doomsday | PVR Lakeshore PXL 4K Laser ATMOS DTS-X Y Junction | MS-Infinity Vsn 3d | PXL": {
+   "dates": [
+    "2026-12-19",
+    "2026-12-20"
+   ],
+   "seats": [
+    "CLASSIC ROWS ₹359",
+    "LOUNGER ROWS ₹418",
+    "PRIME ROWS ₹359",
+    "RECLINER ROWS ₹418"
+   ]
+  },
+  "Avengers: Doomsday | PVR Superplex Inorbit: LUXE, PXL, 4DX: Cyberabad | MS - Inf Vsn 4DX 3D | 4DX": {
+   "dates": [
+    "2026-12-19",
+    "2026-12-20"
+   ],
+   "seats": [
+    "CLASSIC ROWS ₹656"
+   ]
+  },
+  "Avengers: Doomsday | PVR Superplex Inorbit: LUXE, PXL, 4DX: Cyberabad | MS-Infinity Vsn 3d | PXL": {
+   "dates": [
+    "2026-12-19",
+    "2026-12-20"
+   ],
+   "seats": [
+    "LOUNGERS ROWS ₹538",
+    "PRIME ROWS ₹538",
+    "RECLINER ROWS ₹774"
+   ]
+  },
+  "Avengers: Doomsday | PVR: Atrium Gachibowli, Hyderabad | MS-Infinity Vsn 3d | ATMOS": {
+   "dates": [
+    "2026-12-19",
+    "2026-12-20"
+   ],
+   "seats": [
+    "CLASSIC ₹345",
+    "RECLINER ₹404"
+   ]
+  },
+  "Avengers: Doomsday | PVR: Irrum Manzil, Hyderabad | MS - Inf Vsn 4DX 3D | 4DX": {
+   "dates": [
+    "2026-12-19",
+    "2026-12-20"
+   ],
+   "seats": [
+    "4DX ₹479"
+   ]
+  },
+  "Avengers: Doomsday | PVR: Irrum Manzil, Hyderabad | MS - Infinity Vision | (no label)": {
+   "dates": [
+    "2026-12-19",
+    "2026-12-20"
+   ],
+   "seats": [
+    "CLASSIC ₹295",
+    "RECLINER ₹354"
+   ]
+  },
+  "Avengers: Doomsday | PVR: Next Galleria Mall, Panjagutta | MS-Infinity Vsn 3d | ATMOS": {
+   "dates": [
+    "2026-12-19",
+    "2026-12-20"
+   ],
+   "seats": [
+    "CLASSIC ₹345",
+    "RECLINER ₹404"
+   ]
+  },
+  "Avengers: Doomsday | PVR: Nexus Mall Kukatpally, Hyderabad | MS - Inf Vsn 4DX 3D | 4DX": {
+   "dates": [
+    "2026-12-19",
+    "2026-12-20"
+   ],
+   "seats": [
+    "4DX ₹479"
+   ]
+  },
+  "Avengers: Doomsday | Prasads Multiplex: Hyderabad | 2D | (no label)": {
+   "dates": [
+    "2026-12-19",
+    "2026-12-20"
+   ],
+   "seats": [
+    "EXECUTIVE ₹295"
+   ]
+  },
+  "Avengers: Doomsday | Prasads Multiplex: Hyderabad | HDR By Barco | (no label)": {
+   "dates": [
+    "2026-12-19",
+    "2026-12-20",
+    "2026-12-21",
+    "2026-12-22",
+    "2026-12-23"
+   ],
+   "seats": [
+    "EXECUTIVE ₹295"
+   ]
+  },
+  "Avengers: Doomsday | Prasads Multiplex: Hyderabad | MS-Infinity Vsn 3d | Infinity Vision 3D": {
+   "dates": [
+    "2026-12-19",
+    "2026-12-20"
+   ],
+   "seats": [
+    " EXECUTIVE + 3D Glass ₹325"
+   ]
+  },
+  "Avengers: Doomsday | Prasads Multiplex: Hyderabad | MS-Infinity Vsn 3d | Infinity Vision 3D/PCX Screen": {
+   "dates": [
+    "2026-12-19",
+    "2026-12-20",
+    "2026-12-21",
+    "2026-12-22",
+    "2026-12-23"
+   ],
+   "seats": [
+    "GOLD + 3D GlassL ₹400"
+   ]
+  },
+  "Dune: Part Three | AAA Cinemas: Ameerpet | 2D | LED SCREEN DOLBY ATMOS": {
+   "dates": [
+    "2026-12-19"
+   ],
+   "seats": [
+    "GOLD ₹250",
+    "SEMI RECLINERS ₹300"
+   ]
+  },
+  "Dune: Part Three | PVR Superplex Inorbit: LUXE, PXL, 4DX: Cyberabad | 4DX | 4DX": {
+   "dates": [
+    "2026-12-19"
+   ],
+   "seats": [
+    "CLASSIC ROWS ₹590"
+   ]
+  },
+  "Dune: Part Three | PVR: Irrum Manzil, Hyderabad | 4DX | 4DX": {
+   "dates": [
+    "2026-12-19"
+   ],
+   "seats": [
+    "4DX ₹413"
+   ]
+  },
+  "Dune: Part Three | PVR: Nexus Mall Kukatpally, Hyderabad | 4DX | 4DX": {
+   "dates": [
+    "2026-12-19"
+   ],
+   "seats": [
+    "4DX ₹413"
+   ]
+  },
+  "Dune: Part Three | Prasads Multiplex: Hyderabad | 2D | PCX Screen": {
+   "dates": [
+    "2026-12-19"
+   ],
+   "seats": [
+    "GOLD ₹295"
+   ]
+  }
  },
- "ET00439706|PRHN|20261220|259351": {
-  "open": true,
-  "what": "[Prasads] Avengers: Doomsday · Prasads Multiplex: Hyderabad · Sun 20 Dec 08:00 AM · 2D"
+ "questions": {
+  "ET00439706|20261219": {
+   "language": "English",
+   "movie": "Avengers: Doomsday",
+   "type": "2D",
+   "web_name": "avengers-doomsday"
+  },
+  "ET00439706|20261220": {
+   "language": "English",
+   "movie": "Avengers: Doomsday",
+   "type": "2D",
+   "web_name": "avengers-doomsday"
+  },
+  "ET00491771|20261219": {
+   "language": "English",
+   "movie": "Dune: Part Three",
+   "type": "2D",
+   "web_name": "dune-part-three"
+  },
+  "ET00491771|20261220": {
+   "language": "English",
+   "movie": "Dune: Part Three",
+   "type": "2D",
+   "web_name": "dune-part-three"
+  },
+  "ET00491771|20261221": {
+   "language": "English",
+   "movie": "Dune: Part Three",
+   "type": "2D",
+   "web_name": "dune-part-three"
+  },
+  "ET00491771|20261222": {
+   "language": "English",
+   "movie": "Dune: Part Three",
+   "type": "2D",
+   "web_name": "dune-part-three"
+  },
+  "ET00491771|20261223": {
+   "language": "English",
+   "movie": "Dune: Part Three",
+   "type": "2D",
+   "web_name": "dune-part-three"
+  },
+  "ET00526287|20261219": {
+   "language": "English",
+   "movie": "Avengers: Doomsday",
+   "type": "MS - Infinity Vision",
+   "web_name": "avengers-doomsday-ms-infinity-vision-2d"
+  },
+  "ET00526287|20261220": {
+   "language": "English",
+   "movie": "Avengers: Doomsday",
+   "type": "MS - Infinity Vision",
+   "web_name": "avengers-doomsday-ms-infinity-vision-2d"
+  },
+  "ET00526306|20261219": {
+   "language": "English",
+   "movie": "Avengers: Doomsday",
+   "type": "MS-Infinity Vsn 3d",
+   "web_name": "avengers-doomsday-ms-infinity-vsn-3d"
+  },
+  "ET00526306|20261220": {
+   "language": "English",
+   "movie": "Avengers: Doomsday",
+   "type": "MS-Infinity Vsn 3d",
+   "web_name": "avengers-doomsday-ms-infinity-vsn-3d"
+  },
+  "ET00526306|20261221": {
+   "language": "English",
+   "movie": "Avengers: Doomsday",
+   "type": "MS-Infinity Vsn 3d",
+   "web_name": "avengers-doomsday-ms-infinity-vsn-3d"
+  },
+  "ET00526306|20261222": {
+   "language": "English",
+   "movie": "Avengers: Doomsday",
+   "type": "MS-Infinity Vsn 3d",
+   "web_name": "avengers-doomsday-ms-infinity-vsn-3d"
+  },
+  "ET00526306|20261223": {
+   "language": "English",
+   "movie": "Avengers: Doomsday",
+   "type": "MS-Infinity Vsn 3d",
+   "web_name": "avengers-doomsday-ms-infinity-vsn-3d"
+  },
+  "ET00526320|20261219": {
+   "language": "English",
+   "movie": "Avengers: Doomsday",
+   "type": "MS - Inf Vsn 4DX 3D",
+   "web_name": "avengers-doomsday-ms-infinity-vision4dx-3d"
+  },
+  "ET00526320|20261220": {
+   "language": "English",
+   "movie": "Avengers: Doomsday",
+   "type": "MS - Inf Vsn 4DX 3D",
+   "web_name": "avengers-doomsday-ms-infinity-vision4dx-3d"
+  },
+  "ET00526390|20261219": {
+   "language": "English",
+   "movie": "Dune: Part Three",
+   "type": "HDR By Barco",
+   "web_name": "dune-part-three-hdr-by-barco"
+  },
+  "ET00526391|20261219": {
+   "language": "English",
+   "movie": "Dune: Part Three",
+   "type": "4DX",
+   "web_name": "dune-part-three-4dx"
+  },
+  "ET00526391|20261220": {
+   "language": "English",
+   "movie": "Dune: Part Three",
+   "type": "4DX",
+   "web_name": "dune-part-three-4dx"
+  },
+  "ET00526396|20261219": {
+   "language": "English",
+   "movie": "Avengers: Doomsday",
+   "type": "HDR By Barco",
+   "web_name": "avengers-doomsday-hdr-by-barco"
+  },
+  "ET00526396|20261220": {
+   "language": "English",
+   "movie": "Avengers: Doomsday",
+   "type": "HDR By Barco",
+   "web_name": "avengers-doomsday-hdr-by-barco"
+  },
+  "ET00526396|20261221": {
+   "language": "English",
+   "movie": "Avengers: Doomsday",
+   "type": "HDR By Barco",
+   "web_name": "avengers-doomsday-hdr-by-barco"
+  },
+  "ET00526396|20261222": {
+   "language": "English",
+   "movie": "Avengers: Doomsday",
+   "type": "HDR By Barco",
+   "web_name": "avengers-doomsday-hdr-by-barco"
+  },
+  "ET00526396|20261223": {
+   "language": "English",
+   "movie": "Avengers: Doomsday",
+   "type": "HDR By Barco",
+   "web_name": "avengers-doomsday-hdr-by-barco"
+  },
+  "ET00526402|20261219": {
+   "language": "English",
+   "movie": "Dune: Part Three",
+   "type": "EPIQ",
+   "web_name": "dune-part-three-epiq"
+  }
  },
- "ET00491771|PRHN|20261219|259425": {
-  "open": true,
-  "what": "[Prasads] Dune: Part Three · Prasads Multiplex: Hyderabad · Sat 19 Dec 11:05 AM · 2D · PCX Screen"
- },
- "ET00491771|PRHN|20261219|259427": {
-  "open": true,
-  "what": "[Prasads] Dune: Part Three · Prasads Multiplex: Hyderabad · Sat 19 Dec 05:20 PM · 2D · PCX Screen"
- },
- "ET00491771|PRHN|20261220|259431": {
-  "open": true,
-  "what": "[Prasads] Dune: Part Three · Prasads Multiplex: Hyderabad · Sun 20 Dec 11:05 AM · 2D · PCX Screen"
- },
- "ET00491771|PRHN|20261220|259433": {
-  "open": true,
-  "what": "[Prasads] Dune: Part Three · Prasads Multiplex: Hyderabad · Sun 20 Dec 05:20 PM · 2D · PCX Screen"
- },
- "ET00491771|PRHN|20261221|259642": {
-  "open": true,
-  "what": "[Prasads] Dune: Part Three · Prasads Multiplex: Hyderabad · Mon 21 Dec 11:05 AM · 2D · PCX Screen"
- },
- "ET00491771|PRHN|20261222|259648": {
-  "open": true,
-  "what": "[Prasads] Dune: Part Three · Prasads Multiplex: Hyderabad · Tue 22 Dec 11:05 AM · 2D · PCX Screen"
- },
- "ET00491771|PRHN|20261223|259654": {
-  "open": true,
-  "what": "[Prasads] Dune: Part Three · Prasads Multiplex: Hyderabad · Wed 23 Dec 11:05 AM · 2D · PCX Screen"
- },
- "ET00526390|AMBH|20261219|122909": {
-  "open": true,
-  "what": "[AMB Gachibowli] Dune: Part Three · AMB Cinemas: Gachibowli · Sat 19 Dec 04:25 PM · HDR By Barco"
- },
- "ET00526390|AMBH|20261219|122910": {
-  "open": true,
-  "what": "[AMB Gachibowli] Dune: Part Three · AMB Cinemas: Gachibowli · Sat 19 Dec 10:45 PM · HDR By Barco"
- },
- "ET00526390|AMBH|20261220|122919": {
-  "open": true,
-  "what": "[AMB Gachibowli] Dune: Part Three · AMB Cinemas: Gachibowli · Sun 20 Dec 04:25 PM · HDR By Barco"
- },
- "ET00526390|AMBH|20261220|122920": {
-  "open": true,
-  "what": "[AMB Gachibowli] Dune: Part Three · AMB Cinemas: Gachibowli · Sun 20 Dec 10:45 PM · HDR By Barco"
- },
- "ET00526390|PRHN|20261219|259412": {
-  "open": true,
-  "what": "[Prasads] Dune: Part Three · Prasads Multiplex: Hyderabad · Sat 19 Dec 08:30 AM · HDR By Barco"
- },
- "ET00526390|PRHN|20261219|259414": {
-  "open": true,
-  "what": "[Prasads] Dune: Part Three · Prasads Multiplex: Hyderabad · Sat 19 Dec 02:25 PM · HDR By Barco"
- },
- "ET00526390|PRHN|20261219|259416": {
-  "open": true,
-  "what": "[Prasads] Dune: Part Three · Prasads Multiplex: Hyderabad · Sat 19 Dec 08:20 PM · HDR By Barco"
- },
- "ET00526390|PRHN|20261220|259418": {
-  "open": true,
-  "what": "[Prasads] Dune: Part Three · Prasads Multiplex: Hyderabad · Sun 20 Dec 08:30 AM · HDR By Barco"
- },
- "ET00526390|PRHN|20261220|259420": {
-  "open": true,
-  "what": "[Prasads] Dune: Part Three · Prasads Multiplex: Hyderabad · Sun 20 Dec 02:25 PM · HDR By Barco"
- },
- "ET00526390|PRHN|20261220|259422": {
-  "open": true,
-  "what": "[Prasads] Dune: Part Three · Prasads Multiplex: Hyderabad · Sun 20 Dec 08:20 PM · HDR By Barco"
- },
- "ET00526390|PRHN|20261221|259737": {
-  "open": true,
-  "what": "[Prasads] Dune: Part Three · Prasads Multiplex: Hyderabad · Mon 21 Dec 08:30 AM · HDR By Barco"
- },
- "ET00526390|PRHN|20261222|259743": {
-  "open": true,
-  "what": "[Prasads] Dune: Part Three · Prasads Multiplex: Hyderabad · Tue 22 Dec 08:30 AM · HDR By Barco"
- },
- "ET00526390|PRHN|20261223|259749": {
-  "open": true,
-  "what": "[Prasads] Dune: Part Three · Prasads Multiplex: Hyderabad · Wed 23 Dec 08:30 AM · HDR By Barco"
- },
- "ET00526396|PRHN|20261219|259413": {
-  "open": true,
-  "what": "[Prasads] Avengers: Doomsday · Prasads Multiplex: Hyderabad · Sat 19 Dec 11:30 AM · HDR By Barco"
- },
- "ET00526396|PRHN|20261220|259419": {
-  "open": true,
-  "what": "[Prasads] Avengers: Doomsday · Prasads Multiplex: Hyderabad · Sun 20 Dec 11:30 AM · HDR By Barco"
- },
- "ET00526396|PRHN|20261221|259738": {
-  "open": true,
-  "what": "[Prasads] Avengers: Doomsday · Prasads Multiplex: Hyderabad · Mon 21 Dec 11:30 AM · HDR By Barco"
- },
- "ET00526396|PRHN|20261222|259744": {
-  "open": true,
-  "what": "[Prasads] Avengers: Doomsday · Prasads Multiplex: Hyderabad · Tue 22 Dec 11:30 AM · HDR By Barco"
+ "shows": {
+  "ET00439706|PRHN|20261219|259350": {
+   "open": true,
+   "what": "[Prasads] Avengers: Doomsday · Prasads Multiplex: Hyderabad · Sat 19 Dec 08:00 AM · 2D"
+  },
+  "ET00439706|PRHN|20261220|259351": {
+   "open": true,
+   "what": "[Prasads] Avengers: Doomsday · Prasads Multiplex: Hyderabad · Sun 20 Dec 08:00 AM · 2D"
+  },
+  "ET00491771|PRHN|20261219|259425": {
+   "open": true,
+   "what": "[Prasads] Dune: Part Three · Prasads Multiplex: Hyderabad · Sat 19 Dec 11:05 AM · 2D · PCX Screen"
+  },
+  "ET00491771|PRHN|20261219|259427": {
+   "open": true,
+   "what": "[Prasads] Dune: Part Three · Prasads Multiplex: Hyderabad · Sat 19 Dec 05:20 PM · 2D · PCX Screen"
+  },
+  "ET00491771|PRHN|20261220|259431": {
+   "open": true,
+   "what": "[Prasads] Dune: Part Three · Prasads Multiplex: Hyderabad · Sun 20 Dec 11:05 AM · 2D · PCX Screen"
+  },
+  "ET00491771|PRHN|20261220|259433": {
+   "open": true,
+   "what": "[Prasads] Dune: Part Three · Prasads Multiplex: Hyderabad · Sun 20 Dec 05:20 PM · 2D · PCX Screen"
+  },
+  "ET00491771|PRHN|20261221|259642": {
+   "open": true,
+   "what": "[Prasads] Dune: Part Three · Prasads Multiplex: Hyderabad · Mon 21 Dec 11:05 AM · 2D · PCX Screen"
+  },
+  "ET00491771|PRHN|20261222|259648": {
+   "open": true,
+   "what": "[Prasads] Dune: Part Three · Prasads Multiplex: Hyderabad · Tue 22 Dec 11:05 AM · 2D · PCX Screen"
+  },
+  "ET00491771|PRHN|20261223|259654": {
+   "open": true,
+   "what": "[Prasads] Dune: Part Three · Prasads Multiplex: Hyderabad · Wed 23 Dec 11:05 AM · 2D · PCX Screen"
+  },
+  "ET00526287|AMBH|20261219|122563": {
+   "open": false,
+   "what": "[AMB Gachibowli] Avengers: Doomsday · AMB Cinemas: Gachibowli · Sat 19 Dec 10:05 AM · MS - Infinity Vision · HDR BY BARCO"
+  },
+  "ET00526287|AMBH|20261219|122564": {
+   "open": false,
+   "what": "[AMB Gachibowli] Avengers: Doomsday · AMB Cinemas: Gachibowli · Sat 19 Dec 07:40 PM · MS - Infinity Vision · HDR BY BARCO"
+  },
+  "ET00526287|AMBH|20261219|122565": {
+   "open": false,
+   "what": "[AMB Gachibowli] Avengers: Doomsday · AMB Cinemas: Gachibowli · Sat 19 Dec 01:05 PM · MS - Infinity Vision · BARCO FLAGSHIP LASER DOLBY ATMOS"
+  },
+  "ET00526287|AMBH|20261219|122566": {
+   "open": false,
+   "what": "[AMB Gachibowli] Avengers: Doomsday · AMB Cinemas: Gachibowli · Sat 19 Dec 10:45 PM · MS - Infinity Vision · BARCO FLAGSHIP LASER DOLBY ATMOS"
+  },
+  "ET00526287|AMBH|20261219|122908": {
+   "open": false,
+   "what": "[AMB Gachibowli] Avengers: Doomsday · AMB Cinemas: Gachibowli · Sat 19 Dec 01:15 PM · MS - Infinity Vision · HDR BY BARCO"
+  },
+  "ET00526287|AMBH|20261219|122916": {
+   "open": false,
+   "what": "[AMB Gachibowli] Avengers: Doomsday · AMB Cinemas: Gachibowli · Sat 19 Dec 04:15 PM · MS - Infinity Vision · BARCO FLAGSHIP LASER DOLBY ATMOS"
+  },
+  "ET00526287|AMBH|20261219|122917": {
+   "open": false,
+   "what": "[AMB Gachibowli] Avengers: Doomsday · AMB Cinemas: Gachibowli · Sat 19 Dec 07:25 PM · MS - Infinity Vision · BARCO FLAGSHIP LASER DOLBY ATMOS"
+  },
+  "ET00526287|AMBH|20261219|123131": {
+   "open": false,
+   "what": "[AMB Gachibowli] Avengers: Doomsday · AMB Cinemas: Gachibowli · Sat 19 Dec 10:00 AM · MS - Infinity Vision · BARCO FLAGSHIP LASER DOLBY ATMOS"
+  },
+  "ET00526287|AMBH|20261220|122567": {
+   "open": false,
+   "what": "[AMB Gachibowli] Avengers: Doomsday · AMB Cinemas: Gachibowli · Sun 20 Dec 10:05 AM · MS - Infinity Vision · HDR BY BARCO"
+  },
+  "ET00526287|AMBH|20261220|122568": {
+   "open": false,
+   "what": "[AMB Gachibowli] Avengers: Doomsday · AMB Cinemas: Gachibowli · Sun 20 Dec 07:40 PM · MS - Infinity Vision · HDR BY BARCO"
+  },
+  "ET00526287|AMBH|20261220|122569": {
+   "open": false,
+   "what": "[AMB Gachibowli] Avengers: Doomsday · AMB Cinemas: Gachibowli · Sun 20 Dec 01:05 PM · MS - Infinity Vision · BARCO FLAGSHIP LASER DOLBY ATMOS"
+  },
+  "ET00526287|AMBH|20261220|122570": {
+   "open": false,
+   "what": "[AMB Gachibowli] Avengers: Doomsday · AMB Cinemas: Gachibowli · Sun 20 Dec 10:45 PM · MS - Infinity Vision · BARCO FLAGSHIP LASER DOLBY ATMOS"
+  },
+  "ET00526287|AMBH|20261220|122918": {
+   "open": false,
+   "what": "[AMB Gachibowli] Avengers: Doomsday · AMB Cinemas: Gachibowli · Sun 20 Dec 01:15 PM · MS - Infinity Vision · HDR BY BARCO"
+  },
+  "ET00526287|AMBH|20261220|122927": {
+   "open": false,
+   "what": "[AMB Gachibowli] Avengers: Doomsday · AMB Cinemas: Gachibowli · Sun 20 Dec 04:15 PM · MS - Infinity Vision · BARCO FLAGSHIP LASER DOLBY ATMOS"
+  },
+  "ET00526287|AMBH|20261220|122928": {
+   "open": false,
+   "what": "[AMB Gachibowli] Avengers: Doomsday · AMB Cinemas: Gachibowli · Sun 20 Dec 07:20 PM · MS - Infinity Vision · BARCO FLAGSHIP LASER DOLBY ATMOS"
+  },
+  "ET00526287|AMBH|20261220|123132": {
+   "open": false,
+   "what": "[AMB Gachibowli] Avengers: Doomsday · AMB Cinemas: Gachibowli · Sun 20 Dec 10:00 AM · MS - Infinity Vision · BARCO FLAGSHIP LASER DOLBY ATMOS"
+  },
+  "ET00526306|ALUC|20261219|7048": {
+   "open": false,
+   "what": "[Allu Cinemas] Avengers: Doomsday · ALLU Cinemas: Kokapet · Sat 19 Dec 10:00 AM · MS-Infinity Vsn 3d · LASER 4K ATMOS"
+  },
+  "ET00526306|ALUC|20261219|7051": {
+   "open": false,
+   "what": "[Allu Cinemas] Avengers: Doomsday · ALLU Cinemas: Kokapet · Sat 19 Dec 11:00 PM · MS-Infinity Vsn 3d · LASER 4K ATMOS"
+  },
+  "ET00526306|ALUC|20261220|7049": {
+   "open": false,
+   "what": "[Allu Cinemas] Avengers: Doomsday · ALLU Cinemas: Kokapet · Sun 20 Dec 10:00 AM · MS-Infinity Vsn 3d · LASER 4K ATMOS"
+  },
+  "ET00526306|ALUC|20261220|7052": {
+   "open": false,
+   "what": "[Allu Cinemas] Avengers: Doomsday · ALLU Cinemas: Kokapet · Sun 20 Dec 11:00 PM · MS-Infinity Vsn 3d · LASER 4K ATMOS"
+  },
+  "ET00526306|ALUC|20261221|7521": {
+   "open": true,
+   "what": "[Allu Cinemas] Avengers: Doomsday · ALLU Cinemas: Kokapet · Mon 21 Dec 10:00 AM · MS-Infinity Vsn 3d · LASER 4K ATMOS"
+  },
+  "ET00526306|ALUC|20261222|7522": {
+   "open": true,
+   "what": "[Allu Cinemas] Avengers: Doomsday · ALLU Cinemas: Kokapet · Tue 22 Dec 10:00 AM · MS-Infinity Vsn 3d · LASER 4K ATMOS"
+  },
+  "ET00526306|ALUC|20261223|7523": {
+   "open": true,
+   "what": "[Allu Cinemas] Avengers: Doomsday · ALLU Cinemas: Kokapet · Wed 23 Dec 10:00 AM · MS-Infinity Vsn 3d · LASER 4K ATMOS"
+  },
+  "ET00526306|PRHN|20261219|259424": {
+   "open": false,
+   "what": "[Prasads] Avengers: Doomsday · Prasads Multiplex: Hyderabad · Sat 19 Dec 08:00 AM · MS-Infinity Vsn 3d · Infinity Vision 3D/PCX Screen"
+  },
+  "ET00526306|PRHN|20261219|259478": {
+   "open": true,
+   "what": "[Prasads] Avengers: Doomsday · Prasads Multiplex: Hyderabad · Sat 19 Dec 08:00 AM · MS-Infinity Vsn 3d · Infinity Vision 3D"
+  },
+  "ET00526306|PRHN|20261220|259430": {
+   "open": false,
+   "what": "[Prasads] Avengers: Doomsday · Prasads Multiplex: Hyderabad · Sun 20 Dec 08:00 AM · MS-Infinity Vsn 3d · Infinity Vision 3D/PCX Screen"
+  },
+  "ET00526306|PRHN|20261220|259479": {
+   "open": true,
+   "what": "[Prasads] Avengers: Doomsday · Prasads Multiplex: Hyderabad · Sun 20 Dec 08:00 AM · MS-Infinity Vsn 3d · Infinity Vision 3D"
+  },
+  "ET00526306|PRHN|20261221|259641": {
+   "open": true,
+   "what": "[Prasads] Avengers: Doomsday · Prasads Multiplex: Hyderabad · Mon 21 Dec 08:00 AM · MS-Infinity Vsn 3d · Infinity Vision 3D/PCX Screen"
+  },
+  "ET00526306|PRHN|20261222|259647": {
+   "open": true,
+   "what": "[Prasads] Avengers: Doomsday · Prasads Multiplex: Hyderabad · Tue 22 Dec 08:00 AM · MS-Infinity Vsn 3d · Infinity Vision 3D/PCX Screen"
+  },
+  "ET00526306|PRHN|20261223|259653": {
+   "open": true,
+   "what": "[Prasads] Avengers: Doomsday · Prasads Multiplex: Hyderabad · Wed 23 Dec 08:00 AM · MS-Infinity Vsn 3d · Infinity Vision 3D/PCX Screen"
+  },
+  "ET00526390|AMBH|20261219|122909": {
+   "open": true,
+   "what": "[AMB Gachibowli] Dune: Part Three · AMB Cinemas: Gachibowli · Sat 19 Dec 04:25 PM · HDR By Barco"
+  },
+  "ET00526390|AMBH|20261219|122910": {
+   "open": true,
+   "what": "[AMB Gachibowli] Dune: Part Three · AMB Cinemas: Gachibowli · Sat 19 Dec 10:45 PM · HDR By Barco"
+  },
+  "ET00526390|AMBH|20261220|122919": {
+   "open": true,
+   "what": "[AMB Gachibowli] Dune: Part Three · AMB Cinemas: Gachibowli · Sun 20 Dec 04:25 PM · HDR By Barco"
+  },
+  "ET00526390|AMBH|20261220|122920": {
+   "open": true,
+   "what": "[AMB Gachibowli] Dune: Part Three · AMB Cinemas: Gachibowli · Sun 20 Dec 10:45 PM · HDR By Barco"
+  },
+  "ET00526390|PRHN|20261219|259412": {
+   "open": true,
+   "what": "[Prasads] Dune: Part Three · Prasads Multiplex: Hyderabad · Sat 19 Dec 08:30 AM · HDR By Barco"
+  },
+  "ET00526390|PRHN|20261219|259414": {
+   "open": true,
+   "what": "[Prasads] Dune: Part Three · Prasads Multiplex: Hyderabad · Sat 19 Dec 02:25 PM · HDR By Barco"
+  },
+  "ET00526390|PRHN|20261219|259416": {
+   "open": true,
+   "what": "[Prasads] Dune: Part Three · Prasads Multiplex: Hyderabad · Sat 19 Dec 08:20 PM · HDR By Barco"
+  },
+  "ET00526390|PRHN|20261220|259418": {
+   "open": true,
+   "what": "[Prasads] Dune: Part Three · Prasads Multiplex: Hyderabad · Sun 20 Dec 08:30 AM · HDR By Barco"
+  },
+  "ET00526390|PRHN|20261220|259420": {
+   "open": true,
+   "what": "[Prasads] Dune: Part Three · Prasads Multiplex: Hyderabad · Sun 20 Dec 02:25 PM · HDR By Barco"
+  },
+  "ET00526390|PRHN|20261220|259422": {
+   "open": true,
+   "what": "[Prasads] Dune: Part Three · Prasads Multiplex: Hyderabad · Sun 20 Dec 08:20 PM · HDR By Barco"
+  },
+  "ET00526390|PRHN|20261221|259737": {
+   "open": true,
+   "what": "[Prasads] Dune: Part Three · Prasads Multiplex: Hyderabad · Mon 21 Dec 08:30 AM · HDR By Barco"
+  },
+  "ET00526390|PRHN|20261222|259743": {
+   "open": true,
+   "what": "[Prasads] Dune: Part Three · Prasads Multiplex: Hyderabad · Tue 22 Dec 08:30 AM · HDR By Barco"
+  },
+  "ET00526390|PRHN|20261223|259749": {
+   "open": true,
+   "what": "[Prasads] Dune: Part Three · Prasads Multiplex: Hyderabad · Wed 23 Dec 08:30 AM · HDR By Barco"
+  },
+  "ET00526396|PRHN|20261219|259413": {
+   "open": true,
+   "what": "[Prasads] Avengers: Doomsday · Prasads Multiplex: Hyderabad · Sat 19 Dec 11:30 AM · HDR By Barco"
+  },
+  "ET00526396|PRHN|20261220|259419": {
+   "open": true,
+   "what": "[Prasads] Avengers: Doomsday · Prasads Multiplex: Hyderabad · Sun 20 Dec 11:30 AM · HDR By Barco"
+  },
+  "ET00526396|PRHN|20261221|259738": {
+   "open": true,
+   "what": "[Prasads] Avengers: Doomsday · Prasads Multiplex: Hyderabad · Mon 21 Dec 11:30 AM · HDR By Barco"
+  },
+  "ET00526396|PRHN|20261222|259744": {
+   "open": true,
+   "what": "[Prasads] Avengers: Doomsday · Prasads Multiplex: Hyderabad · Tue 22 Dec 11:30 AM · HDR By Barco"
+  },
+  "ET00526396|PRHN|20261223|259750": {
+   "open": true,
+   "what": "[Prasads] Avengers: Doomsday · Prasads Multiplex: Hyderabad · Wed 23 Dec 11:30 AM · HDR By Barco"
+  }
  }
 }
