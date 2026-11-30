@@ -58,4 +58,4 @@ Without a `DISCORD_WEBHOOK` it prints the messages instead of sending them.
 ## Good to know
 
 This uses BookMyShow's website data feed unofficially, so it can stop working whenever they
-change something. It asks gently (one question a second, every ten minutes).
+change something. It asks gently (one question every four seconds, about two minutes per check).

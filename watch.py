@@ -34,6 +34,12 @@ CITIES = {"hyderabad": ("HYD", "17.385", "78.487", "tep")}
 # BookMyShow describes how full a show is with a number. These are the meanings.
 STATUS = {"0": "sold out", "1": "almost full", "2": "filling fast", "3": "available"}
 INDIA_TIME = timezone(timedelta(hours=5, minutes=30))
+# Seconds to wait between questions. Asking once a second made BookMyShow reply
+# "429 Too Many Requests" on the 21st question, so it seems to allow about
+# 20 a minute. Four seconds apart keeps us comfortably under that.
+PAUSE = 4
+# Questions BookMyShow would not answer this run. They get asked again next run.
+SKIPPED = []
 
 
 # ══════════════════════════════════════════════════════════════
@@ -44,7 +50,12 @@ def ask(event_code, date):
     """One question to BookMyShow: which shows does this film have on this date?
 
     event_code is the film+format code (ET…), date looks like 20261219.
+    Returns None if BookMyShow will not answer; the caller then skips that piece.
     """
+    if SKIPPED:
+        # BookMyShow already refused us once this run. Stop bothering it until next run.
+        SKIPPED.append((event_code, date))
+        return None
     city = CONFIG["city"]
     region, lat, lon, geohash = CITIES[city]
     question = urllib.parse.urlencode({
@@ -73,16 +84,25 @@ def ask(event_code, date):
     }
     request = urllib.request.Request(f"{API}?{question}", headers=headers)
     for attempt in (1, 2, 3):
+        wait = 10
         try:
             with urllib.request.urlopen(request, timeout=25) as reply:
                 answer = json.load(reply)["data"]
-            time.sleep(1)  # be gentle: at most one question a second
+            print(f"  asked {event_code} for {date}", flush=True)
+            time.sleep(PAUSE)
             return answer
+        except urllib.error.HTTPError as problem:
+            print(f"  attempt {attempt} failed for {event_code} on {date}: {problem}", flush=True)
+            if problem.code == 429:
+                # "Too many requests." Wait as long as BookMyShow asks, or a minute.
+                asked_for = problem.headers.get("Retry-After", "")
+                wait = min(int(asked_for), 120) if asked_for.isdigit() else 60
         except (urllib.error.URLError, TimeoutError, ValueError, KeyError) as problem:
-            print(f"  attempt {attempt} failed for {event_code} on {date}: {problem}")
-            time.sleep(5 * attempt)
-    # Stop the whole run. Better to say nothing than to report from half the facts.
-    raise SystemExit(f"BookMyShow did not answer for {event_code} on {date}. Memory left untouched.")
+            print(f"  attempt {attempt} failed for {event_code} on {date}: {problem}", flush=True)
+        if attempt < 3:
+            time.sleep(wait)
+    SKIPPED.append((event_code, date))
+    return None
 
 
 def read_formats(answer):
@@ -154,17 +174,24 @@ def collect(movie):
     plain_name = re.sub(r"[^a-z0-9]+", "-", movie["name"].lower()).strip("-")
 
     start = ask(movie["code"], first)
+    if start is None:
+        return []
     formats = read_formats(start) or [("", "2D", movie["code"], plain_name)]
     shows = []
     for language, kind, event_code, web_name in formats:
         if language and CONFIG.get("languages") and language not in CONFIG["languages"]:
             continue
         answer = start if event_code == movie["code"] else ask(event_code, first)
+        if answer is None:
+            continue
         for date in read_dates(answer):
             if not first <= date <= last:
                 continue
             if answer["additionalData"].get("dateCode") != date:
-                answer = ask(event_code, date)
+                fresh = ask(event_code, date)
+                if fresh is None:
+                    continue
+                answer = fresh
             # BookMyShow sometimes answers about a different day than we asked. Skip those.
             if answer["additionalData"].get("dateCode") == date:
                 shows += read_shows(answer, movie, language, kind, event_code, web_name or plain_name)
@@ -344,9 +371,17 @@ def main():
     all_shows = []
     for movie in CONFIG["movies"]:
         if movie.get("watch", True):
-            print(f"Asking BookMyShow about {movie['name']} …")
+            print(f"Asking BookMyShow about {movie['name']} …", flush=True)
             all_shows += collect(movie)
-    write_menu(all_shows)
+    if SKIPPED and not all_shows:
+        raise SystemExit("BookMyShow answered none of our questions. Memory left untouched.")
+    if SKIPPED:
+        # Carry on with what we did learn. A skipped piece can never cause a false alert:
+        # we only announce shows we actually saw, and memory keeps everything it knew.
+        print(f"::warning::BookMyShow did not answer {len(SKIPPED)} question(s) this run. "
+              "They will be asked again next run.")
+    else:
+        write_menu(all_shows)  # only rewrite the menu from a complete picture
 
     # 2. FILTER
     watched = []
