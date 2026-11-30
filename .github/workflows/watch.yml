@@ -8,7 +8,7 @@ on:
   # The automatic timer. It is switched OFF while these two lines start with "#".
   # To switch it on, delete the "# " in front of both lines (keep the spaces before them).
   schedule:
-     - cron: "*/5 * * * *"   # every 5 minutes. Two runs cover everything, so each show is checked about every 10.
+         - cron: "*/5 * * * *"   # every 5 minutes. Two runs cover everything, so each show is checked about every 10.
 
 # Allow this job to save its memory back into the repository.
 permissions:
