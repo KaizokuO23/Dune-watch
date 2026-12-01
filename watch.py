@@ -191,10 +191,10 @@ def collect(questions):
             "movie": movie["name"], "language": "", "type": "2D", "web_name": plain_name})
 
     # Take turns. The questions sit in a fixed order, and each run starts where the
-    # previous run stopped, going round and round. GitHub numbers its runs 1, 2, 3 …,
-    # which tells us whose turn it is without having to save anything.
+    # previous run stopped, going round and round. Each run hands the next one its turn
+    # number (1, 2, 3 …), which tells us whose turn it is without having to save anything.
     order = sorted(questions)
-    turn = int(os.environ.get("GITHUB_RUN_NUMBER") or time.time() // 300)
+    turn = int(os.environ.get("TURN") or os.environ.get("GITHUB_RUN_NUMBER") or time.time() // 300)
     start = (turn * BUDGET) % len(order) if order else 0
     queue = order[start:] + order[:start]
 

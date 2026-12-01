@@ -1,29 +1,77 @@
 # The timer. GitHub lends a fresh computer, runs watch.py on it, then throws it away.
+#
+# GitHub's own timer ("schedule" below) is unreliable: it often skips runs for hours.
+# So the watcher keeps itself going instead, like a relay race: each run checks
+# BookMyShow, waits until about 5 minutes have passed, then starts the next run.
+#
+#   To start it:  Actions tab → Watch tickets → Run workflow. Once is enough.
+#   To stop it:   Actions tab → Watch tickets → "⋯" (top right) → Disable workflow.
 name: Watch tickets
 
 on:
-  # The "Run workflow" button on the Actions tab.
+  # The "Run workflow" button on the Actions tab. Each run also uses it to start the next.
   workflow_dispatch:
+    inputs:
+      turn:
+        description: "Leave this empty. Each run fills it in when it starts the next one."
+        required: false
+        default: ""
 
-  # The automatic timer. It is switched OFF while these two lines start with "#".
-  # To switch it on, delete the "# " in front of both lines (keep the spaces before them).
+  # The backup. If the relay ever stops, this starts it again the next time GitHub gets
+  # round to it. While the relay is going, these runs see that and do nothing.
   schedule:
-         - cron: "*/5 * * * *"   # every 5 minutes. Two runs cover everything, so each show is checked about every 10.
+    - cron: "*/15 * * * *"
 
-# Allow this job to save its memory back into the repository.
 permissions:
-  contents: write
-
-# Never run two checks at the same time.
-concurrency:
-  group: watch
-  cancel-in-progress: false
+  contents: write   # save the memory back into the repository
+  actions: write    # start the next run
 
 jobs:
-  watch:
+  # Is the relay already going? Then a run started by the backup or the button has nothing to do.
+  start:
     runs-on: ubuntu-latest
-    timeout-minutes: 15
+    timeout-minutes: 5
+    outputs:
+      go: ${{ steps.look.outputs.go }}
     steps:
+      - name: Is the watcher already going?
+        id: look
+        env:
+          GH_TOKEN: ${{ github.token }}
+          HANDED_OVER: ${{ inputs.turn }}
+        run: |
+          if [ -n "$HANDED_OVER" ]; then
+            echo "Started by the previous run, so this one carries on."
+            echo "go=yes" >> "$GITHUB_OUTPUT"
+            exit 0
+          fi
+          others=$(gh api "repos/$GITHUB_REPOSITORY/actions/workflows/watch.yml/runs?per_page=30" \
+            --jq "[.workflow_runs[] | select(.status != \"completed\" and .id != $GITHUB_RUN_ID)] | length") \
+            || others=0
+          if [ "$others" -gt 0 ]; then
+            echo "The watcher is already going. Nothing to do."
+            echo "go=no" >> "$GITHUB_OUTPUT"
+          else
+            echo "The watcher was not going. Starting it."
+            echo "go=yes" >> "$GITHUB_OUTPUT"
+          fi
+
+  watch:
+    needs: start
+    if: needs.start.outputs.go == 'yes'
+    runs-on: ubuntu-latest
+    timeout-minutes: 20
+    # Never run two checks at the same time.
+    concurrency:
+      group: watch
+      cancel-in-progress: false
+    env:
+      # Whose turn it is. watch.py uses it to carry on where the previous run stopped.
+      TURN: ${{ inputs.turn || github.run_number }}
+    steps:
+      - name: Note the time
+        run: echo "STARTED=$(date +%s)" >> "$GITHUB_ENV"
+
       - name: Get the project files
         uses: actions/checkout@v5
 
@@ -33,14 +81,42 @@ jobs:
           python-version: "3.13"
 
       - name: Check BookMyShow and tell Discord
+        timeout-minutes: 10
         env:
           # The secret link, read from the repo's settings. It never appears in the code or logs.
           DISCORD_WEBHOOK: ${{ secrets.DISCORD_WEBHOOK }}
         run: python watch.py
 
       - name: Save memory for next time
+        timeout-minutes: 3
         run: |
           git config user.name "dune-watch"
           git config user.email "dune-watch@users.noreply.github.com"
           git add state.json MENU.md
           git diff --cached --quiet || (git commit -m "Remember what was seen" && git pull --rebase && git push)
+
+      # Runs even if a step above failed, so one bad check does not stop the relay.
+      # Cancelling a run by hand does stop it.
+      - name: Start the next run in 5 minutes
+        if: ${{ !cancelled() && github.ref_name == 'main' }}
+        timeout-minutes: 8
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          # Starting the next run takes about half a minute, so wait 4½ minutes from the start.
+          wait=$(( STARTED + 270 - $(date +%s) ))
+          if [ "$wait" -gt 0 ]; then
+            echo "Waiting $wait seconds."
+            sleep "$wait"
+          fi
+          next=$(( TURN + 1 ))
+          for attempt in 1 2 3; do
+            if gh api -X POST "repos/$GITHUB_REPOSITORY/actions/workflows/watch.yml/dispatches" \
+                 -f ref=main -f "inputs[turn]=$next"; then
+              echo "Started the next run (turn $next)."
+              exit 0
+            fi
+            sleep 15
+          done
+          echo "::error::Could not start the next run. The backup timer will start it again later."
+          exit 1
