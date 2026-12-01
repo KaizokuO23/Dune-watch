@@ -27,7 +27,8 @@
   "Avengers: Doomsday | AMB Cinemas: Gachibowli | MS - Infinity Vision | BARCO FLAGSHIP LASER DOLBY ATMOS": {
    "dates": [
     "2026-12-19",
-    "2026-12-20"
+    "2026-12-20",
+    "2026-12-21"
    ],
    "seats": [
     "GOLD ₹295",
@@ -38,7 +39,8 @@
   "Avengers: Doomsday | AMB Cinemas: Gachibowli | MS - Infinity Vision | HDR BY BARCO": {
    "dates": [
     "2026-12-19",
-    "2026-12-20"
+    "2026-12-20",
+    "2026-12-21"
    ],
    "seats": [
     "GOLD ₹295",
@@ -472,6 +474,12 @@
    "type": "MS - Infinity Vision",
    "web_name": "avengers-doomsday-ms-infinity-vision-2d"
   },
+  "ET00526287|20261221": {
+   "language": "English",
+   "movie": "Avengers: Doomsday",
+   "type": "MS - Infinity Vision",
+   "web_name": "avengers-doomsday-ms-infinity-vision-2d"
+  },
   "ET00526306|20261219": {
    "language": "English",
    "movie": "Avengers: Doomsday",
@@ -699,6 +707,26 @@
   "ET00526287|AMBH|20261220|123132": {
    "open": false,
    "what": "[AMB Gachibowli] Avengers: Doomsday · AMB Cinemas: Gachibowli · Sun 20 Dec 10:00 AM · MS - Infinity Vision · BARCO FLAGSHIP LASER DOLBY ATMOS"
+  },
+  "ET00526287|AMBH|20261221|123564": {
+   "open": true,
+   "what": "[AMB Gachibowli] Avengers: Doomsday · AMB Cinemas: Gachibowli · Mon 21 Dec 10:05 AM · MS - Infinity Vision · HDR BY BARCO"
+  },
+  "ET00526287|AMBH|20261221|123565": {
+   "open": true,
+   "what": "[AMB Gachibowli] Avengers: Doomsday · AMB Cinemas: Gachibowli · Mon 21 Dec 01:15 PM · MS - Infinity Vision · HDR BY BARCO"
+  },
+  "ET00526287|AMBH|20261221|123567": {
+   "open": true,
+   "what": "[AMB Gachibowli] Avengers: Doomsday · AMB Cinemas: Gachibowli · Mon 21 Dec 07:40 PM · MS - Infinity Vision · HDR BY BARCO"
+  },
+  "ET00526287|AMBH|20261221|123571": {
+   "open": true,
+   "what": "[AMB Gachibowli] Avengers: Doomsday · AMB Cinemas: Gachibowli · Mon 21 Dec 04:15 PM · MS - Infinity Vision · BARCO FLAGSHIP LASER DOLBY ATMOS"
+  },
+  "ET00526287|AMBH|20261221|123573": {
+   "open": true,
+   "what": "[AMB Gachibowli] Avengers: Doomsday · AMB Cinemas: Gachibowli · Mon 21 Dec 10:45 PM · MS - Infinity Vision · BARCO FLAGSHIP LASER DOLBY ATMOS"
   },
   "ET00526306|ALUC|20261219|7048": {
    "open": false,
