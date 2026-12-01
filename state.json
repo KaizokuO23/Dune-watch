@@ -335,7 +335,8 @@
   },
   "Dune: Part Three | AAA Cinemas: Ameerpet | 2D | LED SCREEN DOLBY ATMOS": {
    "dates": [
-    "2026-12-19"
+    "2026-12-19",
+    "2026-12-20"
    ],
    "seats": [
     "GOLD ₹250",
@@ -351,6 +352,17 @@
     "GOLD ₹295",
     "LOUNGERS ₹295",
     "PLATINUM ₹350"
+   ]
+  },
+  "Dune: Part Three | ART CINEMAS: Vanasthalipuram | EPIQ | EPIQ": {
+   "dates": [
+    "2026-12-19",
+    "2026-12-20"
+   ],
+   "seats": [
+    "GOLD ₹295",
+    "LOUNGERS ₹295",
+    "RECLINERS ₹350"
    ]
   },
   "Dune: Part Three | PVR Superplex Inorbit: LUXE, PXL, 4DX: Cyberabad | 4DX | 4DX": {
@@ -382,7 +394,11 @@
   },
   "Dune: Part Three | Prasads Multiplex: Hyderabad | 2D | PCX Screen": {
    "dates": [
-    "2026-12-19"
+    "2026-12-19",
+    "2026-12-20",
+    "2026-12-21",
+    "2026-12-22",
+    "2026-12-23"
    ],
    "seats": [
     "GOLD ₹295"
@@ -571,6 +587,12 @@
    "web_name": "avengers-doomsday-hdr-by-barco"
   },
   "ET00526402|20261219": {
+   "language": "English",
+   "movie": "Dune: Part Three",
+   "type": "EPIQ",
+   "web_name": "dune-part-three-epiq"
+  },
+  "ET00526402|20261220": {
    "language": "English",
    "movie": "Dune: Part Three",
    "type": "EPIQ",
