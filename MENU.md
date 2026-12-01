@@ -54,7 +54,9 @@ Sat 19 Dec, Sun 20 Dec, Mon 21 Dec, Tue 22 Dec, Wed 23 Dec
 | Avengers: Doomsday | Prasads Multiplex: Hyderabad | MS-Infinity Vsn 3d | Infinity Vision 3D |  EXECUTIVE + 3D Glass ₹325 | Sat 19 Dec, Sun 20 Dec |
 | Avengers: Doomsday | Prasads Multiplex: Hyderabad | MS-Infinity Vsn 3d | Infinity Vision 3D/PCX Screen | GOLD + 3D GlassL ₹400 | Sat 19 Dec, Sun 20 Dec, Mon 21 Dec, Tue 22 Dec, Wed 23 Dec |
 | Dune: Part Three | AAA Cinemas: Ameerpet | 2D | LED SCREEN DOLBY ATMOS | GOLD ₹250, SEMI RECLINERS ₹300 | Sat 19 Dec |
-| Dune: Part Three | PVR Superplex Inorbit: LUXE, PXL, 4DX: Cyberabad | 4DX | 4DX | CLASSIC ROWS ₹590 | Sat 19 Dec |
-| Dune: Part Three | PVR: Irrum Manzil, Hyderabad | 4DX | 4DX | 4DX ₹413 | Sat 19 Dec |
-| Dune: Part Three | PVR: Nexus Mall Kukatpally, Hyderabad | 4DX | 4DX | 4DX ₹413 | Sat 19 Dec |
+| Dune: Part Three | AMB Cinemas: Gachibowli | HDR By Barco | HDR BY BARCO | GOLD ₹295, LOUNGERS ₹295, PLATINUM ₹350 | Sat 19 Dec, Sun 20 Dec |
+| Dune: Part Three | PVR Superplex Inorbit: LUXE, PXL, 4DX: Cyberabad | 4DX | 4DX | CLASSIC ROWS ₹590 | Sat 19 Dec, Sun 20 Dec |
+| Dune: Part Three | PVR: Irrum Manzil, Hyderabad | 4DX | 4DX | 4DX ₹413 | Sat 19 Dec, Sun 20 Dec |
+| Dune: Part Three | PVR: Nexus Mall Kukatpally, Hyderabad | 4DX | 4DX | 4DX ₹413 | Sat 19 Dec, Sun 20 Dec |
 | Dune: Part Three | Prasads Multiplex: Hyderabad | 2D | PCX Screen | GOLD ₹295 | Sat 19 Dec |
+| Dune: Part Three | Prasads Multiplex: Hyderabad | HDR By Barco | (no label) | EXECUTIVE ₹295 | Sat 19 Dec, Sun 20 Dec, Mon 21 Dec, Tue 22 Dec, Wed 23 Dec |

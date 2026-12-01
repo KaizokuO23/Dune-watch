@@ -342,9 +342,21 @@
     "SEMI RECLINERS ₹300"
    ]
   },
+  "Dune: Part Three | AMB Cinemas: Gachibowli | HDR By Barco | HDR BY BARCO": {
+   "dates": [
+    "2026-12-19",
+    "2026-12-20"
+   ],
+   "seats": [
+    "GOLD ₹295",
+    "LOUNGERS ₹295",
+    "PLATINUM ₹350"
+   ]
+  },
   "Dune: Part Three | PVR Superplex Inorbit: LUXE, PXL, 4DX: Cyberabad | 4DX | 4DX": {
    "dates": [
-    "2026-12-19"
+    "2026-12-19",
+    "2026-12-20"
    ],
    "seats": [
     "CLASSIC ROWS ₹590"
@@ -352,7 +364,8 @@
   },
   "Dune: Part Three | PVR: Irrum Manzil, Hyderabad | 4DX | 4DX": {
    "dates": [
-    "2026-12-19"
+    "2026-12-19",
+    "2026-12-20"
    ],
    "seats": [
     "4DX ₹413"
@@ -360,7 +373,8 @@
   },
   "Dune: Part Three | PVR: Nexus Mall Kukatpally, Hyderabad | 4DX | 4DX": {
    "dates": [
-    "2026-12-19"
+    "2026-12-19",
+    "2026-12-20"
    ],
    "seats": [
     "4DX ₹413"
@@ -372,6 +386,18 @@
    ],
    "seats": [
     "GOLD ₹295"
+   ]
+  },
+  "Dune: Part Three | Prasads Multiplex: Hyderabad | HDR By Barco | (no label)": {
+   "dates": [
+    "2026-12-19",
+    "2026-12-20",
+    "2026-12-21",
+    "2026-12-22",
+    "2026-12-23"
+   ],
+   "seats": [
+    "EXECUTIVE ₹295"
    ]
   }
  },
@@ -473,6 +499,30 @@
    "web_name": "avengers-doomsday-ms-infinity-vision4dx-3d"
   },
   "ET00526390|20261219": {
+   "language": "English",
+   "movie": "Dune: Part Three",
+   "type": "HDR By Barco",
+   "web_name": "dune-part-three-hdr-by-barco"
+  },
+  "ET00526390|20261220": {
+   "language": "English",
+   "movie": "Dune: Part Three",
+   "type": "HDR By Barco",
+   "web_name": "dune-part-three-hdr-by-barco"
+  },
+  "ET00526390|20261221": {
+   "language": "English",
+   "movie": "Dune: Part Three",
+   "type": "HDR By Barco",
+   "web_name": "dune-part-three-hdr-by-barco"
+  },
+  "ET00526390|20261222": {
+   "language": "English",
+   "movie": "Dune: Part Three",
+   "type": "HDR By Barco",
+   "web_name": "dune-part-three-hdr-by-barco"
+  },
+  "ET00526390|20261223": {
    "language": "English",
    "movie": "Dune: Part Three",
    "type": "HDR By Barco",
