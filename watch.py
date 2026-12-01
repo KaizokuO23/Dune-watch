@@ -36,9 +36,13 @@ STATUS = {"0": "sold out", "1": "almost full", "2": "filling fast", "3": "availa
 INDIA_TIME = timezone(timedelta(hours=5, minutes=30))
 
 # BookMyShow answers 20 questions from one computer, then replies "429 Too Many
-# Requests" for several minutes, however slowly they are asked. So each run asks
-# at most this many, and the next run carries on with whatever has waited longest.
+# Requests" for several minutes, however slowly they are asked. So each run wants
+# at most BUDGET answers, and the next run carries on where this one stopped.
 BUDGET = 18
+# BookMyShow also refuses some requests at random ("403 Forbidden") and accepts the
+# very same request a moment later. We try again, but never send more than this
+# many requests in one run, refused ones included.
+MAX_REQUESTS = 20
 PAUSE = 2      # seconds between questions, to be polite
 PROBLEMS = []  # what went wrong while asking during this run, if anything
 
@@ -80,25 +84,21 @@ def ask(event_code, date):
         "x-lsid": "",
     }
     request = urllib.request.Request(f"{API}?{question}", headers=headers)
-    for attempt in (1, 2, 3):
-        try:
-            with urllib.request.urlopen(request, timeout=25) as reply:
-                answer = json.load(reply)["data"]
-            print(f"  asked {event_code} for {date}", flush=True)
-            time.sleep(PAUSE)
-            return answer
-        except urllib.error.HTTPError as problem:
-            print(f"  {event_code} for {date}: {problem}", flush=True)
-            if problem.code == 429:
-                # "Too many requests." Waiting a few seconds does not help, so stop for this run.
-                print(f"  BookMyShow asks us to wait {problem.headers.get('Retry-After', '?')} seconds.")
-                PROBLEMS.append("too many requests")
-                return None
-        except (urllib.error.URLError, TimeoutError, ValueError, KeyError) as problem:
-            print(f"  {event_code} for {date}: {problem}", flush=True)
-        if attempt < 3:
-            time.sleep(10)
-    PROBLEMS.append("no answer")
+    try:
+        with urllib.request.urlopen(request, timeout=25) as reply:
+            answer = json.load(reply)["data"]
+        print(f"  asked {event_code} for {date}", flush=True)
+        time.sleep(PAUSE)
+        return answer
+    except urllib.error.HTTPError as problem:
+        print(f"  {event_code} for {date}: {problem}", flush=True)
+        # 429 means "too many requests": the limit for this run is reached.
+        # Anything else (usually 403) is a one-off refusal that may work next time.
+        PROBLEMS.append("too many requests" if problem.code == 429 else "refused")
+    except (urllib.error.URLError, TimeoutError, ValueError, KeyError) as problem:
+        print(f"  {event_code} for {date}: {problem}", flush=True)
+        PROBLEMS.append("no answer")
+    time.sleep(5)
     return None
 
 
@@ -198,15 +198,21 @@ def collect(questions):
     start = (turn * BUDGET) % len(order) if order else 0
     queue = order[start:] + order[:start]
 
-    shows, answered, done = [], 0, set()
-    while queue and answered < BUDGET:
+    shows, answered, requests, done, retried = [], 0, 0, set(), set()
+    while queue and answered < BUDGET and requests < MAX_REQUESTS:
         key = queue.pop(0)
         if key in done or key not in questions:
             continue
         event_code, date = key.split("|")
+        requests += 1
         answer = ask(event_code, date)
         if answer is None:
-            break
+            if "too many requests" in PROBLEMS:
+                break  # the limit is reached; nothing more to gain in this run
+            if key not in retried:
+                retried.add(key)
+                queue.insert(0, key)  # try this question once more, then move on
+            continue
         answered += 1
         done.add(key)
         question = questions[key]
@@ -449,6 +455,9 @@ def main():
               f"{answered} question(s). Carrying on next run.")
     elif PROBLEMS and not answered:
         raise SystemExit("BookMyShow did not answer at all. Memory left untouched.")
+    elif PROBLEMS:
+        print(f"BookMyShow refused {len(PROBLEMS)} request(s) along the way. That happens; "
+              "those questions come round again.")
     update_menu(memory["menu"], all_shows)
     write_menu(memory["menu"])
 
