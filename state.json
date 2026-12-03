@@ -332,7 +332,10 @@
   "Avengers: Doomsday | Prasads Multiplex: Hyderabad | MS-Infinity Vsn 3d | Infinity Vision 3D": {
    "dates": [
     "2026-12-19",
-    "2026-12-20"
+    "2026-12-20",
+    "2026-12-21",
+    "2026-12-22",
+    "2026-12-23"
    ],
    "seats": [
     " EXECUTIVE + 3D Glass ₹325"
@@ -834,13 +837,25 @@
    "open": true,
    "what": "[Prasads] Avengers: Doomsday · Prasads Multiplex: Hyderabad · Mon 21 Dec 08:00 AM · MS-Infinity Vsn 3d · PCX Screen"
   },
+  "ET00526306|PRHN|20261221|259945": {
+   "open": true,
+   "what": "[Prasads] Avengers: Doomsday · Prasads Multiplex: Hyderabad · Mon 21 Dec 08:00 AM · MS-Infinity Vsn 3d · Infinity Vision 3D"
+  },
   "ET00526306|PRHN|20261222|259647": {
    "open": true,
    "what": "[Prasads] Avengers: Doomsday · Prasads Multiplex: Hyderabad · Tue 22 Dec 08:00 AM · MS-Infinity Vsn 3d · PCX Screen"
   },
+  "ET00526306|PRHN|20261222|259946": {
+   "open": true,
+   "what": "[Prasads] Avengers: Doomsday · Prasads Multiplex: Hyderabad · Tue 22 Dec 08:00 AM · MS-Infinity Vsn 3d · Infinity Vision 3D"
+  },
   "ET00526306|PRHN|20261223|259653": {
    "open": true,
    "what": "[Prasads] Avengers: Doomsday · Prasads Multiplex: Hyderabad · Wed 23 Dec 08:00 AM · MS-Infinity Vsn 3d · PCX Screen"
+  },
+  "ET00526306|PRHN|20261223|259947": {
+   "open": true,
+   "what": "[Prasads] Avengers: Doomsday · Prasads Multiplex: Hyderabad · Wed 23 Dec 08:00 AM · MS-Infinity Vsn 3d · Infinity Vision 3D"
   },
   "ET00526390|AMBH|20261219|122909": {
    "open": true,
