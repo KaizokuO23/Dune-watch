@@ -42,6 +42,7 @@ Sat 19 Dec, Sun 20 Dec, Mon 21 Dec, Tue 22 Dec, Wed 23 Dec
 | Avengers: Doomsday | Miraj Cinemas: Shalini Shivani, Kothapet | MS-Infinity Vsn 3d | (no label) | 3D EXECUTIVE ₹345, 3D GOLD ₹400 | Sat 19 Dec, Sun 20 Dec |
 | Avengers: Doomsday | MovieMax: AMR, ECIL Secunderabad | MS-Infinity Vsn 3d | LASER & 7.1 | 3D CLASSIC ₹345, 3D PRIME ₹345, 3D RECLINER ₹404 | Sat 19 Dec, Sun 20 Dec |
 | Avengers: Doomsday | PVR Lakeshore PXL 4K Laser ATMOS DTS-X Y Junction | MS-Infinity Vsn 3d | PXL | CLASSIC ROWS ₹359, LOUNGER ROWS ₹418, PRIME ROWS ₹359, RECLINER ROWS ₹418 | Sat 19 Dec, Sun 20 Dec |
+| Avengers: Doomsday | PVR Superplex Inorbit: LUXE, PXL, 4DX: Cyberabad | MS - Inf Vsn 4DX 3D | (no label) | CLASSIC ROWS ₹656 | Sat 19 Dec, Sun 20 Dec |
 | Avengers: Doomsday | PVR Superplex Inorbit: LUXE, PXL, 4DX: Cyberabad | MS - Inf Vsn 4DX 3D | 4DX | CLASSIC ROWS ₹656 | Sat 19 Dec, Sun 20 Dec |
 | Avengers: Doomsday | PVR Superplex Inorbit: LUXE, PXL, 4DX: Cyberabad | MS-Infinity Vsn 3d | PXL | LOUNGERS ROWS ₹538, PRIME ROWS ₹538, RECLINER ROWS ₹774 | Sat 19 Dec, Sun 20 Dec |
 | Avengers: Doomsday | PVR: Atrium Gachibowli, Hyderabad | MS-Infinity Vsn 3d | ATMOS | CLASSIC ₹345, RECLINER ₹404 | Sat 19 Dec, Sun 20 Dec |
