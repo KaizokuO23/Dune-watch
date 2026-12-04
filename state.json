@@ -216,6 +216,17 @@
     "3D GOLD ₹400"
    ]
   },
+  "Avengers: Doomsday | MovieMax: AMR, ECIL Secunderabad | 3D | ATMOS + LASER": {
+   "dates": [
+    "2026-12-19",
+    "2026-12-20"
+   ],
+   "seats": [
+    "3D CLASSIC ₹345",
+    "3D PRIME ₹345",
+    "3D RECLINER ₹404"
+   ]
+  },
   "Avengers: Doomsday | MovieMax: AMR, ECIL Secunderabad | MS-Infinity Vsn 3d | LASER & 7.1": {
    "dates": [
     "2026-12-19",
@@ -580,6 +591,12 @@
    "web_name": "avengers-doomsday-ms-infinity-vision-2d"
   },
   "ET00526289|20261219": {
+   "language": "English",
+   "movie": "Avengers: Doomsday",
+   "type": "3D",
+   "web_name": "avengers-doomsday-3d"
+  },
+  "ET00526289|20261220": {
    "language": "English",
    "movie": "Avengers: Doomsday",
    "type": "3D",
