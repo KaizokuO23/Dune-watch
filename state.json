@@ -84,6 +84,17 @@
     "LOUNGES ₹295"
    ]
   },
+  "Avengers: Doomsday | Cinepolis: DSL Virtue Mall Uppal, Hyderabad | 3D | (no label)": {
+   "dates": [
+    "2026-12-19",
+    "2026-12-20"
+   ],
+   "seats": [
+    "EXECUTIVE ₹345",
+    "NORMAL ₹345",
+    "VIP ₹400"
+   ]
+  },
   "Avengers: Doomsday | Cinepolis: DSL Virtue Mall Uppal, Hyderabad | MS-Infinity Vsn 3d | (no label)": {
    "dates": [
     "2026-12-19",
@@ -569,6 +580,12 @@
    "web_name": "avengers-doomsday-ms-infinity-vision-2d"
   },
   "ET00526289|20261219": {
+   "language": "English",
+   "movie": "Avengers: Doomsday",
+   "type": "3D",
+   "web_name": "avengers-doomsday-3d"
+  },
+  "ET00526289|20261220": {
    "language": "English",
    "movie": "Avengers: Doomsday",
    "type": "3D",
