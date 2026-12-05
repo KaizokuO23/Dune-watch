@@ -40,7 +40,7 @@ Sat 19 Dec, Sun 20 Dec, Mon 21 Dec, Tue 22 Dec, Wed 23 Dec
 | Avengers: Doomsday | Cineverse Multiplex: Uppal | MS - Infinity Vision | 4K RGB LASER LARGE SCREEN DOLBY 7.1 | GOLD ₹295, PLATINUM SOFA ₹354 | Sat 19 Dec, Sun 20 Dec |
 | Avengers: Doomsday | Cineverse Multiplex: Uppal | MS-Infinity Vsn 3d | 4K RGB LASER LARGE SCREEN DOLBY ATMOS | 3D GOLD ₹345, 3D PLATINUM SOFA ₹404 | Sat 19 Dec, Sun 20 Dec |
 | Avengers: Doomsday | INOX: Ashoka One, 4K LASER Dolby ATMOS: Kukatpally | MS-Infinity Vsn 3d | (no label) | EXECUTIVE ₹345, ROYALE ₹404 | Sat 19 Dec, Sun 20 Dec |
-| Avengers: Doomsday | Miraj Cinemas: Anand Mall and Movies, Narsingi | 3D | (no label) | 3D EXECUTIVE ₹345, 3D SOFA ₹345 | Sat 19 Dec |
+| Avengers: Doomsday | Miraj Cinemas: Anand Mall and Movies, Narsingi | 3D | (no label) | 3D EXECUTIVE ₹345, 3D SOFA ₹345 | Sat 19 Dec, Sun 20 Dec |
 | Avengers: Doomsday | Miraj Cinemas: CineTown, Miyapur | MS-Infinity Vsn 3d | (no label) | 3D EXECUTIVE ₹225, 3D EXECUTIVEP ₹225, 3D GOLD ₹285 | Sat 19 Dec, Sun 20 Dec |
 | Avengers: Doomsday | Miraj Cinemas: Geeta, Chandanagar | MS-Infinity Vsn 3d | (no label) | 3D EXECUTIVE ₹345 | Sat 19 Dec, Sun 20 Dec |
 | Avengers: Doomsday | Miraj Cinemas: Raghavendra, Malkajgiri | MS-Infinity Vsn 3d | (no label) | 3D EXECUTIVE ₹225, 3D EXECUTIVEP ₹225, 3D GOLD ₹285 | Sat 19 Dec, Sun 20 Dec |
