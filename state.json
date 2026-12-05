@@ -258,6 +258,17 @@
     "3D RECLINER ₹404"
    ]
   },
+  "Avengers: Doomsday | Movietime Cinemas: SKY Mall, Erragadda X Road | 3D | LASER + ATMOS": {
+   "dates": [
+    "2026-12-19",
+    "2026-12-20"
+   ],
+   "seats": [
+    "3D GOLD ₹345",
+    "3D SILVER ₹345",
+    "3D SOFA ₹400"
+   ]
+  },
   "Avengers: Doomsday | PVR Lakeshore PXL 4K Laser ATMOS DTS-X Y Junction | MS-Infinity Vsn 3d | PXL": {
    "dates": [
     "2026-12-19",
@@ -345,6 +356,15 @@
    ],
    "seats": [
     "4DX ₹479"
+   ]
+  },
+  "Avengers: Doomsday | Platinum Movietime Cinema: Gachibowli SLN Terminus | 3D | RECLINER": {
+   "dates": [
+    "2026-12-19",
+    "2026-12-20"
+   ],
+   "seats": [
+    "3D RECLINER ₹400"
    ]
   },
   "Avengers: Doomsday | Prasads Multiplex: Hyderabad | 2D | (no label)": {
@@ -791,7 +811,7 @@
    "what": "[AMB Gachibowli] Avengers: Doomsday · AMB Cinemas: Gachibowli · Sat 19 Dec 10:05 AM · MS - Infinity Vision · HDR BY BARCO"
   },
   "ET00526287|AMBH|20261219|122564": {
-   "open": false,
+   "open": true,
    "what": "[AMB Gachibowli] Avengers: Doomsday · AMB Cinemas: Gachibowli · Sat 19 Dec 07:40 PM · MS - Infinity Vision · HDR BY BARCO"
   },
   "ET00526287|AMBH|20261219|122565": {

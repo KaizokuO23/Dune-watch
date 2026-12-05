@@ -45,6 +45,7 @@ Sat 19 Dec, Sun 20 Dec, Mon 21 Dec, Tue 22 Dec, Wed 23 Dec
 | Avengers: Doomsday | Miraj Cinemas: Shalini Shivani, Kothapet | MS-Infinity Vsn 3d | (no label) | 3D EXECUTIVE ₹345, 3D GOLD ₹400 | Sat 19 Dec, Sun 20 Dec |
 | Avengers: Doomsday | MovieMax: AMR, ECIL Secunderabad | 3D | ATMOS + LASER | 3D CLASSIC ₹345, 3D PRIME ₹345, 3D RECLINER ₹404 | Sat 19 Dec, Sun 20 Dec |
 | Avengers: Doomsday | MovieMax: AMR, ECIL Secunderabad | MS-Infinity Vsn 3d | LASER & 7.1 | 3D CLASSIC ₹345, 3D PRIME ₹345, 3D RECLINER ₹404 | Sat 19 Dec, Sun 20 Dec |
+| Avengers: Doomsday | Movietime Cinemas: SKY Mall, Erragadda X Road | 3D | LASER + ATMOS | 3D GOLD ₹345, 3D SILVER ₹345, 3D SOFA ₹400 | Sat 19 Dec, Sun 20 Dec |
 | Avengers: Doomsday | PVR Lakeshore PXL 4K Laser ATMOS DTS-X Y Junction | MS-Infinity Vsn 3d | PXL | CLASSIC ROWS ₹359, LOUNGER ROWS ₹418, PRIME ROWS ₹359, RECLINER ROWS ₹418 | Sat 19 Dec, Sun 20 Dec |
 | Avengers: Doomsday | PVR Superplex Inorbit: LUXE, PXL, 4DX: Cyberabad | MS - Inf Vsn 4DX 3D | (no label) | CLASSIC ROWS ₹656 | Sat 19 Dec, Sun 20 Dec |
 | Avengers: Doomsday | PVR Superplex Inorbit: LUXE, PXL, 4DX: Cyberabad | MS - Inf Vsn 4DX 3D | 4DX | CLASSIC ROWS ₹656 | Sat 19 Dec, Sun 20 Dec |
@@ -54,6 +55,7 @@ Sat 19 Dec, Sun 20 Dec, Mon 21 Dec, Tue 22 Dec, Wed 23 Dec
 | Avengers: Doomsday | PVR: Irrum Manzil, Hyderabad | MS - Infinity Vision | (no label) | CLASSIC ₹295, RECLINER ₹354 | Sat 19 Dec, Sun 20 Dec |
 | Avengers: Doomsday | PVR: Next Galleria Mall, Panjagutta | MS-Infinity Vsn 3d | ATMOS | CLASSIC ₹345, RECLINER ₹404 | Sat 19 Dec, Sun 20 Dec |
 | Avengers: Doomsday | PVR: Nexus Mall Kukatpally, Hyderabad | MS - Inf Vsn 4DX 3D | 4DX | 4DX ₹479 | Sat 19 Dec, Sun 20 Dec |
+| Avengers: Doomsday | Platinum Movietime Cinema: Gachibowli SLN Terminus | 3D | RECLINER | 3D RECLINER ₹400 | Sat 19 Dec, Sun 20 Dec |
 | Avengers: Doomsday | Prasads Multiplex: Hyderabad | 2D | (no label) | EXECUTIVE ₹295 | Sat 19 Dec, Sun 20 Dec |
 | Avengers: Doomsday | Prasads Multiplex: Hyderabad | HDR By Barco | (no label) | EXECUTIVE ₹295 | Sat 19 Dec, Sun 20 Dec, Mon 21 Dec, Tue 22 Dec, Wed 23 Dec |
 | Avengers: Doomsday | Prasads Multiplex: Hyderabad | HDR By Barco | PCX HDR by BARCO | EXECUTIVE ₹295 | Sat 19 Dec, Sun 20 Dec, Mon 21 Dec, Tue 22 Dec, Wed 23 Dec |
