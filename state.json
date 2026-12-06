@@ -464,7 +464,8 @@
   "Avengers: Doomsday | Prasads Multiplex: Hyderabad | 2D | (no label)": {
    "dates": [
     "2026-12-19",
-    "2026-12-20"
+    "2026-12-20",
+    "2026-12-21"
    ],
    "seats": [
     "EXECUTIVE ₹295"
@@ -918,6 +919,10 @@
   "ET00439706|PRHN|20261220|260074": {
    "open": true,
    "what": "[Prasads] Avengers: Doomsday · Prasads Multiplex: Hyderabad · Sun 20 Dec 08:10 AM · 2D"
+  },
+  "ET00439706|PRHN|20261221|260076": {
+   "open": true,
+   "what": "[Prasads] Avengers: Doomsday · Prasads Multiplex: Hyderabad · Mon 21 Dec 08:10 AM · 2D"
   },
   "ET00491771|PRHN|20261219|259425": {
    "open": true,
