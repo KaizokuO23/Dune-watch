@@ -243,6 +243,22 @@
     "3D PLATINUM SOFA ₹404"
    ]
   },
+  "Avengers: Doomsday | Devi 70MM 4K Laser & Dolby Atmos: RTC X Roads | 3D | 4K DOLBY ATMOS": {
+   "dates": [
+    "2026-12-19",
+    "2026-12-20",
+    "2026-12-21",
+    "2026-12-22",
+    "2026-12-23",
+    "2026-12-24"
+   ],
+   "seats": [
+    "3D FIRST CLASS ₹180",
+    "3D LOWER BALCONY ₹280",
+    "3D SECOND CLASS ₹130",
+    "3D UPPER BALCONY ₹280"
+   ]
+  },
   "Avengers: Doomsday | INOX: Ashoka One, 4K LASER Dolby ATMOS: Kukatpally | MS-Infinity Vsn 3d | (no label)": {
    "dates": [
     "2026-12-19",
@@ -790,6 +806,12 @@
    "web_name": "avengers-doomsday-3d"
   },
   "ET00526289|20261223": {
+   "language": "English",
+   "movie": "Avengers: Doomsday",
+   "type": "3D",
+   "web_name": "avengers-doomsday-3d"
+  },
+  "ET00526289|20261224": {
    "language": "English",
    "movie": "Avengers: Doomsday",
    "type": "3D",
