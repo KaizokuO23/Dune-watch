@@ -93,6 +93,14 @@
     "LOUNGES ₹295"
    ]
   },
+  "Avengers: Doomsday | Aparna Cinemas: Nallagandla | 2D | VIP SCREEN": {
+   "dates": [
+    "2026-12-20"
+   ],
+   "seats": [
+    "GOLD ₹350"
+   ]
+  },
   "Avengers: Doomsday | Aparna Cinemas: Shamshabad | 2D | Infinity Vision Dolby Atmos": {
    "dates": [
     "2026-12-19",
@@ -1238,7 +1246,7 @@
    "what": "[Prasads] Dune: Part Three · Prasads Multiplex: Hyderabad · Wed 23 Dec 08:30 AM · HDR By Barco · PCX HDR by BARCO"
   },
   "ET00526396|PRHN|20261219|259413": {
-   "open": false,
+   "open": true,
    "what": "[Prasads] Avengers: Doomsday · Prasads Multiplex: Hyderabad · Sat 19 Dec 11:30 AM · HDR By Barco · PCX HDR by BARCO"
   },
   "ET00526396|PRHN|20261220|259419": {
