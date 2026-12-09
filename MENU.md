@@ -43,6 +43,7 @@ Sat 19 Dec, Sun 20 Dec, Mon 21 Dec, Tue 22 Dec, Wed 23 Dec, Thu 24 Dec
 | Avengers: Doomsday | Cinepolis: Lulu Mall, Hyderabad | MS-Infinity Vsn 3d | 2K LASER DOLBY 7.1 | NORMAL ₹345, VIP ₹400 | Sat 19 Dec, Sun 20 Dec |
 | Avengers: Doomsday | Cinepolis: Mantra Mall, Attapur | MS-Infinity Vsn 3d | (no label) | NORMAL ₹345, VIP ₹404 | Sat 19 Dec, Sun 20 Dec |
 | Avengers: Doomsday | Cinepolis: TNR North City, Suchitra, Hyderabad | MS-Infinity Vsn 3d | (no label) | EXECUTIVE ₹345, VIP ₹400 | Sat 19 Dec, Sun 20 Dec |
+| Avengers: Doomsday | Cinepolis: TNR North City, Suchitra, Hyderabad | MS-Infinity Vsn 3d | 2K LASER DOLBY 7.1 | EXECUTIVE ₹345, VIP ₹400 | Sat 19 Dec, Sun 20 Dec |
 | Avengers: Doomsday | Cinepolis: TNR North City, Suchitra, Hyderabad | MS-Infinity Vsn 3d | MACRO XE | EXECUTIVE ₹345 | Sat 19 Dec, Sun 20 Dec |
 | Avengers: Doomsday | Cineverse Multiplex: Uppal | MS - Infinity Vision | 4K RGB LASER LARGE SCREEN DOLBY 7.1 | GOLD ₹295, PLATINUM SOFA ₹354 | Sat 19 Dec, Sun 20 Dec |
 | Avengers: Doomsday | Cineverse Multiplex: Uppal | MS-Infinity Vsn 3d | 4K RGB LASER LARGE SCREEN DOLBY ATMOS | 3D GOLD ₹345, 3D PLATINUM SOFA ₹404 | Sat 19 Dec, Sun 20 Dec |
