@@ -86,6 +86,7 @@ Sat 19 Dec, Sun 20 Dec, Mon 21 Dec, Tue 22 Dec, Wed 23 Dec, Thu 24 Dec, Fri 25 D
 | Avengers: Doomsday | ROONGTA CINEMAS: NOVUM, NAMPALLY | 3D | DOLBY ATMOS | EXECUTIVE ₹205, ROYAL EXECUTIVE ₹205, SOFA (Non-Reclining) ₹255 | Sat 19 Dec, Sun 20 Dec |
 | Avengers: Doomsday | Sai Ranga70MM 4KLaser Dolby7.1 AirCooled: Miyapur | MS - Infinity Vision | Christie 4k Laser | DRESS CIRCLE ₹150, LOWER BALCONY ₹175, LOWER CLASS ₹50, UPPER BALCONY ₹175 | Sun 20 Dec |
 | Avengers: Doomsday | Sai Ranga70MM 4KLaser Dolby7.1 AirCooled: Miyapur | MS INFVSN 2D | Christie 4k Laser | DRESS CIRCLE ₹150, LOWER BALCONY ₹175, LOWER CLASS ₹50, UPPER BALCONY ₹175 | Sun 20 Dec |
+| Avengers: Doomsday | Tivoli Cinemas: Secunderabad | 2D | DOLBY 7.1 EXTREME  | GOLD LOWER ₹295, GOLD UPPER ₹295 | Sat 19 Dec, Sun 20 Dec |
 | Avengers: Doomsday | UK Cineplex: Nacharam, Hyderabad | 3D | (no label) | Gold ₹325, Silver ₹325 | Sat 19 Dec, Sun 20 Dec |
 | Dune: Part Three | AAA Cinemas: Ameerpet | 2D | LED SCREEN DOLBY ATMOS | GOLD ₹250, SEMI RECLINERS ₹300 | Sat 19 Dec, Sun 20 Dec |
 | Dune: Part Three | AMB Cinemas: Gachibowli | HDR By Barco | HDR BY BARCO | GOLD ₹295, LOUNGERS ₹295, PLATINUM ₹350 | Sat 19 Dec, Sun 20 Dec, Mon 21 Dec |
