@@ -648,7 +648,8 @@
     "2026-12-20",
     "2026-12-21",
     "2026-12-22",
-    "2026-12-23"
+    "2026-12-23",
+    "2026-12-25"
    ],
    "seats": [
     "GOLD + 3D GlassL ₹400"
@@ -781,7 +782,10 @@
     "2026-12-20",
     "2026-12-21",
     "2026-12-22",
-    "2026-12-23"
+    "2026-12-23",
+    "2026-12-25",
+    "2026-12-26",
+    "2026-12-27"
    ],
    "seats": [
     "GOLD ₹295"
@@ -874,6 +878,24 @@
    "type": "2D",
    "web_name": "dune-part-three"
   },
+  "ET00491771|20261225": {
+   "language": "English",
+   "movie": "Dune: Part Three",
+   "type": "2D",
+   "web_name": "dune-part-three"
+  },
+  "ET00491771|20261226": {
+   "language": "English",
+   "movie": "Dune: Part Three",
+   "type": "2D",
+   "web_name": "dune-part-three"
+  },
+  "ET00491771|20261227": {
+   "language": "English",
+   "movie": "Dune: Part Three",
+   "type": "2D",
+   "web_name": "dune-part-three"
+  },
   "ET00526287|20261219": {
    "language": "English",
    "movie": "Avengers: Doomsday",
@@ -953,6 +975,24 @@
    "web_name": "avengers-doomsday-ms-infinity-vsn-3d"
   },
   "ET00526306|20261223": {
+   "language": "English",
+   "movie": "Avengers: Doomsday",
+   "type": "MS-Infinity Vsn 3d",
+   "web_name": "avengers-doomsday-ms-infinity-vsn-3d"
+  },
+  "ET00526306|20261225": {
+   "language": "English",
+   "movie": "Avengers: Doomsday",
+   "type": "MS-Infinity Vsn 3d",
+   "web_name": "avengers-doomsday-ms-infinity-vsn-3d"
+  },
+  "ET00526306|20261226": {
+   "language": "English",
+   "movie": "Avengers: Doomsday",
+   "type": "MS-Infinity Vsn 3d",
+   "web_name": "avengers-doomsday-ms-infinity-vsn-3d"
+  },
+  "ET00526306|20261227": {
    "language": "English",
    "movie": "Avengers: Doomsday",
    "type": "MS-Infinity Vsn 3d",
@@ -1123,6 +1163,42 @@
   "ET00491771|PRHN|20261223|259654": {
    "open": true,
    "what": "[Prasads] Dune: Part Three · Prasads Multiplex: Hyderabad · Wed 23 Dec 11:05 AM · 2D · PCX Screen"
+  },
+  "ET00491771|PRHN|20261225|260183": {
+   "open": true,
+   "what": "[Prasads] Dune: Part Three · Prasads Multiplex: Hyderabad · Fri 25 Dec 11:05 AM · 2D · PCX Screen"
+  },
+  "ET00491771|PRHN|20261225|260185": {
+   "open": true,
+   "what": "[Prasads] Dune: Part Three · Prasads Multiplex: Hyderabad · Fri 25 Dec 05:20 PM · 2D · PCX Screen"
+  },
+  "ET00491771|PRHN|20261225|260187": {
+   "open": true,
+   "what": "[Prasads] Dune: Part Three · Prasads Multiplex: Hyderabad · Fri 25 Dec 11:35 PM · 2D · PCX Screen"
+  },
+  "ET00491771|PRHN|20261226|260189": {
+   "open": true,
+   "what": "[Prasads] Dune: Part Three · Prasads Multiplex: Hyderabad · Sat 26 Dec 11:05 AM · 2D · PCX Screen"
+  },
+  "ET00491771|PRHN|20261226|260191": {
+   "open": true,
+   "what": "[Prasads] Dune: Part Three · Prasads Multiplex: Hyderabad · Sat 26 Dec 05:20 PM · 2D · PCX Screen"
+  },
+  "ET00491771|PRHN|20261226|260193": {
+   "open": true,
+   "what": "[Prasads] Dune: Part Three · Prasads Multiplex: Hyderabad · Sat 26 Dec 11:35 PM · 2D · PCX Screen"
+  },
+  "ET00491771|PRHN|20261227|260195": {
+   "open": true,
+   "what": "[Prasads] Dune: Part Three · Prasads Multiplex: Hyderabad · Sun 27 Dec 11:05 AM · 2D · PCX Screen"
+  },
+  "ET00491771|PRHN|20261227|260197": {
+   "open": true,
+   "what": "[Prasads] Dune: Part Three · Prasads Multiplex: Hyderabad · Sun 27 Dec 05:20 PM · 2D · PCX Screen"
+  },
+  "ET00491771|PRHN|20261227|260199": {
+   "open": true,
+   "what": "[Prasads] Dune: Part Three · Prasads Multiplex: Hyderabad · Sun 27 Dec 11:35 PM · 2D · PCX Screen"
   },
   "ET00526287|AMBH|20261219|122563": {
    "open": false,
@@ -1295,6 +1371,18 @@
   "ET00526306|PRHN|20261223|260080": {
    "open": true,
    "what": "[Prasads] Avengers: Doomsday · Prasads Multiplex: Hyderabad · Wed 23 Dec 08:20 AM · MS-Infinity Vsn 3d · Infinity Vision 3D/BARCO 4K LASER"
+  },
+  "ET00526306|PRHN|20261225|260182": {
+   "open": true,
+   "what": "[Prasads] Avengers: Doomsday · Prasads Multiplex: Hyderabad · Fri 25 Dec 08:00 AM · MS-Infinity Vsn 3d · PCX Screen"
+  },
+  "ET00526306|PRHN|20261225|260184": {
+   "open": true,
+   "what": "[Prasads] Avengers: Doomsday · Prasads Multiplex: Hyderabad · Fri 25 Dec 02:15 PM · MS-Infinity Vsn 3d · PCX Screen"
+  },
+  "ET00526306|PRHN|20261225|260186": {
+   "open": true,
+   "what": "[Prasads] Avengers: Doomsday · Prasads Multiplex: Hyderabad · Fri 25 Dec 08:30 PM · MS-Infinity Vsn 3d · PCX Screen"
   },
   "ET00526390|AMBH|20261219|122909": {
    "open": true,
