@@ -15,7 +15,7 @@ Sat 19 Dec, Sun 20 Dec, Mon 21 Dec, Tue 22 Dec, Wed 23 Dec, Thu 24 Dec
 
 ## Types (formats)
 
-2D, 3D, 4DX, EPIQ, HDR By Barco, MS - Inf Vsn 4DX 3D, MS - Infinity Vision, MS-Infinity Vsn 3d
+2D, 3D, 4DX, EPIQ, HDR By Barco, MS - Inf Vsn 4DX 3D, MS - Infinity Vision, MS INFVSN 2D, MS-Infinity Vsn 3d
 
 ## Theatres and screens
 
@@ -23,9 +23,12 @@ Sat 19 Dec, Sun 20 Dec, Mon 21 Dec, Tue 22 Dec, Wed 23 Dec, Thu 24 Dec
 |---|---|---|---|---|---|
 | Avengers: Doomsday | AAA Cinemas: Ameerpet | 2D | LASER DOLBY DIGITAL 7.1 | GOLD ₹295, SEMI RECLINERS ₹350 | Sat 19 Dec, Sun 20 Dec |
 | Avengers: Doomsday | AAA Cinemas: Ameerpet | MS - Infinity Vision | LASER DOLBY ATMOS | GOLD ₹295, LOUNGERS ₹295, RECLINER ₹350 | Sat 19 Dec, Sun 20 Dec |
+| Avengers: Doomsday | AAA Cinemas: Ameerpet | MS INFVSN 2D | LASER DOLBY ATMOS | GOLD ₹295, LOUNGERS ₹295, RECLINER ₹350 | Sat 19 Dec, Sun 20 Dec |
 | Avengers: Doomsday | ALLU Cinemas: Kokapet | MS-Infinity Vsn 3d | LASER 4K ATMOS | 3D GOLD ₹335, 3D PLATINUM ₹390 | Sat 19 Dec, Sun 20 Dec, Mon 21 Dec, Tue 22 Dec, Wed 23 Dec |
 | Avengers: Doomsday | AMB Cinemas: Gachibowli | MS - Infinity Vision | BARCO FLAGSHIP LASER DOLBY ATMOS | GOLD ₹295, LOUNGERS ₹295, PLATINUM ₹350 | Sat 19 Dec, Sun 20 Dec, Mon 21 Dec |
 | Avengers: Doomsday | AMB Cinemas: Gachibowli | MS - Infinity Vision | HDR BY BARCO | GOLD ₹295, LOUNGERS ₹295, PLATINUM ₹350 | Sat 19 Dec, Sun 20 Dec, Mon 21 Dec |
+| Avengers: Doomsday | AMB Cinemas: Gachibowli | MS INFVSN 2D | BARCO FLAGSHIP LASER DOLBY ATMOS | GOLD ₹295, LOUNGERS ₹295, PLATINUM ₹350 | Sat 19 Dec, Sun 20 Dec, Mon 21 Dec |
+| Avengers: Doomsday | AMB Cinemas: Gachibowli | MS INFVSN 2D | HDR BY BARCO | GOLD ₹295, LOUNGERS ₹295, PLATINUM ₹350 | Sat 19 Dec, Sun 20 Dec, Mon 21 Dec |
 | Avengers: Doomsday | ART CINEMAS: Vanasthalipuram | 2D | 4K ATMOS | GOLD ₹295, RECLINERS ₹350 | Sat 19 Dec, Sun 20 Dec |
 | Avengers: Doomsday | ART CINEMAS: Vanasthalipuram | MS-Infinity Vsn 3d | EPIQ | 3D GOLD ₹345, 3D LOUNGERS ₹345, 3D RECLINERS ₹400 | Sat 19 Dec, Sun 20 Dec |
 | Avengers: Doomsday | Aparna Cinemas: Nallagandla | 2D | INFINITY VISION DOLBY ATMOS | EXECUTIVE ₹295, GOLD ₹350, LOUNGES ₹295 | Sat 19 Dec, Sun 20 Dec, Mon 21 Dec, Tue 22 Dec, Wed 23 Dec |
@@ -40,12 +43,14 @@ Sat 19 Dec, Sun 20 Dec, Mon 21 Dec, Tue 22 Dec, Wed 23 Dec, Thu 24 Dec
 | Avengers: Doomsday | Cinepolis: DSL Virtue Mall Uppal, Hyderabad | 3D | (no label) | EXECUTIVE ₹345, NORMAL ₹345, VIP ₹400 | Sat 19 Dec, Sun 20 Dec |
 | Avengers: Doomsday | Cinepolis: DSL Virtue Mall Uppal, Hyderabad | MS-Infinity Vsn 3d | (no label) | EXECUTIVE ₹345, NORMAL ₹345, VIP ₹400 | Sat 19 Dec, Sun 20 Dec |
 | Avengers: Doomsday | Cinepolis: Lulu Mall, Hyderabad | MS - Infinity Vision | 2K LASER DOLBY 7.1 | NORMAL ₹295, VIP ₹354 | Sat 19 Dec, Sun 20 Dec |
+| Avengers: Doomsday | Cinepolis: Lulu Mall, Hyderabad | MS INFVSN 2D | 2K LASER DOLBY 7.1 | NORMAL ₹295, VIP ₹354 | Sat 19 Dec, Sun 20 Dec |
 | Avengers: Doomsday | Cinepolis: Lulu Mall, Hyderabad | MS-Infinity Vsn 3d | 2K LASER DOLBY 7.1 | NORMAL ₹345, VIP ₹400 | Sat 19 Dec, Sun 20 Dec |
 | Avengers: Doomsday | Cinepolis: Mantra Mall, Attapur | MS-Infinity Vsn 3d | (no label) | NORMAL ₹345, VIP ₹404 | Sat 19 Dec, Sun 20 Dec |
 | Avengers: Doomsday | Cinepolis: TNR North City, Suchitra, Hyderabad | MS-Infinity Vsn 3d | (no label) | EXECUTIVE ₹345, VIP ₹400 | Sat 19 Dec, Sun 20 Dec |
 | Avengers: Doomsday | Cinepolis: TNR North City, Suchitra, Hyderabad | MS-Infinity Vsn 3d | 2K LASER DOLBY 7.1 | EXECUTIVE ₹345, VIP ₹400 | Sat 19 Dec, Sun 20 Dec |
 | Avengers: Doomsday | Cinepolis: TNR North City, Suchitra, Hyderabad | MS-Infinity Vsn 3d | MACRO XE | EXECUTIVE ₹345 | Sat 19 Dec, Sun 20 Dec |
 | Avengers: Doomsday | Cineverse Multiplex: Uppal | MS - Infinity Vision | 4K RGB LASER LARGE SCREEN DOLBY 7.1 | GOLD ₹295, PLATINUM SOFA ₹354 | Sat 19 Dec, Sun 20 Dec |
+| Avengers: Doomsday | Cineverse Multiplex: Uppal | MS INFVSN 2D | 4K RGB LASER LARGE SCREEN DOLBY 7.1 | GOLD ₹295, PLATINUM SOFA ₹354 | Sat 19 Dec, Sun 20 Dec |
 | Avengers: Doomsday | Cineverse Multiplex: Uppal | MS-Infinity Vsn 3d | 4K RGB LASER LARGE SCREEN DOLBY ATMOS | 3D GOLD ₹345, 3D PLATINUM SOFA ₹404 | Sat 19 Dec, Sun 20 Dec |
 | Avengers: Doomsday | Devi 70MM 4K Laser & Dolby Atmos: RTC X Roads | 3D | 4K DOLBY ATMOS | 3D FIRST CLASS ₹180, 3D LOWER BALCONY ₹280, 3D SECOND CLASS ₹130, 3D UPPER BALCONY ₹280 | Sat 19 Dec, Sun 20 Dec, Mon 21 Dec, Tue 22 Dec, Wed 23 Dec, Thu 24 Dec |
 | Avengers: Doomsday | INOX: Ashoka One, 4K LASER Dolby ATMOS: Kukatpally | MS-Infinity Vsn 3d | (no label) | EXECUTIVE ₹345, ROYALE ₹404 | Sat 19 Dec, Sun 20 Dec |
@@ -65,6 +70,7 @@ Sat 19 Dec, Sun 20 Dec, Mon 21 Dec, Tue 22 Dec, Wed 23 Dec, Thu 24 Dec
 | Avengers: Doomsday | PVR: Atrium Gachibowli, Hyderabad | MS-Infinity Vsn 3d | ATMOS | CLASSIC ₹345, RECLINER ₹404 | Sat 19 Dec, Sun 20 Dec |
 | Avengers: Doomsday | PVR: Irrum Manzil, Hyderabad | MS - Inf Vsn 4DX 3D | 4DX | 4DX ₹479 | Sat 19 Dec, Sun 20 Dec |
 | Avengers: Doomsday | PVR: Irrum Manzil, Hyderabad | MS - Infinity Vision | (no label) | CLASSIC ₹295, RECLINER ₹354 | Sat 19 Dec, Sun 20 Dec |
+| Avengers: Doomsday | PVR: Irrum Manzil, Hyderabad | MS INFVSN 2D | (no label) | CLASSIC ₹295, RECLINER ₹354 | Sat 19 Dec, Sun 20 Dec |
 | Avengers: Doomsday | PVR: Next Galleria Mall, Panjagutta | MS-Infinity Vsn 3d | ATMOS | CLASSIC ₹345, RECLINER ₹404 | Sat 19 Dec, Sun 20 Dec |
 | Avengers: Doomsday | PVR: Nexus Mall Kukatpally, Hyderabad | MS - Inf Vsn 4DX 3D | 4DX | 4DX ₹479 | Sat 19 Dec, Sun 20 Dec |
 | Avengers: Doomsday | PVR: RK Cineplex, Hyderabad | MS-Infinity Vsn 3d | ATMOS | CLASSIC ₹345, RECLINER ₹404 | Sat 19 Dec, Sun 20 Dec |
@@ -78,6 +84,7 @@ Sat 19 Dec, Sun 20 Dec, Mon 21 Dec, Tue 22 Dec, Wed 23 Dec, Thu 24 Dec
 | Avengers: Doomsday | Prasads Multiplex: Hyderabad | MS-Infinity Vsn 3d | PCX Screen | GOLD + 3D GlassL ₹400 | Sat 19 Dec, Sun 20 Dec, Mon 21 Dec, Tue 22 Dec, Wed 23 Dec |
 | Avengers: Doomsday | ROONGTA CINEMAS: NOVUM, NAMPALLY | 3D | DOLBY ATMOS | EXECUTIVE ₹205, ROYAL EXECUTIVE ₹205, SOFA (Non-Reclining) ₹255 | Sat 19 Dec, Sun 20 Dec |
 | Avengers: Doomsday | Sai Ranga70MM 4KLaser Dolby7.1 AirCooled: Miyapur | MS - Infinity Vision | Christie 4k Laser | DRESS CIRCLE ₹150, LOWER BALCONY ₹175, LOWER CLASS ₹50, UPPER BALCONY ₹175 | Sun 20 Dec |
+| Avengers: Doomsday | Sai Ranga70MM 4KLaser Dolby7.1 AirCooled: Miyapur | MS INFVSN 2D | Christie 4k Laser | DRESS CIRCLE ₹150, LOWER BALCONY ₹175, LOWER CLASS ₹50, UPPER BALCONY ₹175 | Sun 20 Dec |
 | Avengers: Doomsday | UK Cineplex: Nacharam, Hyderabad | 3D | (no label) | Gold ₹325, Silver ₹325 | Sat 19 Dec, Sun 20 Dec |
 | Dune: Part Three | AAA Cinemas: Ameerpet | 2D | LED SCREEN DOLBY ATMOS | GOLD ₹250, SEMI RECLINERS ₹300 | Sat 19 Dec, Sun 20 Dec |
 | Dune: Part Three | AMB Cinemas: Gachibowli | HDR By Barco | HDR BY BARCO | GOLD ₹295, LOUNGERS ₹295, PLATINUM ₹350 | Sat 19 Dec, Sun 20 Dec, Mon 21 Dec |

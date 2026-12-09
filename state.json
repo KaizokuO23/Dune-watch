@@ -21,6 +21,17 @@
     "RECLINER ₹350"
    ]
   },
+  "Avengers: Doomsday | AAA Cinemas: Ameerpet | MS INFVSN 2D | LASER DOLBY ATMOS": {
+   "dates": [
+    "2026-12-19",
+    "2026-12-20"
+   ],
+   "seats": [
+    "GOLD ₹295",
+    "LOUNGERS ₹295",
+    "RECLINER ₹350"
+   ]
+  },
   "Avengers: Doomsday | ALLU Cinemas: Kokapet | MS-Infinity Vsn 3d | LASER 4K ATMOS": {
    "dates": [
     "2026-12-19",
@@ -47,6 +58,30 @@
    ]
   },
   "Avengers: Doomsday | AMB Cinemas: Gachibowli | MS - Infinity Vision | HDR BY BARCO": {
+   "dates": [
+    "2026-12-19",
+    "2026-12-20",
+    "2026-12-21"
+   ],
+   "seats": [
+    "GOLD ₹295",
+    "LOUNGERS ₹295",
+    "PLATINUM ₹350"
+   ]
+  },
+  "Avengers: Doomsday | AMB Cinemas: Gachibowli | MS INFVSN 2D | BARCO FLAGSHIP LASER DOLBY ATMOS": {
+   "dates": [
+    "2026-12-19",
+    "2026-12-20",
+    "2026-12-21"
+   ],
+   "seats": [
+    "GOLD ₹295",
+    "LOUNGERS ₹295",
+    "PLATINUM ₹350"
+   ]
+  },
+  "Avengers: Doomsday | AMB Cinemas: Gachibowli | MS INFVSN 2D | HDR BY BARCO": {
    "dates": [
     "2026-12-19",
     "2026-12-20",
@@ -203,6 +238,16 @@
     "VIP ₹354"
    ]
   },
+  "Avengers: Doomsday | Cinepolis: Lulu Mall, Hyderabad | MS INFVSN 2D | 2K LASER DOLBY 7.1": {
+   "dates": [
+    "2026-12-19",
+    "2026-12-20"
+   ],
+   "seats": [
+    "NORMAL ₹295",
+    "VIP ₹354"
+   ]
+  },
   "Avengers: Doomsday | Cinepolis: Lulu Mall, Hyderabad | MS-Infinity Vsn 3d | 2K LASER DOLBY 7.1": {
    "dates": [
     "2026-12-19",
@@ -253,6 +298,16 @@
    ]
   },
   "Avengers: Doomsday | Cineverse Multiplex: Uppal | MS - Infinity Vision | 4K RGB LASER LARGE SCREEN DOLBY 7.1": {
+   "dates": [
+    "2026-12-19",
+    "2026-12-20"
+   ],
+   "seats": [
+    "GOLD ₹295",
+    "PLATINUM SOFA ₹354"
+   ]
+  },
+  "Avengers: Doomsday | Cineverse Multiplex: Uppal | MS INFVSN 2D | 4K RGB LASER LARGE SCREEN DOLBY 7.1": {
    "dates": [
     "2026-12-19",
     "2026-12-20"
@@ -468,6 +523,16 @@
     "RECLINER ₹354"
    ]
   },
+  "Avengers: Doomsday | PVR: Irrum Manzil, Hyderabad | MS INFVSN 2D | (no label)": {
+   "dates": [
+    "2026-12-19",
+    "2026-12-20"
+   ],
+   "seats": [
+    "CLASSIC ₹295",
+    "RECLINER ₹354"
+   ]
+  },
   "Avengers: Doomsday | PVR: Next Galleria Mall, Panjagutta | MS-Infinity Vsn 3d | ATMOS": {
    "dates": [
     "2026-12-19",
@@ -600,6 +665,17 @@
    ]
   },
   "Avengers: Doomsday | Sai Ranga70MM 4KLaser Dolby7.1 AirCooled: Miyapur | MS - Infinity Vision | Christie 4k Laser": {
+   "dates": [
+    "2026-12-20"
+   ],
+   "seats": [
+    "DRESS CIRCLE ₹150",
+    "LOWER BALCONY ₹175",
+    "LOWER CLASS ₹50",
+    "UPPER BALCONY ₹175"
+   ]
+  },
+  "Avengers: Doomsday | Sai Ranga70MM 4KLaser Dolby7.1 AirCooled: Miyapur | MS INFVSN 2D | Christie 4k Laser": {
    "dates": [
     "2026-12-20"
    ],
@@ -1036,87 +1112,87 @@
   },
   "ET00526287|AMBH|20261219|122563": {
    "open": false,
-   "what": "[AMB Gachibowli] Avengers: Doomsday · AMB Cinemas: Gachibowli · Sat 19 Dec 10:05 AM · MS - Infinity Vision · HDR BY BARCO"
+   "what": "[AMB Gachibowli] Avengers: Doomsday · AMB Cinemas: Gachibowli · Sat 19 Dec 10:05 AM · MS INFVSN 2D · HDR BY BARCO"
   },
   "ET00526287|AMBH|20261219|122564": {
    "open": false,
-   "what": "[AMB Gachibowli] Avengers: Doomsday · AMB Cinemas: Gachibowli · Sat 19 Dec 07:40 PM · MS - Infinity Vision · HDR BY BARCO"
+   "what": "[AMB Gachibowli] Avengers: Doomsday · AMB Cinemas: Gachibowli · Sat 19 Dec 07:40 PM · MS INFVSN 2D · HDR BY BARCO"
   },
   "ET00526287|AMBH|20261219|122565": {
    "open": false,
-   "what": "[AMB Gachibowli] Avengers: Doomsday · AMB Cinemas: Gachibowli · Sat 19 Dec 01:05 PM · MS - Infinity Vision · BARCO FLAGSHIP LASER DOLBY ATMOS"
+   "what": "[AMB Gachibowli] Avengers: Doomsday · AMB Cinemas: Gachibowli · Sat 19 Dec 01:05 PM · MS INFVSN 2D · BARCO FLAGSHIP LASER DOLBY ATMOS"
   },
   "ET00526287|AMBH|20261219|122566": {
    "open": false,
-   "what": "[AMB Gachibowli] Avengers: Doomsday · AMB Cinemas: Gachibowli · Sat 19 Dec 10:45 PM · MS - Infinity Vision · BARCO FLAGSHIP LASER DOLBY ATMOS"
+   "what": "[AMB Gachibowli] Avengers: Doomsday · AMB Cinemas: Gachibowli · Sat 19 Dec 10:45 PM · MS INFVSN 2D · BARCO FLAGSHIP LASER DOLBY ATMOS"
   },
   "ET00526287|AMBH|20261219|122908": {
    "open": false,
-   "what": "[AMB Gachibowli] Avengers: Doomsday · AMB Cinemas: Gachibowli · Sat 19 Dec 01:15 PM · MS - Infinity Vision · HDR BY BARCO"
+   "what": "[AMB Gachibowli] Avengers: Doomsday · AMB Cinemas: Gachibowli · Sat 19 Dec 01:15 PM · MS INFVSN 2D · HDR BY BARCO"
   },
   "ET00526287|AMBH|20261219|122916": {
    "open": false,
-   "what": "[AMB Gachibowli] Avengers: Doomsday · AMB Cinemas: Gachibowli · Sat 19 Dec 04:15 PM · MS - Infinity Vision · BARCO FLAGSHIP LASER DOLBY ATMOS"
+   "what": "[AMB Gachibowli] Avengers: Doomsday · AMB Cinemas: Gachibowli · Sat 19 Dec 04:15 PM · MS INFVSN 2D · BARCO FLAGSHIP LASER DOLBY ATMOS"
   },
   "ET00526287|AMBH|20261219|122917": {
    "open": false,
-   "what": "[AMB Gachibowli] Avengers: Doomsday · AMB Cinemas: Gachibowli · Sat 19 Dec 07:25 PM · MS - Infinity Vision · BARCO FLAGSHIP LASER DOLBY ATMOS"
+   "what": "[AMB Gachibowli] Avengers: Doomsday · AMB Cinemas: Gachibowli · Sat 19 Dec 07:25 PM · MS INFVSN 2D · BARCO FLAGSHIP LASER DOLBY ATMOS"
   },
   "ET00526287|AMBH|20261219|123131": {
    "open": false,
-   "what": "[AMB Gachibowli] Avengers: Doomsday · AMB Cinemas: Gachibowli · Sat 19 Dec 10:00 AM · MS - Infinity Vision · BARCO FLAGSHIP LASER DOLBY ATMOS"
+   "what": "[AMB Gachibowli] Avengers: Doomsday · AMB Cinemas: Gachibowli · Sat 19 Dec 10:00 AM · MS INFVSN 2D · BARCO FLAGSHIP LASER DOLBY ATMOS"
   },
   "ET00526287|AMBH|20261220|122567": {
    "open": false,
-   "what": "[AMB Gachibowli] Avengers: Doomsday · AMB Cinemas: Gachibowli · Sun 20 Dec 10:05 AM · MS - Infinity Vision · HDR BY BARCO"
+   "what": "[AMB Gachibowli] Avengers: Doomsday · AMB Cinemas: Gachibowli · Sun 20 Dec 10:05 AM · MS INFVSN 2D · HDR BY BARCO"
   },
   "ET00526287|AMBH|20261220|122568": {
    "open": false,
-   "what": "[AMB Gachibowli] Avengers: Doomsday · AMB Cinemas: Gachibowli · Sun 20 Dec 07:40 PM · MS - Infinity Vision · HDR BY BARCO"
+   "what": "[AMB Gachibowli] Avengers: Doomsday · AMB Cinemas: Gachibowli · Sun 20 Dec 07:40 PM · MS INFVSN 2D · HDR BY BARCO"
   },
   "ET00526287|AMBH|20261220|122569": {
    "open": false,
-   "what": "[AMB Gachibowli] Avengers: Doomsday · AMB Cinemas: Gachibowli · Sun 20 Dec 01:05 PM · MS - Infinity Vision · BARCO FLAGSHIP LASER DOLBY ATMOS"
+   "what": "[AMB Gachibowli] Avengers: Doomsday · AMB Cinemas: Gachibowli · Sun 20 Dec 01:05 PM · MS INFVSN 2D · BARCO FLAGSHIP LASER DOLBY ATMOS"
   },
   "ET00526287|AMBH|20261220|122570": {
    "open": false,
-   "what": "[AMB Gachibowli] Avengers: Doomsday · AMB Cinemas: Gachibowli · Sun 20 Dec 10:45 PM · MS - Infinity Vision · BARCO FLAGSHIP LASER DOLBY ATMOS"
+   "what": "[AMB Gachibowli] Avengers: Doomsday · AMB Cinemas: Gachibowli · Sun 20 Dec 10:45 PM · MS INFVSN 2D · BARCO FLAGSHIP LASER DOLBY ATMOS"
   },
   "ET00526287|AMBH|20261220|122918": {
    "open": false,
-   "what": "[AMB Gachibowli] Avengers: Doomsday · AMB Cinemas: Gachibowli · Sun 20 Dec 01:15 PM · MS - Infinity Vision · HDR BY BARCO"
+   "what": "[AMB Gachibowli] Avengers: Doomsday · AMB Cinemas: Gachibowli · Sun 20 Dec 01:15 PM · MS INFVSN 2D · HDR BY BARCO"
   },
   "ET00526287|AMBH|20261220|122927": {
    "open": false,
-   "what": "[AMB Gachibowli] Avengers: Doomsday · AMB Cinemas: Gachibowli · Sun 20 Dec 04:15 PM · MS - Infinity Vision · BARCO FLAGSHIP LASER DOLBY ATMOS"
+   "what": "[AMB Gachibowli] Avengers: Doomsday · AMB Cinemas: Gachibowli · Sun 20 Dec 04:15 PM · MS INFVSN 2D · BARCO FLAGSHIP LASER DOLBY ATMOS"
   },
   "ET00526287|AMBH|20261220|122928": {
    "open": false,
-   "what": "[AMB Gachibowli] Avengers: Doomsday · AMB Cinemas: Gachibowli · Sun 20 Dec 07:20 PM · MS - Infinity Vision · BARCO FLAGSHIP LASER DOLBY ATMOS"
+   "what": "[AMB Gachibowli] Avengers: Doomsday · AMB Cinemas: Gachibowli · Sun 20 Dec 07:20 PM · MS INFVSN 2D · BARCO FLAGSHIP LASER DOLBY ATMOS"
   },
   "ET00526287|AMBH|20261220|123132": {
    "open": false,
-   "what": "[AMB Gachibowli] Avengers: Doomsday · AMB Cinemas: Gachibowli · Sun 20 Dec 10:00 AM · MS - Infinity Vision · BARCO FLAGSHIP LASER DOLBY ATMOS"
+   "what": "[AMB Gachibowli] Avengers: Doomsday · AMB Cinemas: Gachibowli · Sun 20 Dec 10:00 AM · MS INFVSN 2D · BARCO FLAGSHIP LASER DOLBY ATMOS"
   },
   "ET00526287|AMBH|20261221|123564": {
    "open": true,
-   "what": "[AMB Gachibowli] Avengers: Doomsday · AMB Cinemas: Gachibowli · Mon 21 Dec 10:05 AM · MS - Infinity Vision · HDR BY BARCO"
+   "what": "[AMB Gachibowli] Avengers: Doomsday · AMB Cinemas: Gachibowli · Mon 21 Dec 10:05 AM · MS INFVSN 2D · HDR BY BARCO"
   },
   "ET00526287|AMBH|20261221|123565": {
    "open": true,
-   "what": "[AMB Gachibowli] Avengers: Doomsday · AMB Cinemas: Gachibowli · Mon 21 Dec 01:15 PM · MS - Infinity Vision · HDR BY BARCO"
+   "what": "[AMB Gachibowli] Avengers: Doomsday · AMB Cinemas: Gachibowli · Mon 21 Dec 01:15 PM · MS INFVSN 2D · HDR BY BARCO"
   },
   "ET00526287|AMBH|20261221|123567": {
    "open": true,
-   "what": "[AMB Gachibowli] Avengers: Doomsday · AMB Cinemas: Gachibowli · Mon 21 Dec 07:40 PM · MS - Infinity Vision · HDR BY BARCO"
+   "what": "[AMB Gachibowli] Avengers: Doomsday · AMB Cinemas: Gachibowli · Mon 21 Dec 07:40 PM · MS INFVSN 2D · HDR BY BARCO"
   },
   "ET00526287|AMBH|20261221|123571": {
    "open": true,
-   "what": "[AMB Gachibowli] Avengers: Doomsday · AMB Cinemas: Gachibowli · Mon 21 Dec 04:15 PM · MS - Infinity Vision · BARCO FLAGSHIP LASER DOLBY ATMOS"
+   "what": "[AMB Gachibowli] Avengers: Doomsday · AMB Cinemas: Gachibowli · Mon 21 Dec 04:15 PM · MS INFVSN 2D · BARCO FLAGSHIP LASER DOLBY ATMOS"
   },
   "ET00526287|AMBH|20261221|123573": {
    "open": true,
-   "what": "[AMB Gachibowli] Avengers: Doomsday · AMB Cinemas: Gachibowli · Mon 21 Dec 10:45 PM · MS - Infinity Vision · BARCO FLAGSHIP LASER DOLBY ATMOS"
+   "what": "[AMB Gachibowli] Avengers: Doomsday · AMB Cinemas: Gachibowli · Mon 21 Dec 10:45 PM · MS INFVSN 2D · BARCO FLAGSHIP LASER DOLBY ATMOS"
   },
   "ET00526306|ALUC|20261219|7048": {
    "open": false,
