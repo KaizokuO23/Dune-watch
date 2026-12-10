@@ -87,6 +87,7 @@ Sat 19 Dec, Sun 20 Dec, Mon 21 Dec, Tue 22 Dec, Wed 23 Dec, Thu 24 Dec, Fri 25 D
 | Avengers: Doomsday | ROONGTA CINEMAS: NOVUM, NAMPALLY | 3D | DOLBY ATMOS | EXECUTIVE ₹205, ROYAL EXECUTIVE ₹205, SOFA (Non-Reclining) ₹255 | Sat 19 Dec, Sun 20 Dec |
 | Avengers: Doomsday | Sai Ranga70MM 4KLaser Dolby7.1 AirCooled: Miyapur | MS - Infinity Vision | Christie 4k Laser | DRESS CIRCLE ₹150, LOWER BALCONY ₹175, LOWER CLASS ₹50, UPPER BALCONY ₹175 | Sun 20 Dec |
 | Avengers: Doomsday | Sai Ranga70MM 4KLaser Dolby7.1 AirCooled: Miyapur | MS INFVSN 2D | Christie 4k Laser | DRESS CIRCLE ₹150, LOWER BALCONY ₹175, LOWER CLASS ₹50, UPPER BALCONY ₹175 | Sun 20 Dec |
+| Avengers: Doomsday | Sri Sai Ram 70mm A/C 4k RGB Dolby 7.1:Malkajgiri | MS-Infinity Vsn 3d | 4K RGB Dolby 7.1  | Gold ₹190, Platinum ₹215, Silver ₹90 | Sat 19 Dec, Sun 20 Dec |
 | Avengers: Doomsday | Sudarshan 35MM 4k Laser & Dolby Atmos: RTC X Roads | 2D | 4K DOLBY ATMOS | FIRST CLASS ₹150, LOWER BALCONY ₹250, SECOND CLASS ₹100, UPPER BALCONY ₹250 | Sat 19 Dec, Sun 20 Dec, Mon 21 Dec, Tue 22 Dec, Wed 23 Dec, Thu 24 Dec |
 | Avengers: Doomsday | Tivoli Cinemas: Secunderabad | 2D | DOLBY 7.1 EXTREME  | GOLD LOWER ₹295, GOLD UPPER ₹295 | Sat 19 Dec, Sun 20 Dec |
 | Avengers: Doomsday | UK Cineplex: Nacharam, Hyderabad | 3D | (no label) | Gold ₹325, Silver ₹325 | Sat 19 Dec, Sun 20 Dec |
