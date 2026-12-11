@@ -107,6 +107,7 @@ Sat 19 Dec, Sun 20 Dec, Mon 21 Dec, Tue 22 Dec, Wed 23 Dec, Thu 24 Dec, Fri 25 D
 | Dune: Part Three | Cinepolis: TNR North City, Suchitra, Hyderabad | 2D | MACRO XE | EXECUTIVE ₹295 | Sat 19 Dec, Sun 20 Dec |
 | Dune: Part Three | Cineverse Multiplex: Uppal | 2D | 2K DOLBY | GOLD ₹295, PLATINUM SOFA ₹350 | Sat 19 Dec, Sun 20 Dec |
 | Dune: Part Three | JP Cinemas: Chandanagar | 2D | DOLBY ATMOS RGB LASER | GOLD ₹250, RECLINER ₹300 | Sat 19 Dec, Sun 20 Dec |
+| Dune: Part Three | MovieMax: AMR, ECIL Secunderabad | 2D | ATMOS | CLASSIC ₹250, PRIME ₹295, RECLINER ₹354 | Sat 19 Dec, Sun 20 Dec |
 | Dune: Part Three | PVR Superplex Inorbit: LUXE, PXL, 4DX: Cyberabad | 4DX | (no label) | CLASSIC ROWS ₹590 | Sat 19 Dec, Sun 20 Dec |
 | Dune: Part Three | PVR Superplex Inorbit: LUXE, PXL, 4DX: Cyberabad | 4DX | 4DX | CLASSIC ROWS ₹590 | Sat 19 Dec, Sun 20 Dec |
 | Dune: Part Three | PVR: Irrum Manzil, Hyderabad | 4DX | 4DX | 4DX ₹413 | Sat 19 Dec, Sun 20 Dec |
