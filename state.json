@@ -382,6 +382,15 @@
     "3D UPPER BALCONY ₹205"
    ]
   },
+  "Avengers: Doomsday | INOX GVK One, Banjara Hills: Hyderabad | 3D | ATMOS": {
+   "dates": [
+    "2026-12-19"
+   ],
+   "seats": [
+    "Executive ₹345",
+    "Royal ₹404"
+   ]
+  },
   "Avengers: Doomsday | INOX: Ashoka One, 4K LASER Dolby ATMOS: Kukatpally | MS-Infinity Vsn 3d | (no label)": {
    "dates": [
     "2026-12-19",
@@ -390,6 +399,15 @@
    "seats": [
     "EXECUTIVE ₹345",
     "ROYALE ₹404"
+   ]
+  },
+  "Avengers: Doomsday | INOX: GSM Mall, Hyderabad | 3D | ATMOS": {
+   "dates": [
+    "2026-12-19"
+   ],
+   "seats": [
+    "EXECUTIVE ₹345",
+    "ROYAL ₹404"
    ]
   },
   "Avengers: Doomsday | JP Cinemas: Chandanagar | 3D | DOLBY ATMOS RGB LASER": {
@@ -928,6 +946,25 @@
     "PLATINUM SOFA ₹350"
    ]
   },
+  "Dune: Part Three | INOX: GSM Mall, Hyderabad | 2D | ATMOS": {
+   "dates": [
+    "2026-12-19",
+    "2026-12-20"
+   ],
+   "seats": [
+    "EXECUTIVE ₹295",
+    "ROYAL ₹354"
+   ]
+  },
+  "Dune: Part Three | INOX: Maheshwari Parmeshwari Mall, Kachiguda | 2D | (no label)": {
+   "dates": [
+    "2026-12-19",
+    "2026-12-20"
+   ],
+   "seats": [
+    "Executive ₹295"
+   ]
+  },
   "Dune: Part Three | JP Cinemas: Chandanagar | 2D | DOLBY ATMOS RGB LASER": {
    "dates": [
     "2026-12-19",
@@ -947,6 +984,23 @@
     "CLASSIC ₹250",
     "PRIME ₹295",
     "RECLINER ₹354"
+   ]
+  },
+  "Dune: Part Three | PVR ICON: Hitech, Madhapur, Hyderabad | 2D | (no label)": {
+   "dates": [
+    "2026-12-19"
+   ],
+   "seats": [
+    "CLASSIC ₹295",
+    "RECLINER ₹354"
+   ]
+  },
+  "Dune: Part Three | PVR Superplex Inorbit: LUXE, PXL, 4DX: Cyberabad | 2D | (no label)": {
+   "dates": [
+    "2026-12-19"
+   ],
+   "seats": [
+    "CLASSIC ₹295"
    ]
   },
   "Dune: Part Three | PVR Superplex Inorbit: LUXE, PXL, 4DX: Cyberabad | 4DX | (no label)": {
