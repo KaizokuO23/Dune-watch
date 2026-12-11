@@ -487,6 +487,16 @@
     "3D RECLINER ₹404"
    ]
   },
+  "Avengers: Doomsday | MovieMax: AMR, ECIL Secunderabad | 3D | DOLBY 7.1  ": {
+   "dates": [
+    "2026-12-19"
+   ],
+   "seats": [
+    "3D CLASSIC ₹345",
+    "3D PRIME ₹345",
+    "3D RECLINER ₹404"
+   ]
+  },
   "Avengers: Doomsday | MovieMax: AMR, ECIL Secunderabad | MS-Infinity Vsn 3d | LASER & 7.1": {
    "dates": [
     "2026-12-19",
@@ -850,6 +860,15 @@
     "PLATINUM ₹350"
    ]
   },
+  "Dune: Part Three | ART CINEMAS: Vanasthalipuram | 2D | 4K ATMOS": {
+   "dates": [
+    "2026-12-20"
+   ],
+   "seats": [
+    "GOLD ₹295",
+    "RECLINERS ₹350"
+   ]
+  },
   "Dune: Part Three | ART CINEMAS: Vanasthalipuram | EPIQ | EPIQ": {
    "dates": [
     "2026-12-19",
@@ -1120,7 +1139,8 @@
   },
   "Dune: Part Three | PVR: Musarambagh, Hyderabad | 2D | (no label)": {
    "dates": [
-    "2026-12-19"
+    "2026-12-19",
+    "2026-12-20"
    ],
    "seats": [
     "CLASSIC ₹295",
@@ -1138,7 +1158,8 @@
   },
   "Dune: Part Three | PVR: Preston, Gachibowli Hyderabad | 2D | ATMOS": {
    "dates": [
-    "2026-12-19"
+    "2026-12-19",
+    "2026-12-20"
    ],
    "seats": [
     "CLASSIC ₹295"
