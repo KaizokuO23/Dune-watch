@@ -92,11 +92,14 @@ Sat 19 Dec, Sun 20 Dec, Mon 21 Dec, Tue 22 Dec, Wed 23 Dec, Thu 24 Dec, Fri 25 D
 | Avengers: Doomsday | Sudarshan 35MM 4k Laser & Dolby Atmos: RTC X Roads | 2D | 4K DOLBY ATMOS | FIRST CLASS ₹150, LOWER BALCONY ₹250, SECOND CLASS ₹100, UPPER BALCONY ₹250 | Sat 19 Dec, Sun 20 Dec, Mon 21 Dec, Tue 22 Dec, Wed 23 Dec, Thu 24 Dec |
 | Avengers: Doomsday | Tivoli Cinemas: Secunderabad | 2D | DOLBY 7.1 EXTREME  | GOLD LOWER ₹295, GOLD UPPER ₹295 | Sat 19 Dec, Sun 20 Dec |
 | Avengers: Doomsday | UK Cineplex: Nacharam, Hyderabad | 3D | (no label) | Gold ₹325, Silver ₹325 | Sat 19 Dec, Sun 20 Dec |
+| Dune: Part Three | AAA Cinemas: Ameerpet | 2D | LASER DOLBY ATMOS | GOLD ₹250, LOUNGERS ₹250, RECLINER ₹350 | Sat 19 Dec, Sun 20 Dec |
+| Dune: Part Three | AAA Cinemas: Ameerpet | 2D | LASER DOLBY DIGITAL 7.1 | GOLD ₹250, SEMI RECLINERS ₹300 | Sat 19 Dec, Sun 20 Dec |
 | Dune: Part Three | AAA Cinemas: Ameerpet | 2D | LED SCREEN DOLBY ATMOS | GOLD ₹250, SEMI RECLINERS ₹300 | Sat 19 Dec, Sun 20 Dec |
 | Dune: Part Three | AMB Cinemas: Gachibowli | 2D | BARCO FLAGSHIP LASER DOLBY ATMOS | GOLD ₹295, LOUNGERS ₹295, PLATINUM ₹350 | Sat 19 Dec, Sun 20 Dec |
 | Dune: Part Three | AMB Cinemas: Gachibowli | HDR By Barco | HDR BY BARCO | GOLD ₹295, LOUNGERS ₹295, PLATINUM ₹350 | Sat 19 Dec, Sun 20 Dec, Mon 21 Dec |
 | Dune: Part Three | ART CINEMAS: Vanasthalipuram | EPIQ | EPIQ | GOLD ₹295, LOUNGERS ₹295, RECLINERS ₹350 | Sat 19 Dec, Sun 20 Dec |
 | Dune: Part Three | Aparna Cinemas: Nallagandla | 2D | 4K DOLBY ATMOS | EXECUTIVE ₹295, GOLD ₹350 | Sat 19 Dec, Sun 20 Dec, Mon 21 Dec, Tue 22 Dec, Wed 23 Dec, Thu 24 Dec |
+| Dune: Part Three | Aparna Cinemas: Shamshabad | 2D | Largescreen Atms | CLASSIC ₹295, GOLD ₹350, LOUNGES ₹295 | Mon 21 Dec |
 | Dune: Part Three | Asian Cinemart: RC Puram | 2D | 4K DOLBY 7.1 | PLATINUM ₹250, SOFA ₹300 | Sat 19 Dec, Sun 20 Dec |
 | Dune: Part Three | Asian Cineplanet Multiplex: Kompally | 2D | SCREEN 2 | GOLD ₹200, GOLD ₹250 | Sat 19 Dec, Sun 20 Dec |
 | Dune: Part Three | Asian Cineplanet Multiplex: Kompally | 2D | SCREEN 3 | GOLD ₹200, GOLD ₹250 | Sat 19 Dec, Sun 20 Dec |

@@ -776,6 +776,27 @@
     "Silver ₹325"
    ]
   },
+  "Dune: Part Three | AAA Cinemas: Ameerpet | 2D | LASER DOLBY ATMOS": {
+   "dates": [
+    "2026-12-19",
+    "2026-12-20"
+   ],
+   "seats": [
+    "GOLD ₹250",
+    "LOUNGERS ₹250",
+    "RECLINER ₹350"
+   ]
+  },
+  "Dune: Part Three | AAA Cinemas: Ameerpet | 2D | LASER DOLBY DIGITAL 7.1": {
+   "dates": [
+    "2026-12-19",
+    "2026-12-20"
+   ],
+   "seats": [
+    "GOLD ₹250",
+    "SEMI RECLINERS ₹300"
+   ]
+  },
   "Dune: Part Three | AAA Cinemas: Ameerpet | 2D | LED SCREEN DOLBY ATMOS": {
    "dates": [
     "2026-12-19",
@@ -832,6 +853,16 @@
    "seats": [
     "EXECUTIVE ₹295",
     "GOLD ₹350"
+   ]
+  },
+  "Dune: Part Three | Aparna Cinemas: Shamshabad | 2D | Largescreen Atms": {
+   "dates": [
+    "2026-12-21"
+   ],
+   "seats": [
+    "CLASSIC ₹295",
+    "GOLD ₹350",
+    "LOUNGES ₹295"
    ]
   },
   "Dune: Part Three | Asian Cinemart: RC Puram | 2D | 4K DOLBY 7.1": {
