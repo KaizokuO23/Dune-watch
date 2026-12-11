@@ -77,6 +77,7 @@ Sat 19 Dec, Sun 20 Dec, Mon 21 Dec, Tue 22 Dec, Wed 23 Dec, Thu 24 Dec, Fri 25 D
 | Avengers: Doomsday | PVR Superplex Inorbit: LUXE, PXL, 4DX: Cyberabad | MS - Inf Vsn 4DX 3D | 4DX | CLASSIC ROWS ₹656 | Sat 19 Dec, Sun 20 Dec |
 | Avengers: Doomsday | PVR Superplex Inorbit: LUXE, PXL, 4DX: Cyberabad | MS-Infinity Vsn 3d | PXL | LOUNGERS ROWS ₹538, PRIME ROWS ₹538, RECLINER ROWS ₹774 | Sat 19 Dec, Sun 20 Dec |
 | Avengers: Doomsday | PVR: Atrium Gachibowli, Hyderabad | MS-Infinity Vsn 3d | ATMOS | CLASSIC ₹345, RECLINER ₹404 | Sat 19 Dec, Sun 20 Dec |
+| Avengers: Doomsday | PVR: HSR ARC Hyderabad | 3D | (no label) | CLASSIC ROWS ₹345, CLASSIS PLUS ROWS ₹345, LOUNGERS ROWS ₹404, PRIME ROWS ₹345, RECLINER ROWS ₹404 | Sat 19 Dec |
 | Avengers: Doomsday | PVR: Irrum Manzil, Hyderabad | MS - Inf Vsn 4DX 3D | 4DX | 4DX ₹479 | Sat 19 Dec, Sun 20 Dec |
 | Avengers: Doomsday | PVR: Irrum Manzil, Hyderabad | MS - Infinity Vision | (no label) | CLASSIC ₹295, RECLINER ₹354 | Sat 19 Dec, Sun 20 Dec |
 | Avengers: Doomsday | PVR: Irrum Manzil, Hyderabad | MS INFVSN 2D | (no label) | CLASSIC ₹295, RECLINER ₹354 | Sat 19 Dec, Sun 20 Dec |
@@ -138,7 +139,7 @@ Sat 19 Dec, Sun 20 Dec, Mon 21 Dec, Tue 22 Dec, Wed 23 Dec, Thu 24 Dec, Fri 25 D
 | Dune: Part Three | PVR: Nexus Mall Kukatpally, Hyderabad | 2D | (no label) | CLASSIC ₹295, RECLINER ₹354 | Sat 19 Dec, Sun 20 Dec |
 | Dune: Part Three | PVR: Nexus Mall Kukatpally, Hyderabad | 4DX | 4DX | 4DX ₹413 | Sat 19 Dec, Sun 20 Dec |
 | Dune: Part Three | PVR: Preston, Gachibowli Hyderabad | 2D | ATMOS | CLASSIC ₹295 | Sat 19 Dec, Sun 20 Dec |
-| Dune: Part Three | PVR: RK Cineplex, Hyderabad | 2D | (no label) | CLASSIC ₹295, RECLINER ₹354 | Sat 19 Dec |
+| Dune: Part Three | PVR: RK Cineplex, Hyderabad | 2D | (no label) | CLASSIC ₹295, RECLINER ₹354 | Sat 19 Dec, Sun 20 Dec |
 | Dune: Part Three | Platinum Movietime Cinema: Gachibowli SLN Terminus | 2D | RECLINER | RECLINER ₹350 | Sat 19 Dec, Sun 20 Dec |
 | Dune: Part Three | Prasads Multiplex: Hyderabad | 2D | PCX Screen | GOLD ₹295 | Sat 19 Dec, Sun 20 Dec, Mon 21 Dec, Tue 22 Dec, Wed 23 Dec, Fri 25 Dec, Sat 26 Dec, Sun 27 Dec |
 | Dune: Part Three | Prasads Multiplex: Hyderabad | HDR By Barco | (no label) | EXECUTIVE ₹295 | Sat 19 Dec, Sun 20 Dec, Mon 21 Dec, Tue 22 Dec, Wed 23 Dec |
