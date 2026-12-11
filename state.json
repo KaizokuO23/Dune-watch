@@ -786,6 +786,17 @@
     "SEMI RECLINERS ₹300"
    ]
   },
+  "Dune: Part Three | AMB Cinemas: Gachibowli | 2D | BARCO FLAGSHIP LASER DOLBY ATMOS": {
+   "dates": [
+    "2026-12-19",
+    "2026-12-20"
+   ],
+   "seats": [
+    "GOLD ₹295",
+    "LOUNGERS ₹295",
+    "PLATINUM ₹350"
+   ]
+  },
   "Dune: Part Three | AMB Cinemas: Gachibowli | HDR By Barco | HDR BY BARCO": {
    "dates": [
     "2026-12-19",
@@ -1316,6 +1327,30 @@
   "ET00439706|PRHN|20261223|260079": {
    "open": true,
    "what": "[Prasads] Avengers: Doomsday · Prasads Multiplex: Hyderabad · Wed 23 Dec 08:10 AM · 2D"
+  },
+  "ET00491771|AMBH|20261219|122911": {
+   "open": true,
+   "what": "[AMB Gachibowli] Dune: Part Three · AMB Cinemas: Gachibowli · Sat 19 Dec 10:20 AM · 2D · BARCO FLAGSHIP LASER DOLBY ATMOS"
+  },
+  "ET00491771|AMBH|20261219|122912": {
+   "open": true,
+   "what": "[AMB Gachibowli] Dune: Part Three · AMB Cinemas: Gachibowli · Sat 19 Dec 01:35 PM · 2D · BARCO FLAGSHIP LASER DOLBY ATMOS"
+  },
+  "ET00491771|AMBH|20261219|122914": {
+   "open": true,
+   "what": "[AMB Gachibowli] Dune: Part Three · AMB Cinemas: Gachibowli · Sat 19 Dec 07:55 PM · 2D · BARCO FLAGSHIP LASER DOLBY ATMOS"
+  },
+  "ET00491771|AMBH|20261220|122921": {
+   "open": true,
+   "what": "[AMB Gachibowli] Dune: Part Three · AMB Cinemas: Gachibowli · Sun 20 Dec 10:20 AM · 2D · BARCO FLAGSHIP LASER DOLBY ATMOS"
+  },
+  "ET00491771|AMBH|20261220|122922": {
+   "open": true,
+   "what": "[AMB Gachibowli] Dune: Part Three · AMB Cinemas: Gachibowli · Sun 20 Dec 01:35 PM · 2D · BARCO FLAGSHIP LASER DOLBY ATMOS"
+  },
+  "ET00491771|AMBH|20261220|122924": {
+   "open": true,
+   "what": "[AMB Gachibowli] Dune: Part Three · AMB Cinemas: Gachibowli · Sun 20 Dec 07:55 PM · 2D · BARCO FLAGSHIP LASER DOLBY ATMOS"
   },
   "ET00491771|PRHN|20261219|259425": {
    "open": true,
