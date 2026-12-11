@@ -117,3 +117,4 @@ Sat 19 Dec, Sun 20 Dec, Mon 21 Dec, Tue 22 Dec, Wed 23 Dec, Thu 24 Dec, Fri 25 D
 | Dune: Part Three | Prasads Multiplex: Hyderabad | HDR By Barco | (no label) | EXECUTIVE ₹295 | Sat 19 Dec, Sun 20 Dec, Mon 21 Dec, Tue 22 Dec, Wed 23 Dec |
 | Dune: Part Three | Prasads Multiplex: Hyderabad | HDR By Barco | PCX HDR by BARCO | EXECUTIVE ₹295 | Sat 19 Dec, Sun 20 Dec, Mon 21 Dec, Tue 22 Dec, Wed 23 Dec, Fri 25 Dec |
 | Dune: Part Three | Sudarshan 35MM 4k Laser & Dolby Atmos: RTC X Roads | 2D | 4K DOLBY ATMOS | FIRST CLASS ₹150, LOWER BALCONY ₹250, SECOND CLASS ₹100, UPPER BALCONY ₹250 | Sat 19 Dec, Sun 20 Dec, Mon 21 Dec, Tue 22 Dec, Wed 23 Dec |
+| Dune: Part Three | UK Cineplex: Nacharam, Hyderabad | 2D | (no label) | Gold ₹295, Recliner ₹350, Silver ₹295 | Sat 19 Dec, Sun 20 Dec |
