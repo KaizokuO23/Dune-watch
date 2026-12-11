@@ -998,6 +998,18 @@
     "RECLINER ROWS ₹354"
    ]
   },
+  "Dune: Part Three | INOX: SMR Vinay Metro Mall, Dolby ATMOS: Miyapur | 2D | (no label)": {
+   "dates": [
+    "2026-12-19",
+    "2026-12-20"
+   ],
+   "seats": [
+    "CLASSIC ROWS ₹295",
+    "PRIME PLUS ROWS ₹295",
+    "PRIME ROWS ₹295",
+    "RECLINER ROWS ₹354"
+   ]
+  },
   "Dune: Part Three | INOX: Sattva Necklace Mall, Kavadiguda | 2D | Atmos": {
    "dates": [
     "2026-12-19",
@@ -1090,7 +1102,8 @@
   },
   "Dune: Part Three | PVR: Central Mall, Panjagutta | 2D | (no label)": {
    "dates": [
-    "2026-12-19"
+    "2026-12-19",
+    "2026-12-20"
    ],
    "seats": [
     "CLASSIC ₹295"
