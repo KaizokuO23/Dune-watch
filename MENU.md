@@ -65,6 +65,7 @@ Sat 19 Dec, Sun 20 Dec, Mon 21 Dec, Tue 22 Dec, Wed 23 Dec, Thu 24 Dec, Fri 25 D
 | Avengers: Doomsday | Miraj Cinemas: Geeta, Chandanagar | MS-Infinity Vsn 3d | (no label) | 3D EXECUTIVE ₹345 | Sat 19 Dec, Sun 20 Dec |
 | Avengers: Doomsday | Miraj Cinemas: Raghavendra, Malkajgiri | MS-Infinity Vsn 3d | (no label) | 3D EXECUTIVE ₹225, 3D EXECUTIVEP ₹225, 3D GOLD ₹285 | Sat 19 Dec, Sun 20 Dec |
 | Avengers: Doomsday | Miraj Cinemas: Shalini Shivani, Kothapet | MS-Infinity Vsn 3d | (no label) | 3D EXECUTIVE ₹345, 3D GOLD ₹400 | Sat 19 Dec, Sun 20 Dec |
+| Avengers: Doomsday | MovieMax: AMR, ECIL Secunderabad | 2D | DOLBY 7.1   | CLASSIC ₹295, PRIME ₹295, RECLINER ₹354 | Sat 19 Dec |
 | Avengers: Doomsday | MovieMax: AMR, ECIL Secunderabad | 3D | ATMOS + LASER | 3D CLASSIC ₹345, 3D PRIME ₹345, 3D RECLINER ₹404 | Sat 19 Dec, Sun 20 Dec, Mon 21 Dec, Tue 22 Dec, Wed 23 Dec |
 | Avengers: Doomsday | MovieMax: AMR, ECIL Secunderabad | 3D | DOLBY 7.1   | 3D CLASSIC ₹345, 3D PRIME ₹345, 3D RECLINER ₹404 | Sat 19 Dec |
 | Avengers: Doomsday | MovieMax: AMR, ECIL Secunderabad | MS-Infinity Vsn 3d | LASER & 7.1 | 3D CLASSIC ₹345, 3D PRIME ₹345, 3D RECLINER ₹404 | Sat 19 Dec, Sun 20 Dec, Mon 21 Dec, Tue 22 Dec, Wed 23 Dec |
@@ -100,7 +101,7 @@ Sat 19 Dec, Sun 20 Dec, Mon 21 Dec, Tue 22 Dec, Wed 23 Dec, Thu 24 Dec, Fri 25 D
 | Dune: Part Three | AAA Cinemas: Ameerpet | 2D | LED SCREEN DOLBY ATMOS | GOLD ₹250, SEMI RECLINERS ₹300 | Sat 19 Dec, Sun 20 Dec |
 | Dune: Part Three | AMB Cinemas: Gachibowli | 2D | BARCO FLAGSHIP LASER DOLBY ATMOS | GOLD ₹295, LOUNGERS ₹295, PLATINUM ₹350 | Sat 19 Dec, Sun 20 Dec |
 | Dune: Part Three | AMB Cinemas: Gachibowli | HDR By Barco | HDR BY BARCO | GOLD ₹295, LOUNGERS ₹295, PLATINUM ₹350 | Sat 19 Dec, Sun 20 Dec, Mon 21 Dec |
-| Dune: Part Three | ART CINEMAS: Vanasthalipuram | 2D | 4K ATMOS | GOLD ₹295, RECLINERS ₹350 | Sun 20 Dec |
+| Dune: Part Three | ART CINEMAS: Vanasthalipuram | 2D | 4K ATMOS | GOLD ₹295, RECLINERS ₹350 | Sat 19 Dec, Sun 20 Dec |
 | Dune: Part Three | ART CINEMAS: Vanasthalipuram | EPIQ | EPIQ | GOLD ₹295, LOUNGERS ₹295, RECLINERS ₹350 | Sat 19 Dec, Sun 20 Dec |
 | Dune: Part Three | Aparna Cinemas: Nallagandla | 2D | 4K DOLBY ATMOS | EXECUTIVE ₹295, GOLD ₹350 | Sat 19 Dec, Sun 20 Dec, Mon 21 Dec, Tue 22 Dec, Wed 23 Dec, Thu 24 Dec |
 | Dune: Part Three | Aparna Cinemas: Shamshabad | 2D | Largescreen Atms | CLASSIC ₹295, GOLD ₹350, LOUNGES ₹295 | Sat 19 Dec, Sun 20 Dec, Mon 21 Dec, Tue 22 Dec, Wed 23 Dec, Thu 24 Dec |
