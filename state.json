@@ -622,6 +622,16 @@
     "RECLINER ₹404"
    ]
   },
+  "Avengers: Doomsday | PVR: Nexus Mall Kukatpally, Hyderabad | 3D | (no label)": {
+   "dates": [
+    "2026-12-19",
+    "2026-12-20"
+   ],
+   "seats": [
+    "CLASSIC ₹345",
+    "RECLINER ₹404"
+   ]
+  },
   "Avengers: Doomsday | PVR: Nexus Mall Kukatpally, Hyderabad | MS - Inf Vsn 4DX 3D | 4DX": {
    "dates": [
     "2026-12-19",
@@ -629,6 +639,15 @@
    ],
    "seats": [
     "4DX ₹479"
+   ]
+  },
+  "Avengers: Doomsday | PVR: Preston, Gachibowli Hyderabad | 3D | ATMOS": {
+   "dates": [
+    "2026-12-19",
+    "2026-12-20"
+   ],
+   "seats": [
+    "CLASSIC ₹345"
    ]
   },
   "Avengers: Doomsday | PVR: RK Cineplex, Hyderabad | MS-Infinity Vsn 3d | ATMOS": {
@@ -1180,7 +1199,8 @@
   },
   "Dune: Part Three | PVR: Nexus Mall Kukatpally, Hyderabad | 2D | (no label)": {
    "dates": [
-    "2026-12-19"
+    "2026-12-19",
+    "2026-12-20"
    ],
    "seats": [
     "CLASSIC ₹295",
