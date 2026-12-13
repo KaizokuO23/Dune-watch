@@ -91,6 +91,18 @@
     "PLATINUM ₹350"
    ]
   },
+  "Avengers: Doomsday | AMB Cinemas: Gachibowli | MS INFVSN 2D | BARCO FLAGSHIP  DOLBY ATMOS": {
+   "dates": [
+    "2026-12-19",
+    "2026-12-20",
+    "2026-12-21"
+   ],
+   "seats": [
+    "GOLD ₹295",
+    "LOUNGERS ₹295",
+    "PLATINUM ₹350"
+   ]
+  },
   "Avengers: Doomsday | AMB Cinemas: Gachibowli | MS INFVSN 2D | BARCO FLAGSHIP LASER DOLBY ATMOS": {
    "dates": [
     "2026-12-19",
@@ -924,6 +936,18 @@
     "PLATINUM ₹350"
    ]
   },
+  "Dune: Part Three | AMB Cinemas: Gachibowli | 2D | BARCO FLAGSHIP  DOLBY ATMOS": {
+   "dates": [
+    "2026-12-19",
+    "2026-12-20",
+    "2026-12-21"
+   ],
+   "seats": [
+    "GOLD ₹295",
+    "LOUNGERS ₹295",
+    "PLATINUM ₹350"
+   ]
+  },
   "Dune: Part Three | AMB Cinemas: Gachibowli | 2D | BARCO FLAGSHIP LASER DOLBY ATMOS": {
    "dates": [
     "2026-12-19",
@@ -1686,39 +1710,39 @@
   },
   "ET00491771|AMBH|20261219|122911": {
    "open": true,
-   "what": "[AMB Gachibowli] Dune: Part Three · AMB Cinemas: Gachibowli · Sat 19 Dec 10:20 AM · 2D"
+   "what": "[AMB Gachibowli] Dune: Part Three · AMB Cinemas: Gachibowli · Sat 19 Dec 10:20 AM · 2D · BARCO FLAGSHIP  DOLBY ATMOS"
   },
   "ET00491771|AMBH|20261219|122912": {
    "open": true,
-   "what": "[AMB Gachibowli] Dune: Part Three · AMB Cinemas: Gachibowli · Sat 19 Dec 01:35 PM · 2D"
+   "what": "[AMB Gachibowli] Dune: Part Three · AMB Cinemas: Gachibowli · Sat 19 Dec 01:35 PM · 2D · BARCO FLAGSHIP  DOLBY ATMOS"
   },
   "ET00491771|AMBH|20261219|122914": {
    "open": true,
-   "what": "[AMB Gachibowli] Dune: Part Three · AMB Cinemas: Gachibowli · Sat 19 Dec 07:55 PM · 2D"
+   "what": "[AMB Gachibowli] Dune: Part Three · AMB Cinemas: Gachibowli · Sat 19 Dec 07:55 PM · 2D · BARCO FLAGSHIP  DOLBY ATMOS"
   },
   "ET00491771|AMBH|20261220|122921": {
    "open": true,
-   "what": "[AMB Gachibowli] Dune: Part Three · AMB Cinemas: Gachibowli · Sun 20 Dec 10:20 AM · 2D"
+   "what": "[AMB Gachibowli] Dune: Part Three · AMB Cinemas: Gachibowli · Sun 20 Dec 10:20 AM · 2D · BARCO FLAGSHIP  DOLBY ATMOS"
   },
   "ET00491771|AMBH|20261220|122922": {
    "open": true,
-   "what": "[AMB Gachibowli] Dune: Part Three · AMB Cinemas: Gachibowli · Sun 20 Dec 01:35 PM · 2D"
+   "what": "[AMB Gachibowli] Dune: Part Three · AMB Cinemas: Gachibowli · Sun 20 Dec 01:35 PM · 2D · BARCO FLAGSHIP  DOLBY ATMOS"
   },
   "ET00491771|AMBH|20261220|122924": {
    "open": true,
-   "what": "[AMB Gachibowli] Dune: Part Three · AMB Cinemas: Gachibowli · Sun 20 Dec 07:55 PM · 2D"
+   "what": "[AMB Gachibowli] Dune: Part Three · AMB Cinemas: Gachibowli · Sun 20 Dec 07:55 PM · 2D · BARCO FLAGSHIP  DOLBY ATMOS"
   },
   "ET00491771|AMBH|20261221|124182": {
    "open": true,
-   "what": "[AMB Gachibowli] Dune: Part Three · AMB Cinemas: Gachibowli · Mon 21 Dec 10:15 AM · 2D"
+   "what": "[AMB Gachibowli] Dune: Part Three · AMB Cinemas: Gachibowli · Mon 21 Dec 10:15 AM · 2D · BARCO FLAGSHIP  DOLBY ATMOS"
   },
   "ET00491771|AMBH|20261221|124183": {
    "open": true,
-   "what": "[AMB Gachibowli] Dune: Part Three · AMB Cinemas: Gachibowli · Mon 21 Dec 01:30 PM · 2D"
+   "what": "[AMB Gachibowli] Dune: Part Three · AMB Cinemas: Gachibowli · Mon 21 Dec 01:30 PM · 2D · BARCO FLAGSHIP  DOLBY ATMOS"
   },
   "ET00491771|AMBH|20261221|124185": {
    "open": true,
-   "what": "[AMB Gachibowli] Dune: Part Three · AMB Cinemas: Gachibowli · Mon 21 Dec 07:45 PM · 2D"
+   "what": "[AMB Gachibowli] Dune: Part Three · AMB Cinemas: Gachibowli · Mon 21 Dec 07:45 PM · 2D · BARCO FLAGSHIP  DOLBY ATMOS"
   },
   "ET00491771|PRHN|20261219|259425": {
    "open": true,
@@ -1798,11 +1822,11 @@
   },
   "ET00526287|AMBH|20261219|122565": {
    "open": false,
-   "what": "[AMB Gachibowli] Avengers: Doomsday · AMB Cinemas: Gachibowli · Sat 19 Dec 01:05 PM · MS INFVSN 2D"
+   "what": "[AMB Gachibowli] Avengers: Doomsday · AMB Cinemas: Gachibowli · Sat 19 Dec 01:05 PM · MS INFVSN 2D · BARCO FLAGSHIP  DOLBY ATMOS"
   },
   "ET00526287|AMBH|20261219|122566": {
    "open": false,
-   "what": "[AMB Gachibowli] Avengers: Doomsday · AMB Cinemas: Gachibowli · Sat 19 Dec 10:45 PM · MS INFVSN 2D"
+   "what": "[AMB Gachibowli] Avengers: Doomsday · AMB Cinemas: Gachibowli · Sat 19 Dec 10:45 PM · MS INFVSN 2D · BARCO FLAGSHIP  DOLBY ATMOS"
   },
   "ET00526287|AMBH|20261219|122908": {
    "open": false,
@@ -1810,15 +1834,15 @@
   },
   "ET00526287|AMBH|20261219|122916": {
    "open": false,
-   "what": "[AMB Gachibowli] Avengers: Doomsday · AMB Cinemas: Gachibowli · Sat 19 Dec 04:15 PM · MS INFVSN 2D"
+   "what": "[AMB Gachibowli] Avengers: Doomsday · AMB Cinemas: Gachibowli · Sat 19 Dec 04:15 PM · MS INFVSN 2D · BARCO FLAGSHIP  DOLBY ATMOS"
   },
   "ET00526287|AMBH|20261219|122917": {
    "open": false,
-   "what": "[AMB Gachibowli] Avengers: Doomsday · AMB Cinemas: Gachibowli · Sat 19 Dec 07:25 PM · MS INFVSN 2D"
+   "what": "[AMB Gachibowli] Avengers: Doomsday · AMB Cinemas: Gachibowli · Sat 19 Dec 07:25 PM · MS INFVSN 2D · BARCO FLAGSHIP  DOLBY ATMOS"
   },
   "ET00526287|AMBH|20261219|123131": {
    "open": false,
-   "what": "[AMB Gachibowli] Avengers: Doomsday · AMB Cinemas: Gachibowli · Sat 19 Dec 10:00 AM · MS INFVSN 2D"
+   "what": "[AMB Gachibowli] Avengers: Doomsday · AMB Cinemas: Gachibowli · Sat 19 Dec 10:00 AM · MS INFVSN 2D · BARCO FLAGSHIP  DOLBY ATMOS"
   },
   "ET00526287|AMBH|20261220|122567": {
    "open": false,
@@ -1830,11 +1854,11 @@
   },
   "ET00526287|AMBH|20261220|122569": {
    "open": false,
-   "what": "[AMB Gachibowli] Avengers: Doomsday · AMB Cinemas: Gachibowli · Sun 20 Dec 01:05 PM · MS INFVSN 2D"
+   "what": "[AMB Gachibowli] Avengers: Doomsday · AMB Cinemas: Gachibowli · Sun 20 Dec 01:05 PM · MS INFVSN 2D · BARCO FLAGSHIP  DOLBY ATMOS"
   },
   "ET00526287|AMBH|20261220|122570": {
    "open": false,
-   "what": "[AMB Gachibowli] Avengers: Doomsday · AMB Cinemas: Gachibowli · Sun 20 Dec 10:45 PM · MS INFVSN 2D"
+   "what": "[AMB Gachibowli] Avengers: Doomsday · AMB Cinemas: Gachibowli · Sun 20 Dec 10:45 PM · MS INFVSN 2D · BARCO FLAGSHIP  DOLBY ATMOS"
   },
   "ET00526287|AMBH|20261220|122918": {
    "open": false,
@@ -1842,15 +1866,15 @@
   },
   "ET00526287|AMBH|20261220|122927": {
    "open": false,
-   "what": "[AMB Gachibowli] Avengers: Doomsday · AMB Cinemas: Gachibowli · Sun 20 Dec 04:15 PM · MS INFVSN 2D"
+   "what": "[AMB Gachibowli] Avengers: Doomsday · AMB Cinemas: Gachibowli · Sun 20 Dec 04:15 PM · MS INFVSN 2D · BARCO FLAGSHIP  DOLBY ATMOS"
   },
   "ET00526287|AMBH|20261220|122928": {
    "open": false,
-   "what": "[AMB Gachibowli] Avengers: Doomsday · AMB Cinemas: Gachibowli · Sun 20 Dec 07:20 PM · MS INFVSN 2D"
+   "what": "[AMB Gachibowli] Avengers: Doomsday · AMB Cinemas: Gachibowli · Sun 20 Dec 07:20 PM · MS INFVSN 2D · BARCO FLAGSHIP  DOLBY ATMOS"
   },
   "ET00526287|AMBH|20261220|123132": {
    "open": false,
-   "what": "[AMB Gachibowli] Avengers: Doomsday · AMB Cinemas: Gachibowli · Sun 20 Dec 10:00 AM · MS INFVSN 2D"
+   "what": "[AMB Gachibowli] Avengers: Doomsday · AMB Cinemas: Gachibowli · Sun 20 Dec 10:00 AM · MS INFVSN 2D · BARCO FLAGSHIP  DOLBY ATMOS"
   },
   "ET00526287|AMBH|20261221|123564": {
    "open": true,
@@ -1866,15 +1890,15 @@
   },
   "ET00526287|AMBH|20261221|123569": {
    "open": true,
-   "what": "[AMB Gachibowli] Avengers: Doomsday · AMB Cinemas: Gachibowli · Mon 21 Dec 09:55 AM · MS INFVSN 2D"
+   "what": "[AMB Gachibowli] Avengers: Doomsday · AMB Cinemas: Gachibowli · Mon 21 Dec 09:55 AM · MS INFVSN 2D · BARCO FLAGSHIP  DOLBY ATMOS"
   },
   "ET00526287|AMBH|20261221|123571": {
    "open": true,
-   "what": "[AMB Gachibowli] Avengers: Doomsday · AMB Cinemas: Gachibowli · Mon 21 Dec 04:15 PM · MS INFVSN 2D"
+   "what": "[AMB Gachibowli] Avengers: Doomsday · AMB Cinemas: Gachibowli · Mon 21 Dec 04:15 PM · MS INFVSN 2D · BARCO FLAGSHIP  DOLBY ATMOS"
   },
   "ET00526287|AMBH|20261221|123573": {
    "open": true,
-   "what": "[AMB Gachibowli] Avengers: Doomsday · AMB Cinemas: Gachibowli · Mon 21 Dec 10:45 PM · MS INFVSN 2D"
+   "what": "[AMB Gachibowli] Avengers: Doomsday · AMB Cinemas: Gachibowli · Mon 21 Dec 10:45 PM · MS INFVSN 2D · BARCO FLAGSHIP  DOLBY ATMOS"
   },
   "ET00526306|ALUC|20261219|7048": {
    "open": false,
