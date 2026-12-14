@@ -42,6 +42,19 @@
     "RECLINER ₹350"
    ]
   },
+  "Avengers: Doomsday | ALLU Cinemas: Kokapet | DOLBY CINEMA 3D | DOLBY CINEMA": {
+   "dates": [
+    "2026-12-19",
+    "2026-12-20",
+    "2026-12-21"
+   ],
+   "seats": [
+    "DIRECTOR CHOICE ₹450",
+    "GOLD ₹395",
+    "GOLD. ₹395",
+    "PLATINUM ₹450"
+   ]
+  },
   "Avengers: Doomsday | ALLU Cinemas: Kokapet | MS-Infinity Vsn 3d | LASER 4K ATMOS": {
    "dates": [
     "2026-12-19",
@@ -1662,6 +1675,30 @@
    "type": "DOLBY CINEMA 3D",
    "web_name": "avengers-doomsday-dolby-cinema-3d"
   },
+  "ET00526336|20261220": {
+   "language": "English",
+   "movie": "Avengers: Doomsday",
+   "type": "DOLBY CINEMA 3D",
+   "web_name": "avengers-doomsday-dolby-cinema-3d"
+  },
+  "ET00526336|20261221": {
+   "language": "English",
+   "movie": "Avengers: Doomsday",
+   "type": "DOLBY CINEMA 3D",
+   "web_name": "avengers-doomsday-dolby-cinema-3d"
+  },
+  "ET00526336|20261222": {
+   "language": "English",
+   "movie": "Avengers: Doomsday",
+   "type": "DOLBY CINEMA 3D",
+   "web_name": "avengers-doomsday-dolby-cinema-3d"
+  },
+  "ET00526336|20261223": {
+   "language": "English",
+   "movie": "Avengers: Doomsday",
+   "type": "DOLBY CINEMA 3D",
+   "web_name": "avengers-doomsday-dolby-cinema-3d"
+  },
   "ET00526390|20261219": {
    "language": "English",
    "movie": "Dune: Part Three",
@@ -1893,7 +1930,7 @@
    "what": "[AMB Gachibowli] Avengers: Doomsday · AMB Cinemas: Gachibowli · Sat 19 Dec 10:05 AM · MS INFVSN 2D · HDR BY BARCO"
   },
   "ET00526287|AMBH|20261219|122564": {
-   "open": true,
+   "open": false,
    "what": "[AMB Gachibowli] Avengers: Doomsday · AMB Cinemas: Gachibowli · Sat 19 Dec 07:40 PM · MS INFVSN 2D · HDR BY BARCO"
   },
   "ET00526287|AMBH|20261219|122565": {
@@ -2115,6 +2152,42 @@
   "ET00526306|PRHN|20261227|260198": {
    "open": true,
    "what": "[Prasads] Avengers: Doomsday · Prasads Multiplex: Hyderabad · Sun 27 Dec 08:30 PM · MS-Infinity Vsn 3d · PCX Screen"
+  },
+  "ET00526336|ALUC|20261219|8024": {
+   "open": true,
+   "what": "[Allu Cinemas] Avengers: Doomsday · ALLU Cinemas: Kokapet · Sat 19 Dec 09:30 AM · DOLBY CINEMA 3D · DOLBY CINEMA"
+  },
+  "ET00526336|ALUC|20261219|8026": {
+   "open": true,
+   "what": "[Allu Cinemas] Avengers: Doomsday · ALLU Cinemas: Kokapet · Sat 19 Dec 04:20 PM · DOLBY CINEMA 3D · DOLBY CINEMA"
+  },
+  "ET00526336|ALUC|20261219|8027": {
+   "open": true,
+   "what": "[Allu Cinemas] Avengers: Doomsday · ALLU Cinemas: Kokapet · Sat 19 Dec 07:45 PM · DOLBY CINEMA 3D · DOLBY CINEMA"
+  },
+  "ET00526336|ALUC|20261220|8029": {
+   "open": true,
+   "what": "[Allu Cinemas] Avengers: Doomsday · ALLU Cinemas: Kokapet · Sun 20 Dec 09:30 AM · DOLBY CINEMA 3D · DOLBY CINEMA"
+  },
+  "ET00526336|ALUC|20261220|8031": {
+   "open": true,
+   "what": "[Allu Cinemas] Avengers: Doomsday · ALLU Cinemas: Kokapet · Sun 20 Dec 04:20 PM · DOLBY CINEMA 3D · DOLBY CINEMA"
+  },
+  "ET00526336|ALUC|20261220|8032": {
+   "open": true,
+   "what": "[Allu Cinemas] Avengers: Doomsday · ALLU Cinemas: Kokapet · Sun 20 Dec 07:45 PM · DOLBY CINEMA 3D · DOLBY CINEMA"
+  },
+  "ET00526336|ALUC|20261221|8034": {
+   "open": true,
+   "what": "[Allu Cinemas] Avengers: Doomsday · ALLU Cinemas: Kokapet · Mon 21 Dec 09:30 AM · DOLBY CINEMA 3D · DOLBY CINEMA"
+  },
+  "ET00526336|ALUC|20261221|8036": {
+   "open": true,
+   "what": "[Allu Cinemas] Avengers: Doomsday · ALLU Cinemas: Kokapet · Mon 21 Dec 04:20 PM · DOLBY CINEMA 3D · DOLBY CINEMA"
+  },
+  "ET00526336|ALUC|20261221|8037": {
+   "open": true,
+   "what": "[Allu Cinemas] Avengers: Doomsday · ALLU Cinemas: Kokapet · Mon 21 Dec 07:45 PM · DOLBY CINEMA 3D · DOLBY CINEMA"
   },
   "ET00526390|AMBH|20261219|122909": {
    "open": true,
