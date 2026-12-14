@@ -1703,6 +1703,12 @@
    "type": "MS - Inf Vsn 4DX 3D",
    "web_name": "avengers-doomsday-ms-infinity-vision4dx-3d"
   },
+  "ET00526336|20261219": {
+   "language": "English",
+   "movie": "Avengers: Doomsday",
+   "type": "DOLBY CINEMA 3D",
+   "web_name": "avengers-doomsday-dolby-cinema-3d"
+  },
   "ET00526336|20261221": {
    "language": "English",
    "movie": "Avengers: Doomsday",
@@ -1990,7 +1996,7 @@
    "what": "[AMB Gachibowli] Avengers: Doomsday · AMB Cinemas: Gachibowli · Sat 19 Dec 10:05 AM · MS INFVSN 2D · HDR BY BARCO"
   },
   "ET00526287|AMBH|20261219|122564": {
-   "open": true,
+   "open": false,
    "what": "[AMB Gachibowli] Avengers: Doomsday · AMB Cinemas: Gachibowli · Sat 19 Dec 07:40 PM · MS INFVSN 2D · HDR BY BARCO"
   },
   "ET00526287|AMBH|20261219|122565": {
