@@ -57,6 +57,15 @@
     "PLATINUM ₹450"
    ]
   },
+  "Avengers: Doomsday | ALLU Cinemas: Kokapet | MS INFVSN 2D | LASER 4K ATMOS": {
+   "dates": [
+    "2026-12-19"
+   ],
+   "seats": [
+    "GOLD ₹295",
+    "PLATINUM ₹350"
+   ]
+  },
   "Avengers: Doomsday | ALLU Cinemas: Kokapet | MS-Infinity Vsn 3d | LASER 4K ATMOS": {
    "dates": [
     "2026-12-19",
@@ -970,6 +979,15 @@
     "SEMI RECLINERS ₹300"
    ]
   },
+  "Dune: Part Three | ALLU Cinemas: Kokapet | 2D | LASER 4K ATMOS": {
+   "dates": [
+    "2026-12-19"
+   ],
+   "seats": [
+    "GOLD ₹295",
+    "PLATINUM ₹350"
+   ]
+  },
   "Dune: Part Three | ALLU Cinemas: Kokapet | DOLBY CINEMA 2D | DOLBY CINEMA": {
    "dates": [
     "2026-12-19",
@@ -1843,6 +1861,14 @@
    "open": true,
    "what": "[Prasads] Avengers: Doomsday · Prasads Multiplex: Hyderabad · Wed 23 Dec 08:10 AM · 2D"
   },
+  "ET00491771|ALUC|20261219|8057": {
+   "open": true,
+   "what": "[Allu Cinemas] Dune: Part Three · ALLU Cinemas: Kokapet · Sat 19 Dec 04:45 PM · 2D · LASER 4K ATMOS"
+  },
+  "ET00491771|ALUC|20261219|8058": {
+   "open": true,
+   "what": "[Allu Cinemas] Dune: Part Three · ALLU Cinemas: Kokapet · Sat 19 Dec 08:05 PM · 2D · LASER 4K ATMOS"
+  },
   "ET00491771|AMBH|20261219|122911": {
    "open": true,
    "what": "[AMB Gachibowli] Dune: Part Three · AMB Cinemas: Gachibowli · Sat 19 Dec 10:20 AM · 2D · BARCO FLAGSHIP  DOLBY ATMOS"
@@ -1950,6 +1976,14 @@
   "ET00491771|PRHN|20261227|260199": {
    "open": true,
    "what": "[Prasads] Dune: Part Three · Prasads Multiplex: Hyderabad · Sun 27 Dec 11:35 PM · 2D · PCX Screen"
+  },
+  "ET00526287|ALUC|20261219|8052": {
+   "open": true,
+   "what": "[Allu Cinemas] Avengers: Doomsday · ALLU Cinemas: Kokapet · Sat 19 Dec 01:05 PM · MS INFVSN 2D · LASER 4K ATMOS"
+  },
+  "ET00526287|ALUC|20261219|8060": {
+   "open": true,
+   "what": "[Allu Cinemas] Avengers: Doomsday · ALLU Cinemas: Kokapet · Sat 19 Dec 10:15 AM · MS INFVSN 2D · LASER 4K ATMOS"
   },
   "ET00526287|AMBH|20261219|122563": {
    "open": false,
