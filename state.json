@@ -1223,6 +1223,16 @@
     "RECLINER ₹300"
    ]
   },
+  "Dune: Part Three | Miraj Cinemas: A2A Central Mall, Balanagar | 2D | Atmos": {
+   "dates": [
+    "2026-12-19",
+    "2026-12-20"
+   ],
+   "seats": [
+    "EXECUTIVE ₹295",
+    "GOLD ₹354"
+   ]
+  },
   "Dune: Part Three | Miraj Cinemas: Anand Mall and Movies, Narsingi | 2D | (no label)": {
    "dates": [
     "2026-12-19",
@@ -1230,6 +1240,18 @@
    ],
    "seats": [
     "EXECUTIVE ₹295"
+   ]
+  },
+  "Dune: Part Three | Miraj Cinemas: Geeta, Chandanagar | 2D | (no label)": {
+   "dates": [
+    "2026-12-19",
+    "2026-12-20"
+   ],
+   "seats": [
+    "3D EXECUTIVE ₹345",
+    "3D GOLD ₹400",
+    "EXECUTIVE ₹295",
+    "GOLD ₹350"
    ]
   },
   "Dune: Part Three | MovieMax: AMR, ECIL Secunderabad | 2D | ATMOS": {
@@ -1865,7 +1887,7 @@
    "what": "[AMB Gachibowli] Avengers: Doomsday · AMB Cinemas: Gachibowli · Sat 19 Dec 10:05 AM · MS INFVSN 2D · HDR BY BARCO"
   },
   "ET00526287|AMBH|20261219|122564": {
-   "open": true,
+   "open": false,
    "what": "[AMB Gachibowli] Avengers: Doomsday · AMB Cinemas: Gachibowli · Sat 19 Dec 07:40 PM · MS INFVSN 2D · HDR BY BARCO"
   },
   "ET00526287|AMBH|20261219|122565": {
