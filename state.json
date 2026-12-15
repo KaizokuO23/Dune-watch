@@ -67,6 +67,16 @@
     "PLATINUM ₹350"
    ]
   },
+  "Avengers: Doomsday | ALLU Cinemas: Kokapet | MS INFVSN 3D | LASER 4K ATMOS": {
+   "dates": [
+    "2026-12-19",
+    "2026-12-20"
+   ],
+   "seats": [
+    "3D GOLD ₹335",
+    "3D PLATINUM ₹390"
+   ]
+  },
   "Avengers: Doomsday | ALLU Cinemas: Kokapet | MS-Infinity Vsn 3d | LASER 4K ATMOS": {
    "dates": [
     "2026-12-19",
@@ -170,6 +180,17 @@
    "seats": [
     "GOLD ₹295",
     "RECLINERS ₹350"
+   ]
+  },
+  "Avengers: Doomsday | ART CINEMAS: Vanasthalipuram | MS INFVSN 3D | EPIQ": {
+   "dates": [
+    "2026-12-19",
+    "2026-12-20"
+   ],
+   "seats": [
+    "3D GOLD ₹345",
+    "3D LOUNGERS ₹345",
+    "3D RECLINERS ₹400"
    ]
   },
   "Avengers: Doomsday | ART CINEMAS: Vanasthalipuram | MS-Infinity Vsn 3d | EPIQ": {
@@ -289,6 +310,17 @@
     "VIP ₹400"
    ]
   },
+  "Avengers: Doomsday | Cinepolis: DSL Virtue Mall Uppal, Hyderabad | MS INFVSN 3D | (no label)": {
+   "dates": [
+    "2026-12-19",
+    "2026-12-20"
+   ],
+   "seats": [
+    "EXECUTIVE ₹345",
+    "NORMAL ₹345",
+    "VIP ₹400"
+   ]
+  },
   "Avengers: Doomsday | Cinepolis: DSL Virtue Mall Uppal, Hyderabad | MS-Infinity Vsn 3d | (no label)": {
    "dates": [
     "2026-12-19",
@@ -320,6 +352,16 @@
     "VIP ₹354"
    ]
   },
+  "Avengers: Doomsday | Cinepolis: Lulu Mall, Hyderabad | MS INFVSN 3D | 2K LASER DOLBY 7.1": {
+   "dates": [
+    "2026-12-19",
+    "2026-12-20"
+   ],
+   "seats": [
+    "NORMAL ₹345",
+    "VIP ₹400"
+   ]
+  },
   "Avengers: Doomsday | Cinepolis: Lulu Mall, Hyderabad | MS-Infinity Vsn 3d | 2K LASER DOLBY 7.1": {
    "dates": [
     "2026-12-19",
@@ -328,6 +370,16 @@
    "seats": [
     "NORMAL ₹345",
     "VIP ₹400"
+   ]
+  },
+  "Avengers: Doomsday | Cinepolis: Mantra Mall, Attapur | MS INFVSN 3D | (no label)": {
+   "dates": [
+    "2026-12-19",
+    "2026-12-20"
+   ],
+   "seats": [
+    "NORMAL ₹345",
+    "VIP ₹404"
    ]
   },
   "Avengers: Doomsday | Cinepolis: Mantra Mall, Attapur | MS-Infinity Vsn 3d | (no label)": {
@@ -348,6 +400,25 @@
    "seats": [
     "EXECUTIVE ₹295",
     "VIP ₹354"
+   ]
+  },
+  "Avengers: Doomsday | Cinepolis: TNR North City, Suchitra, Hyderabad | MS INFVSN 3D | 2K LASER DOLBY 7.1": {
+   "dates": [
+    "2026-12-19",
+    "2026-12-20"
+   ],
+   "seats": [
+    "EXECUTIVE ₹345",
+    "VIP ₹400"
+   ]
+  },
+  "Avengers: Doomsday | Cinepolis: TNR North City, Suchitra, Hyderabad | MS INFVSN 3D | MACRO XE": {
+   "dates": [
+    "2026-12-19",
+    "2026-12-20"
+   ],
+   "seats": [
+    "EXECUTIVE ₹345"
    ]
   },
   "Avengers: Doomsday | Cinepolis: TNR North City, Suchitra, Hyderabad | MS-Infinity Vsn 3d | (no label)": {
@@ -397,6 +468,16 @@
    "seats": [
     "GOLD ₹295",
     "PLATINUM SOFA ₹354"
+   ]
+  },
+  "Avengers: Doomsday | Cineverse Multiplex: Uppal | MS INFVSN 3D | 4K RGB LASER LARGE SCREEN DOLBY ATMOS": {
+   "dates": [
+    "2026-12-19",
+    "2026-12-20"
+   ],
+   "seats": [
+    "3D GOLD ₹345",
+    "3D PLATINUM SOFA ₹404"
    ]
   },
   "Avengers: Doomsday | Cineverse Multiplex: Uppal | MS-Infinity Vsn 3d | 4K RGB LASER LARGE SCREEN DOLBY ATMOS": {
@@ -462,6 +543,16 @@
     "Royal ₹404"
    ]
   },
+  "Avengers: Doomsday | INOX: Ashoka One, 4K LASER Dolby ATMOS: Kukatpally | MS INFVSN 3D | (no label)": {
+   "dates": [
+    "2026-12-19",
+    "2026-12-20"
+   ],
+   "seats": [
+    "EXECUTIVE ₹345",
+    "ROYALE ₹404"
+   ]
+  },
   "Avengers: Doomsday | INOX: Ashoka One, 4K LASER Dolby ATMOS: Kukatpally | MS-Infinity Vsn 3d | (no label)": {
    "dates": [
     "2026-12-19",
@@ -523,6 +614,17 @@
     "3D SOFA ₹345"
    ]
   },
+  "Avengers: Doomsday | Miraj Cinemas: CineTown, Miyapur | MS INFVSN 3D | (no label)": {
+   "dates": [
+    "2026-12-19",
+    "2026-12-20"
+   ],
+   "seats": [
+    "3D EXECUTIVE ₹225",
+    "3D EXECUTIVEP ₹225",
+    "3D GOLD ₹285"
+   ]
+  },
   "Avengers: Doomsday | Miraj Cinemas: CineTown, Miyapur | MS-Infinity Vsn 3d | (no label)": {
    "dates": [
     "2026-12-19",
@@ -534,6 +636,15 @@
     "3D GOLD ₹285"
    ]
   },
+  "Avengers: Doomsday | Miraj Cinemas: Geeta, Chandanagar | MS INFVSN 3D | (no label)": {
+   "dates": [
+    "2026-12-19",
+    "2026-12-20"
+   ],
+   "seats": [
+    "3D EXECUTIVE ₹345"
+   ]
+  },
   "Avengers: Doomsday | Miraj Cinemas: Geeta, Chandanagar | MS-Infinity Vsn 3d | (no label)": {
    "dates": [
     "2026-12-19",
@@ -541,6 +652,17 @@
    ],
    "seats": [
     "3D EXECUTIVE ₹345"
+   ]
+  },
+  "Avengers: Doomsday | Miraj Cinemas: Raghavendra, Malkajgiri | MS INFVSN 3D | (no label)": {
+   "dates": [
+    "2026-12-19",
+    "2026-12-20"
+   ],
+   "seats": [
+    "3D EXECUTIVE ₹225",
+    "3D EXECUTIVEP ₹225",
+    "3D GOLD ₹285"
    ]
   },
   "Avengers: Doomsday | Miraj Cinemas: Raghavendra, Malkajgiri | MS-Infinity Vsn 3d | (no label)": {
@@ -552,6 +674,16 @@
     "3D EXECUTIVE ₹225",
     "3D EXECUTIVEP ₹225",
     "3D GOLD ₹285"
+   ]
+  },
+  "Avengers: Doomsday | Miraj Cinemas: Shalini Shivani, Kothapet | MS INFVSN 3D | (no label)": {
+   "dates": [
+    "2026-12-19",
+    "2026-12-20"
+   ],
+   "seats": [
+    "3D EXECUTIVE ₹345",
+    "3D GOLD ₹400"
    ]
   },
   "Avengers: Doomsday | Miraj Cinemas: Shalini Shivani, Kothapet | MS-Infinity Vsn 3d | (no label)": {
@@ -598,6 +730,17 @@
     "3D RECLINER ₹404"
    ]
   },
+  "Avengers: Doomsday | MovieMax: AMR, ECIL Secunderabad | MS INFVSN 3D | LASER & 7.1": {
+   "dates": [
+    "2026-12-19",
+    "2026-12-20"
+   ],
+   "seats": [
+    "3D CLASSIC ₹345",
+    "3D PRIME ₹345",
+    "3D RECLINER ₹404"
+   ]
+  },
   "Avengers: Doomsday | MovieMax: AMR, ECIL Secunderabad | MS-Infinity Vsn 3d | LASER & 7.1": {
    "dates": [
     "2026-12-19",
@@ -633,6 +776,18 @@
     "RECLINER ₹404"
    ]
   },
+  "Avengers: Doomsday | PVR Lakeshore PXL 4K Laser ATMOS DTS-X Y Junction | MS INFVSN 3D | PXL": {
+   "dates": [
+    "2026-12-19",
+    "2026-12-20"
+   ],
+   "seats": [
+    "CLASSIC ROWS ₹359",
+    "LOUNGER ROWS ₹418",
+    "PRIME ROWS ₹359",
+    "RECLINER ROWS ₹418"
+   ]
+  },
   "Avengers: Doomsday | PVR Lakeshore PXL 4K Laser ATMOS DTS-X Y Junction | MS-Infinity Vsn 3d | PXL": {
    "dates": [
     "2026-12-19",
@@ -663,6 +818,17 @@
     "CLASSIC ROWS ₹656"
    ]
   },
+  "Avengers: Doomsday | PVR Superplex Inorbit: LUXE, PXL, 4DX: Cyberabad | MS INFVSN 3D | PXL": {
+   "dates": [
+    "2026-12-19",
+    "2026-12-20"
+   ],
+   "seats": [
+    "LOUNGERS ROWS ₹538",
+    "PRIME ROWS ₹538",
+    "RECLINER ROWS ₹774"
+   ]
+  },
   "Avengers: Doomsday | PVR Superplex Inorbit: LUXE, PXL, 4DX: Cyberabad | MS-Infinity Vsn 3d | PXL": {
    "dates": [
     "2026-12-19",
@@ -672,6 +838,16 @@
     "LOUNGERS ROWS ₹538",
     "PRIME ROWS ₹538",
     "RECLINER ROWS ₹774"
+   ]
+  },
+  "Avengers: Doomsday | PVR: Atrium Gachibowli, Hyderabad | MS INFVSN 3D | ATMOS": {
+   "dates": [
+    "2026-12-19",
+    "2026-12-20"
+   ],
+   "seats": [
+    "CLASSIC ₹345",
+    "RECLINER ₹404"
    ]
   },
   "Avengers: Doomsday | PVR: Atrium Gachibowli, Hyderabad | MS-Infinity Vsn 3d | ATMOS": {
@@ -726,6 +902,16 @@
     "RECLINER ₹354"
    ]
   },
+  "Avengers: Doomsday | PVR: Next Galleria Mall, Panjagutta | MS INFVSN 3D | ATMOS": {
+   "dates": [
+    "2026-12-19",
+    "2026-12-20"
+   ],
+   "seats": [
+    "CLASSIC ₹345",
+    "RECLINER ₹404"
+   ]
+  },
   "Avengers: Doomsday | PVR: Next Galleria Mall, Panjagutta | MS-Infinity Vsn 3d | ATMOS": {
    "dates": [
     "2026-12-19",
@@ -762,6 +948,16 @@
    ],
    "seats": [
     "CLASSIC ₹345"
+   ]
+  },
+  "Avengers: Doomsday | PVR: RK Cineplex, Hyderabad | MS INFVSN 3D | ATMOS": {
+   "dates": [
+    "2026-12-19",
+    "2026-12-20"
+   ],
+   "seats": [
+    "CLASSIC ₹345",
+    "RECLINER ₹404"
    ]
   },
   "Avengers: Doomsday | PVR: RK Cineplex, Hyderabad | MS-Infinity Vsn 3d | ATMOS": {
@@ -818,6 +1014,15 @@
    ],
    "seats": [
     "EXECUTIVE ₹295"
+   ]
+  },
+  "Avengers: Doomsday | Prasads Multiplex: Hyderabad | MS INFVSN 3D | Infinity Vision 3D": {
+   "dates": [
+    "2026-12-19",
+    "2026-12-20"
+   ],
+   "seats": [
+    " EXECUTIVE + 3D Glass ₹325"
    ]
   },
   "Avengers: Doomsday | Prasads Multiplex: Hyderabad | MS-Infinity Vsn 3d | Infinity Vision 3D": {
@@ -900,6 +1105,17 @@
     "LOWER BALCONY ₹175",
     "LOWER CLASS ₹50",
     "UPPER BALCONY ₹175"
+   ]
+  },
+  "Avengers: Doomsday | Sri Sai Ram 70mm A/C 4k RGB Dolby 7.1:Malkajgiri | MS INFVSN 3D | 4K RGB Dolby 7.1 ": {
+   "dates": [
+    "2026-12-19",
+    "2026-12-20"
+   ],
+   "seats": [
+    "Gold ₹190",
+    "Platinum ₹215",
+    "Silver ₹90"
    ]
   },
   "Avengers: Doomsday | Sri Sai Ram 70mm A/C 4k RGB Dolby 7.1:Malkajgiri | MS-Infinity Vsn 3d | 4K RGB Dolby 7.1 ": {
@@ -1664,43 +1880,43 @@
   "ET00526306|20261219": {
    "language": "English",
    "movie": "Avengers: Doomsday",
-   "type": "MS-Infinity Vsn 3d",
+   "type": "MS INFVSN 3D",
    "web_name": "avengers-doomsday-ms-infinity-vsn-3d"
   },
   "ET00526306|20261220": {
    "language": "English",
    "movie": "Avengers: Doomsday",
-   "type": "MS-Infinity Vsn 3d",
+   "type": "MS INFVSN 3D",
    "web_name": "avengers-doomsday-ms-infinity-vsn-3d"
   },
   "ET00526306|20261221": {
    "language": "English",
    "movie": "Avengers: Doomsday",
-   "type": "MS-Infinity Vsn 3d",
+   "type": "MS INFVSN 3D",
    "web_name": "avengers-doomsday-ms-infinity-vsn-3d"
   },
   "ET00526306|20261222": {
    "language": "English",
    "movie": "Avengers: Doomsday",
-   "type": "MS-Infinity Vsn 3d",
+   "type": "MS INFVSN 3D",
    "web_name": "avengers-doomsday-ms-infinity-vsn-3d"
   },
   "ET00526306|20261223": {
    "language": "English",
    "movie": "Avengers: Doomsday",
-   "type": "MS-Infinity Vsn 3d",
+   "type": "MS INFVSN 3D",
    "web_name": "avengers-doomsday-ms-infinity-vsn-3d"
   },
   "ET00526320|20261219": {
    "language": "English",
    "movie": "Avengers: Doomsday",
-   "type": "MS - Inf Vsn 4DX 3D",
+   "type": "MS INFVSN 4DX 3D",
    "web_name": "avengers-doomsday-ms-infinity-vision4dx-3d"
   },
   "ET00526320|20261220": {
    "language": "English",
    "movie": "Avengers: Doomsday",
-   "type": "MS - Inf Vsn 4DX 3D",
+   "type": "MS INFVSN 4DX 3D",
    "web_name": "avengers-doomsday-ms-infinity-vision4dx-3d"
   },
   "ET00526336|20261219": {
@@ -2093,43 +2309,43 @@
   },
   "ET00526306|ALUC|20261219|7048": {
    "open": false,
-   "what": "[Allu Cinemas] Avengers: Doomsday · ALLU Cinemas: Kokapet · Sat 19 Dec 10:00 AM · MS-Infinity Vsn 3d · LASER 4K ATMOS"
+   "what": "[Allu Cinemas] Avengers: Doomsday · ALLU Cinemas: Kokapet · Sat 19 Dec 10:00 AM · MS INFVSN 3D · LASER 4K ATMOS"
   },
   "ET00526306|ALUC|20261219|7051": {
    "open": false,
-   "what": "[Allu Cinemas] Avengers: Doomsday · ALLU Cinemas: Kokapet · Sat 19 Dec 11:00 PM · MS-Infinity Vsn 3d · LASER 4K ATMOS"
+   "what": "[Allu Cinemas] Avengers: Doomsday · ALLU Cinemas: Kokapet · Sat 19 Dec 11:00 PM · MS INFVSN 3D · LASER 4K ATMOS"
   },
   "ET00526306|ALUC|20261219|8061": {
    "open": true,
-   "what": "[Allu Cinemas] Avengers: Doomsday · ALLU Cinemas: Kokapet · Sat 19 Dec 01:20 PM · MS-Infinity Vsn 3d · LASER 4K ATMOS"
+   "what": "[Allu Cinemas] Avengers: Doomsday · ALLU Cinemas: Kokapet · Sat 19 Dec 01:20 PM · MS INFVSN 3D · LASER 4K ATMOS"
   },
   "ET00526306|ALUC|20261219|8062": {
    "open": true,
-   "what": "[Allu Cinemas] Avengers: Doomsday · ALLU Cinemas: Kokapet · Sat 19 Dec 04:35 PM · MS-Infinity Vsn 3d · LASER 4K ATMOS"
+   "what": "[Allu Cinemas] Avengers: Doomsday · ALLU Cinemas: Kokapet · Sat 19 Dec 04:35 PM · MS INFVSN 3D · LASER 4K ATMOS"
   },
   "ET00526306|ALUC|20261219|8063": {
    "open": true,
-   "what": "[Allu Cinemas] Avengers: Doomsday · ALLU Cinemas: Kokapet · Sat 19 Dec 07:50 PM · MS-Infinity Vsn 3d · LASER 4K ATMOS"
+   "what": "[Allu Cinemas] Avengers: Doomsday · ALLU Cinemas: Kokapet · Sat 19 Dec 07:50 PM · MS INFVSN 3D · LASER 4K ATMOS"
   },
   "ET00526306|ALUC|20261220|7049": {
    "open": false,
-   "what": "[Allu Cinemas] Avengers: Doomsday · ALLU Cinemas: Kokapet · Sun 20 Dec 10:00 AM · MS-Infinity Vsn 3d · LASER 4K ATMOS"
+   "what": "[Allu Cinemas] Avengers: Doomsday · ALLU Cinemas: Kokapet · Sun 20 Dec 10:00 AM · MS INFVSN 3D · LASER 4K ATMOS"
   },
   "ET00526306|ALUC|20261220|7052": {
    "open": false,
-   "what": "[Allu Cinemas] Avengers: Doomsday · ALLU Cinemas: Kokapet · Sun 20 Dec 11:00 PM · MS-Infinity Vsn 3d · LASER 4K ATMOS"
+   "what": "[Allu Cinemas] Avengers: Doomsday · ALLU Cinemas: Kokapet · Sun 20 Dec 11:00 PM · MS INFVSN 3D · LASER 4K ATMOS"
   },
   "ET00526306|ALUC|20261220|8065": {
    "open": true,
-   "what": "[Allu Cinemas] Avengers: Doomsday · ALLU Cinemas: Kokapet · Sun 20 Dec 01:20 PM · MS-Infinity Vsn 3d · LASER 4K ATMOS"
+   "what": "[Allu Cinemas] Avengers: Doomsday · ALLU Cinemas: Kokapet · Sun 20 Dec 01:20 PM · MS INFVSN 3D · LASER 4K ATMOS"
   },
   "ET00526306|ALUC|20261220|8066": {
    "open": true,
-   "what": "[Allu Cinemas] Avengers: Doomsday · ALLU Cinemas: Kokapet · Sun 20 Dec 04:35 PM · MS-Infinity Vsn 3d · LASER 4K ATMOS"
+   "what": "[Allu Cinemas] Avengers: Doomsday · ALLU Cinemas: Kokapet · Sun 20 Dec 04:35 PM · MS INFVSN 3D · LASER 4K ATMOS"
   },
   "ET00526306|ALUC|20261220|8067": {
    "open": true,
-   "what": "[Allu Cinemas] Avengers: Doomsday · ALLU Cinemas: Kokapet · Sun 20 Dec 07:50 PM · MS-Infinity Vsn 3d · LASER 4K ATMOS"
+   "what": "[Allu Cinemas] Avengers: Doomsday · ALLU Cinemas: Kokapet · Sun 20 Dec 07:50 PM · MS INFVSN 3D · LASER 4K ATMOS"
   },
   "ET00526306|ALUC|20261221|7521": {
    "open": true,
@@ -2157,15 +2373,15 @@
   },
   "ET00526306|PRHN|20261219|259478": {
    "open": true,
-   "what": "[Prasads] Avengers: Doomsday · Prasads Multiplex: Hyderabad · Sat 19 Dec 08:00 AM · MS-Infinity Vsn 3d · Infinity Vision 3D"
+   "what": "[Prasads] Avengers: Doomsday · Prasads Multiplex: Hyderabad · Sat 19 Dec 08:00 AM · MS INFVSN 3D · Infinity Vision 3D"
   },
   "ET00526306|PRHN|20261219|260073": {
    "open": true,
-   "what": "[Prasads] Avengers: Doomsday · Prasads Multiplex: Hyderabad · Sat 19 Dec 08:20 AM · MS-Infinity Vsn 3d · Infinity Vision 3D"
+   "what": "[Prasads] Avengers: Doomsday · Prasads Multiplex: Hyderabad · Sat 19 Dec 08:20 AM · MS INFVSN 3D · Infinity Vision 3D"
   },
   "ET00526306|PRHN|20261219|260314": {
    "open": true,
-   "what": "[Prasads] Avengers: Doomsday · Prasads Multiplex: Hyderabad · Sat 19 Dec 10:55 AM · MS-Infinity Vsn 3d · Infinity Vision 3D"
+   "what": "[Prasads] Avengers: Doomsday · Prasads Multiplex: Hyderabad · Sat 19 Dec 10:55 AM · MS INFVSN 3D · Infinity Vision 3D"
   },
   "ET00526306|PRHN|20261220|259430": {
    "open": false,
@@ -2181,15 +2397,15 @@
   },
   "ET00526306|PRHN|20261220|259479": {
    "open": true,
-   "what": "[Prasads] Avengers: Doomsday · Prasads Multiplex: Hyderabad · Sun 20 Dec 08:00 AM · MS-Infinity Vsn 3d · Infinity Vision 3D"
+   "what": "[Prasads] Avengers: Doomsday · Prasads Multiplex: Hyderabad · Sun 20 Dec 08:00 AM · MS INFVSN 3D · Infinity Vision 3D"
   },
   "ET00526306|PRHN|20261220|260075": {
    "open": true,
-   "what": "[Prasads] Avengers: Doomsday · Prasads Multiplex: Hyderabad · Sun 20 Dec 08:20 AM · MS-Infinity Vsn 3d · Infinity Vision 3D"
+   "what": "[Prasads] Avengers: Doomsday · Prasads Multiplex: Hyderabad · Sun 20 Dec 08:20 AM · MS INFVSN 3D · Infinity Vision 3D"
   },
   "ET00526306|PRHN|20261220|260315": {
    "open": true,
-   "what": "[Prasads] Avengers: Doomsday · Prasads Multiplex: Hyderabad · Sun 20 Dec 10:55 AM · MS-Infinity Vsn 3d · Infinity Vision 3D"
+   "what": "[Prasads] Avengers: Doomsday · Prasads Multiplex: Hyderabad · Sun 20 Dec 10:55 AM · MS INFVSN 3D · Infinity Vision 3D"
   },
   "ET00526306|PRHN|20261221|259641": {
    "open": true,
