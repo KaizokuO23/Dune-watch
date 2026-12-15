@@ -1257,7 +1257,10 @@
   "Dune: Part Three | ALLU Cinemas: Kokapet | 2D | LASER 4K ATMOS": {
    "dates": [
     "2026-12-19",
-    "2026-12-20"
+    "2026-12-20",
+    "2026-12-21",
+    "2026-12-22",
+    "2026-12-23"
    ],
    "seats": [
     "GOLD ₹295",
@@ -2226,6 +2229,18 @@
    "open": true,
    "what": "[Allu Cinemas] Dune: Part Three · ALLU Cinemas: Kokapet · Sun 20 Dec 08:05 PM · 2D · LASER 4K ATMOS"
   },
+  "ET00491771|ALUC|20261221|8097": {
+   "open": true,
+   "what": "[Allu Cinemas] Dune: Part Three · ALLU Cinemas: Kokapet · Mon 21 Dec 07:30 PM · 2D · LASER 4K ATMOS"
+  },
+  "ET00491771|ALUC|20261222|8101": {
+   "open": true,
+   "what": "[Allu Cinemas] Dune: Part Three · ALLU Cinemas: Kokapet · Tue 22 Dec 07:30 PM · 2D · LASER 4K ATMOS"
+  },
+  "ET00491771|ALUC|20261223|8114": {
+   "open": true,
+   "what": "[Allu Cinemas] Dune: Part Three · ALLU Cinemas: Kokapet · Wed 23 Dec 07:30 PM · 2D · LASER 4K ATMOS"
+  },
   "ET00491771|AMBH|20261219|122911": {
    "open": true,
    "what": "[AMB Gachibowli] Dune: Part Three · AMB Cinemas: Gachibowli · Sat 19 Dec 10:20 AM · 2D · BARCO FLAGSHIP  DOLBY ATMOS"
@@ -2906,9 +2921,17 @@
    "open": true,
    "what": "[Allu Cinemas] Dune: Part Three · ALLU Cinemas: Kokapet · Mon 21 Dec 11:10 PM · DOLBY CINEMA 2D · DOLBY CINEMA"
   },
+  "ET00526401|ALUC|20261222|8040": {
+   "open": true,
+   "what": "[Allu Cinemas] Dune: Part Three · ALLU Cinemas: Kokapet · Tue 22 Dec 12:55 PM · DOLBY CINEMA 2D · DOLBY CINEMA"
+  },
   "ET00526401|ALUC|20261222|8043": {
    "open": true,
    "what": "[Allu Cinemas] Dune: Part Three · ALLU Cinemas: Kokapet · Tue 22 Dec 11:10 PM · DOLBY CINEMA 2D · DOLBY CINEMA"
+  },
+  "ET00526401|ALUC|20261223|8045": {
+   "open": true,
+   "what": "[Allu Cinemas] Dune: Part Three · ALLU Cinemas: Kokapet · Wed 23 Dec 12:55 PM · DOLBY CINEMA 2D · DOLBY CINEMA"
   },
   "ET00526401|ALUC|20261223|8048": {
    "open": true,
