@@ -156,6 +156,8 @@ Sat 19 Dec, Sun 20 Dec, Mon 21 Dec, Tue 22 Dec, Wed 23 Dec, Thu 24 Dec, Fri 25 D
 | Dune: Part Three | Cinepolis: Mantra Mall, Attapur | 2D | (no label) | NORMAL ₹295, VIP ₹354 | Sat 19 Dec, Sun 20 Dec |
 | Dune: Part Three | Cinepolis: TNR North City, Suchitra, Hyderabad | 2D | MACRO XE | EXECUTIVE ₹295 | Sat 19 Dec, Sun 20 Dec |
 | Dune: Part Three | Cineverse Multiplex: Uppal | 2D | 2K DOLBY | GOLD ₹295, PLATINUM SOFA ₹350 | Sat 19 Dec, Sun 20 Dec |
+| Dune: Part Three | GPR Multiplex: Nizampet, Hyderabad | 2D | (no label) | GOLD ₹295, RECLINER ₹350 | Sat 19 Dec, Sun 20 Dec |
+| Dune: Part Three | GPR Multiplex: Nizampet, Hyderabad | 2D | Dolby Atmos | GOLD ₹295, RECLINER ₹350 | Sat 19 Dec, Sun 20 Dec |
 | Dune: Part Three | INOX GVK One, Banjara Hills: Hyderabad | 2D | (no label) | Executive ₹295, Royal ₹354 | Sat 19 Dec, Sun 20 Dec |
 | Dune: Part Three | INOX: Ashoka One, 4K LASER Dolby ATMOS: Kukatpally | 2D | (no label) | EXECUTIVE ₹295, ROYALE ₹354 | Sat 19 Dec, Sun 20 Dec |
 | Dune: Part Three | INOX: GSM Mall, Hyderabad | 2D | ATMOS | EXECUTIVE ₹295, ROYAL ₹354 | Sat 19 Dec, Sun 20 Dec |

@@ -1465,6 +1465,26 @@
     "PLATINUM SOFA ₹350"
    ]
   },
+  "Dune: Part Three | GPR Multiplex: Nizampet, Hyderabad | 2D | (no label)": {
+   "dates": [
+    "2026-12-19",
+    "2026-12-20"
+   ],
+   "seats": [
+    "GOLD ₹295",
+    "RECLINER ₹350"
+   ]
+  },
+  "Dune: Part Three | GPR Multiplex: Nizampet, Hyderabad | 2D | Dolby Atmos": {
+   "dates": [
+    "2026-12-19",
+    "2026-12-20"
+   ],
+   "seats": [
+    "GOLD ₹295",
+    "RECLINER ₹350"
+   ]
+  },
   "Dune: Part Three | INOX GVK One, Banjara Hills: Hyderabad | 2D | (no label)": {
    "dates": [
     "2026-12-19",
@@ -2327,7 +2347,7 @@
    "what": "[AMB Gachibowli] Avengers: Doomsday · AMB Cinemas: Gachibowli · Sat 19 Dec 10:05 AM · MS INFVSN 2D · HDR BY BARCO"
   },
   "ET00526287|AMBH|20261219|122564": {
-   "open": false,
+   "open": true,
    "what": "[AMB Gachibowli] Avengers: Doomsday · AMB Cinemas: Gachibowli · Sat 19 Dec 07:40 PM · MS INFVSN 2D · HDR BY BARCO"
   },
   "ET00526287|AMBH|20261219|122565": {
