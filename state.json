@@ -71,6 +71,7 @@
    "dates": [
     "2026-12-19",
     "2026-12-20",
+    "2026-12-21",
     "2026-12-22",
     "2026-12-23"
    ],
@@ -736,6 +737,7 @@
    "dates": [
     "2026-12-19",
     "2026-12-20",
+    "2026-12-21",
     "2026-12-22",
     "2026-12-23"
    ],
@@ -1051,6 +1053,7 @@
    "dates": [
     "2026-12-19",
     "2026-12-20",
+    "2026-12-21",
     "2026-12-22",
     "2026-12-23"
    ],
@@ -1060,6 +1063,7 @@
   },
   "Avengers: Doomsday | Prasads Multiplex: Hyderabad | MS INFVSN 3D | Infinity Vision 3D/BARCO 4K LASER": {
    "dates": [
+    "2026-12-21",
     "2026-12-22",
     "2026-12-23"
    ],
@@ -1069,6 +1073,7 @@
   },
   "Avengers: Doomsday | Prasads Multiplex: Hyderabad | MS INFVSN 3D | PCX Screen": {
    "dates": [
+    "2026-12-21",
     "2026-12-22",
     "2026-12-23"
    ],
@@ -2421,7 +2426,7 @@
   },
   "ET00526306|ALUC|20261221|7521": {
    "open": true,
-   "what": "[Allu Cinemas] Avengers: Doomsday · ALLU Cinemas: Kokapet · Mon 21 Dec 10:00 AM · MS-Infinity Vsn 3d · LASER 4K ATMOS"
+   "what": "[Allu Cinemas] Avengers: Doomsday · ALLU Cinemas: Kokapet · Mon 21 Dec 10:00 AM · MS INFVSN 3D · LASER 4K ATMOS"
   },
   "ET00526306|ALUC|20261222|7522": {
    "open": true,
@@ -2481,15 +2486,15 @@
   },
   "ET00526306|PRHN|20261221|259641": {
    "open": true,
-   "what": "[Prasads] Avengers: Doomsday · Prasads Multiplex: Hyderabad · Mon 21 Dec 08:00 AM · MS-Infinity Vsn 3d · PCX Screen"
+   "what": "[Prasads] Avengers: Doomsday · Prasads Multiplex: Hyderabad · Mon 21 Dec 08:00 AM · MS INFVSN 3D · PCX Screen"
   },
   "ET00526306|PRHN|20261221|259945": {
    "open": true,
-   "what": "[Prasads] Avengers: Doomsday · Prasads Multiplex: Hyderabad · Mon 21 Dec 08:00 AM · MS-Infinity Vsn 3d · Infinity Vision 3D"
+   "what": "[Prasads] Avengers: Doomsday · Prasads Multiplex: Hyderabad · Mon 21 Dec 08:00 AM · MS INFVSN 3D · Infinity Vision 3D"
   },
   "ET00526306|PRHN|20261221|259948": {
    "open": true,
-   "what": "[Prasads] Avengers: Doomsday · Prasads Multiplex: Hyderabad · Mon 21 Dec 08:20 AM · MS-Infinity Vsn 3d · Infinity Vision 3D/BARCO 4K LASER"
+   "what": "[Prasads] Avengers: Doomsday · Prasads Multiplex: Hyderabad · Mon 21 Dec 08:20 AM · MS INFVSN 3D · Infinity Vision 3D/BARCO 4K LASER"
   },
   "ET00526306|PRHN|20261222|259647": {
    "open": true,
