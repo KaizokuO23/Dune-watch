@@ -2291,13 +2291,25 @@
    "open": true,
    "what": "[Prasads] Avengers: Doomsday · Prasads Multiplex: Hyderabad · Mon 21 Dec 08:10 AM · 2D"
   },
+  "ET00439706|PRHN|20261221|260344": {
+   "open": true,
+   "what": "[Prasads] Avengers: Doomsday · Prasads Multiplex: Hyderabad · Mon 21 Dec 11:10 AM · 2D"
+  },
   "ET00439706|PRHN|20261222|260077": {
    "open": true,
    "what": "[Prasads] Avengers: Doomsday · Prasads Multiplex: Hyderabad · Tue 22 Dec 08:10 AM · 2D"
   },
+  "ET00439706|PRHN|20261222|260349": {
+   "open": true,
+   "what": "[Prasads] Avengers: Doomsday · Prasads Multiplex: Hyderabad · Tue 22 Dec 11:10 AM · 2D"
+  },
   "ET00439706|PRHN|20261223|260079": {
    "open": true,
    "what": "[Prasads] Avengers: Doomsday · Prasads Multiplex: Hyderabad · Wed 23 Dec 08:10 AM · 2D"
+  },
+  "ET00439706|PRHN|20261223|260359": {
+   "open": true,
+   "what": "[Prasads] Avengers: Doomsday · Prasads Multiplex: Hyderabad · Wed 23 Dec 11:10 AM · 2D"
   },
   "ET00491771|ALUC|20261219|8057": {
    "open": true,
@@ -2472,7 +2484,7 @@
    "what": "[Allu Cinemas] Avengers: Doomsday · ALLU Cinemas: Kokapet · Sun 20 Dec 10:15 AM · MS INFVSN 2D · LASER 4K ATMOS"
   },
   "ET00526287|AMBH|20261219|122563": {
-   "open": true,
+   "open": false,
    "what": "[AMB Gachibowli] Avengers: Doomsday · AMB Cinemas: Gachibowli · Sat 19 Dec 10:05 AM · MS INFVSN 2D · HDR BY BARCO"
   },
   "ET00526287|AMBH|20261219|122564": {
