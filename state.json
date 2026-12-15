@@ -198,6 +198,16 @@
     "PLATINUM ₹350"
    ]
   },
+  "Avengers: Doomsday | ART CINEMAS: Vanasthalipuram | 2D | 4K ": {
+   "dates": [
+    "2026-12-19",
+    "2026-12-20"
+   ],
+   "seats": [
+    "GOLD ₹295",
+    "RECLINERS ₹350"
+   ]
+  },
   "Avengers: Doomsday | ART CINEMAS: Vanasthalipuram | 2D | 4K ATMOS": {
    "dates": [
     "2026-12-19",
@@ -2996,6 +3006,10 @@
   "ET00526396|PRHN|20261223|259750": {
    "open": true,
    "what": "[Prasads] Avengers: Doomsday · Prasads Multiplex: Hyderabad · Wed 23 Dec 11:30 AM · HDR By Barco · PCX HDR by BARCO"
+  },
+  "ET00526396|PRHN|20261223|259752": {
+   "open": true,
+   "what": "[Prasads] Avengers: Doomsday · Prasads Multiplex: Hyderabad · Wed 23 Dec 05:35 PM · HDR By Barco · PCX HDR by BARCO"
   },
   "ET00526396|PRHN|20261225|260200": {
    "open": true,
