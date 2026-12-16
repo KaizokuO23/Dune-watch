@@ -746,10 +746,35 @@
     "PRIME ROWS ₹295"
    ]
   },
-  "Avengers: Doomsday | INOX: Prism Mall, Hyderabad | 3D | (no label)": {
+  "Avengers: Doomsday | INOX: Odeon 4K, LASER, ATMOS, DTS-X: RTC X Roads | 3D | (no label)": {
    "dates": [
     "2026-12-19",
     "2026-12-20"
+   ],
+   "seats": [
+    "CLASSIC ROWS ₹345",
+    "PRIME ROWS ₹345",
+    "RECLINER ROWS ₹404"
+   ]
+  },
+  "Avengers: Doomsday | INOX: Odeon 4K, LASER, ATMOS, DTS-X: RTC X Roads | 3D | ATMOS": {
+   "dates": [
+    "2026-12-19",
+    "2026-12-20"
+   ],
+   "seats": [
+    "CLASSIC ROWS ₹345",
+    "PRIME ROWS ₹345",
+    "RECLINER ROWS ₹404"
+   ]
+  },
+  "Avengers: Doomsday | INOX: Prism Mall, Hyderabad | 3D | (no label)": {
+   "dates": [
+    "2026-12-19",
+    "2026-12-20",
+    "2026-12-21",
+    "2026-12-22",
+    "2026-12-23"
    ],
    "seats": [
     "CLASSIC ₹345",
@@ -799,6 +824,16 @@
    "seats": [
     "3D GOLD ₹325",
     "3D RECLINER ₹380"
+   ]
+  },
+  "Avengers: Doomsday | Miraj Cinemas: A2A Central Mall, Balanagar | MS INFVSN 3D | (no label)": {
+   "dates": [
+    "2026-12-19",
+    "2026-12-20"
+   ],
+   "seats": [
+    "3D EXECUTIVE ₹345",
+    "3D GOLD ₹400"
    ]
   },
   "Avengers: Doomsday | Miraj Cinemas: Anand Mall and Movies, Narsingi | 3D | (no label)": {
@@ -1077,7 +1112,8 @@
    "dates": [
     "2026-12-19",
     "2026-12-20",
-    "2026-12-21"
+    "2026-12-21",
+    "2026-12-22"
    ],
    "seats": [
     "CLASSIC ₹184",
@@ -1090,7 +1126,8 @@
    "dates": [
     "2026-12-19",
     "2026-12-20",
-    "2026-12-21"
+    "2026-12-21",
+    "2026-12-22"
    ],
    "seats": [
     "CLASSIC ₹345",
@@ -2858,7 +2895,7 @@
    "what": "[AMB Gachibowli] Avengers: Doomsday · AMB Cinemas: Gachibowli · Sat 19 Dec 10:00 AM · MS INFVSN 2D · BARCO FLAGSHIP  DOLBY ATMOS"
   },
   "ET00526287|AMBH|20261220|122567": {
-   "open": false,
+   "open": true,
    "what": "[AMB Gachibowli] Avengers: Doomsday · AMB Cinemas: Gachibowli · Sun 20 Dec 10:05 AM · MS INFVSN 2D · HDR BY BARCO"
   },
   "ET00526287|AMBH|20261220|122568": {
@@ -2886,7 +2923,7 @@
    "what": "[AMB Gachibowli] Avengers: Doomsday · AMB Cinemas: Gachibowli · Sun 20 Dec 07:20 PM · MS INFVSN 2D · BARCO FLAGSHIP  DOLBY ATMOS"
   },
   "ET00526287|AMBH|20261220|123132": {
-   "open": false,
+   "open": true,
    "what": "[AMB Gachibowli] Avengers: Doomsday · AMB Cinemas: Gachibowli · Sun 20 Dec 10:00 AM · MS INFVSN 2D · BARCO FLAGSHIP  DOLBY ATMOS"
   },
   "ET00526287|AMBH|20261221|123564": {
