@@ -2451,7 +2451,8 @@
     "2026-12-19",
     "2026-12-20",
     "2026-12-21",
-    "2026-12-22"
+    "2026-12-22",
+    "2026-12-23"
    ],
    "seats": [
     "CLASSIC ₹295",
@@ -3075,6 +3076,14 @@
    "open": true,
    "what": "[Prasads] Avengers: Doomsday · Prasads Multiplex: Hyderabad · Mon 21 Dec 11:10 AM · 2D"
   },
+  "ET00439706|PRHN|20261221|260393": {
+   "open": true,
+   "what": "[Prasads] Avengers: Doomsday · Prasads Multiplex: Hyderabad · Mon 21 Dec 08:00 AM · 2D"
+  },
+  "ET00439706|PRHN|20261221|260394": {
+   "open": true,
+   "what": "[Prasads] Avengers: Doomsday · Prasads Multiplex: Hyderabad · Mon 21 Dec 11:00 AM · 2D"
+  },
   "ET00439706|PRHN|20261222|260077": {
    "open": true,
    "what": "[Prasads] Avengers: Doomsday · Prasads Multiplex: Hyderabad · Tue 22 Dec 08:10 AM · 2D"
@@ -3082,6 +3091,14 @@
   "ET00439706|PRHN|20261222|260349": {
    "open": true,
    "what": "[Prasads] Avengers: Doomsday · Prasads Multiplex: Hyderabad · Tue 22 Dec 11:10 AM · 2D"
+  },
+  "ET00439706|PRHN|20261222|260395": {
+   "open": true,
+   "what": "[Prasads] Avengers: Doomsday · Prasads Multiplex: Hyderabad · Tue 22 Dec 08:00 AM · 2D"
+  },
+  "ET00439706|PRHN|20261222|260396": {
+   "open": true,
+   "what": "[Prasads] Avengers: Doomsday · Prasads Multiplex: Hyderabad · Tue 22 Dec 11:00 AM · 2D"
   },
   "ET00439706|PRHN|20261223|260079": {
    "open": true,
