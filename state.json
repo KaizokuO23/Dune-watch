@@ -634,10 +634,26 @@
     "3D UPPER BALCONY ₹205"
    ]
   },
+  "Avengers: Doomsday | INOX GVK One, Banjara Hills: Hyderabad | 3D | (no label)": {
+   "dates": [
+    "2026-12-19",
+    "2026-12-20",
+    "2026-12-21",
+    "2026-12-22",
+    "2026-12-23"
+   ],
+   "seats": [
+    "Executive ₹345",
+    "Royal ₹404"
+   ]
+  },
   "Avengers: Doomsday | INOX GVK One, Banjara Hills: Hyderabad | 3D | ATMOS": {
    "dates": [
     "2026-12-19",
-    "2026-12-20"
+    "2026-12-20",
+    "2026-12-21",
+    "2026-12-22",
+    "2026-12-23"
    ],
    "seats": [
     "Executive ₹345",
@@ -660,7 +676,10 @@
   "Avengers: Doomsday | INOX: Ashoka One, 4K LASER Dolby ATMOS: Kukatpally | MS INFVSN 3D | (no label)": {
    "dates": [
     "2026-12-19",
-    "2026-12-20"
+    "2026-12-20",
+    "2026-12-21",
+    "2026-12-22",
+    "2026-12-23"
    ],
    "seats": [
     "EXECUTIVE ₹345",
@@ -997,10 +1016,23 @@
     "RECLINER ₹354"
    ]
   },
-  "Avengers: Doomsday | PVR: Atrium Gachibowli, Hyderabad | MS INFVSN 3D | ATMOS": {
+  "Avengers: Doomsday | PVR: Atrium Gachibowli, Hyderabad | 3D | ATMOS": {
    "dates": [
     "2026-12-19",
     "2026-12-20"
+   ],
+   "seats": [
+    "CLASSIC ₹184",
+    "CLASSIC ₹345",
+    "RECLINER ₹284",
+    "RECLINER ₹400"
+   ]
+  },
+  "Avengers: Doomsday | PVR: Atrium Gachibowli, Hyderabad | MS INFVSN 3D | ATMOS": {
+   "dates": [
+    "2026-12-19",
+    "2026-12-20",
+    "2026-12-21"
    ],
    "seats": [
     "CLASSIC ₹345",
@@ -1015,6 +1047,25 @@
    "seats": [
     "CLASSIC ₹345",
     "RECLINER ₹404"
+   ]
+  },
+  "Avengers: Doomsday | PVR: Central Mall, Panjagutta | 3D | (no label)": {
+   "dates": [
+    "2026-12-19",
+    "2026-12-20"
+   ],
+   "seats": [
+    "CLASSIC ₹345",
+    "RECLINER ₹404"
+   ]
+  },
+  "Avengers: Doomsday | PVR: Central Mall, Panjagutta | MS INFVSN 2D | (no label)": {
+   "dates": [
+    "2026-12-19",
+    "2026-12-20"
+   ],
+   "seats": [
+    "CLASSIC ₹295"
    ]
   },
   "Avengers: Doomsday | PVR: HSR ARC Hyderabad | 3D | (no label)": {
@@ -1104,7 +1155,10 @@
   "Avengers: Doomsday | PVR: Nexus Mall Kukatpally, Hyderabad | 3D | (no label)": {
    "dates": [
     "2026-12-19",
-    "2026-12-20"
+    "2026-12-20",
+    "2026-12-21",
+    "2026-12-22",
+    "2026-12-23"
    ],
    "seats": [
     "CLASSIC ₹345",
@@ -1123,7 +1177,9 @@
   "Avengers: Doomsday | PVR: Nexus Mall Kukatpally, Hyderabad | MS INFVSN 4DX 3D | 4DX": {
    "dates": [
     "2026-12-19",
-    "2026-12-20"
+    "2026-12-20",
+    "2026-12-21",
+    "2026-12-22"
    ],
    "seats": [
     "4DX ₹479"
@@ -1139,6 +1195,16 @@
    ],
    "seats": [
     "CLASSIC ₹345"
+   ]
+  },
+  "Avengers: Doomsday | PVR: RK Cineplex, Hyderabad | 3D | (no label)": {
+   "dates": [
+    "2026-12-19",
+    "2026-12-20"
+   ],
+   "seats": [
+    "CLASSIC ₹345",
+    "RECLINER ₹404"
    ]
   },
   "Avengers: Doomsday | PVR: RK Cineplex, Hyderabad | MS INFVSN 3D | ATMOS": {
@@ -2204,6 +2270,24 @@
    "web_name": "avengers-doomsday-ms-infinity-vision4dx-3d"
   },
   "ET00526320|20261220": {
+   "language": "English",
+   "movie": "Avengers: Doomsday",
+   "type": "MS INFVSN 4DX 3D",
+   "web_name": "avengers-doomsday-ms-infinity-vision4dx-3d"
+  },
+  "ET00526320|20261221": {
+   "language": "English",
+   "movie": "Avengers: Doomsday",
+   "type": "MS INFVSN 4DX 3D",
+   "web_name": "avengers-doomsday-ms-infinity-vision4dx-3d"
+  },
+  "ET00526320|20261222": {
+   "language": "English",
+   "movie": "Avengers: Doomsday",
+   "type": "MS INFVSN 4DX 3D",
+   "web_name": "avengers-doomsday-ms-infinity-vision4dx-3d"
+  },
+  "ET00526320|20261223": {
    "language": "English",
    "movie": "Avengers: Doomsday",
    "type": "MS INFVSN 4DX 3D",
