@@ -644,6 +644,19 @@
     "Royal ₹404"
    ]
   },
+  "Avengers: Doomsday | INOX: Ashoka One, 4K LASER Dolby ATMOS: Kukatpally | 2D | (no label)": {
+   "dates": [
+    "2026-12-19",
+    "2026-12-20",
+    "2026-12-21",
+    "2026-12-22",
+    "2026-12-23"
+   ],
+   "seats": [
+    "EXECUTIVE ₹295",
+    "ROYALE ₹354"
+   ]
+  },
   "Avengers: Doomsday | INOX: Ashoka One, 4K LASER Dolby ATMOS: Kukatpally | MS INFVSN 3D | (no label)": {
    "dates": [
     "2026-12-19",
@@ -973,6 +986,17 @@
     "RECLINER ROWS ₹774"
    ]
   },
+  "Avengers: Doomsday | PVR: Atrium Gachibowli, Hyderabad | 2D | ATMOS": {
+   "dates": [
+    "2026-12-19",
+    "2026-12-20"
+   ],
+   "seats": [
+    "CLASSIC ₹295",
+    "RECLINER ₹350",
+    "RECLINER ₹354"
+   ]
+  },
   "Avengers: Doomsday | PVR: Atrium Gachibowli, Hyderabad | MS INFVSN 3D | ATMOS": {
    "dates": [
     "2026-12-19",
@@ -1062,6 +1086,19 @@
    "seats": [
     "CLASSIC ₹345",
     "RECLINER ₹404"
+   ]
+  },
+  "Avengers: Doomsday | PVR: Nexus Mall Kukatpally, Hyderabad | 2D | (no label)": {
+   "dates": [
+    "2026-12-19",
+    "2026-12-20",
+    "2026-12-21",
+    "2026-12-22",
+    "2026-12-23"
+   ],
+   "seats": [
+    "CLASSIC ₹295",
+    "RECLINER ₹354"
    ]
   },
   "Avengers: Doomsday | PVR: Nexus Mall Kukatpally, Hyderabad | 3D | (no label)": {
@@ -1623,7 +1660,10 @@
   "Dune: Part Three | INOX GVK One, Banjara Hills: Hyderabad | 2D | (no label)": {
    "dates": [
     "2026-12-19",
-    "2026-12-20"
+    "2026-12-20",
+    "2026-12-21",
+    "2026-12-22",
+    "2026-12-23"
    ],
    "seats": [
     "Executive ₹295",
@@ -1633,7 +1673,10 @@
   "Dune: Part Three | INOX: Ashoka One, 4K LASER Dolby ATMOS: Kukatpally | 2D | (no label)": {
    "dates": [
     "2026-12-19",
-    "2026-12-20"
+    "2026-12-20",
+    "2026-12-21",
+    "2026-12-22",
+    "2026-12-23"
    ],
    "seats": [
     "EXECUTIVE ₹295",
@@ -1867,7 +1910,10 @@
   "Dune: Part Three | PVR: Nexus Mall Kukatpally, Hyderabad | 2D | (no label)": {
    "dates": [
     "2026-12-19",
-    "2026-12-20"
+    "2026-12-20",
+    "2026-12-21",
+    "2026-12-22",
+    "2026-12-23"
    ],
    "seats": [
     "CLASSIC ₹295",
@@ -1889,7 +1935,10 @@
   "Dune: Part Three | PVR: Preston, Gachibowli Hyderabad | 2D | ATMOS": {
    "dates": [
     "2026-12-19",
-    "2026-12-20"
+    "2026-12-20",
+    "2026-12-21",
+    "2026-12-22",
+    "2026-12-23"
    ],
    "seats": [
     "CLASSIC ₹295"
