@@ -1245,7 +1245,10 @@
   "Avengers: Doomsday | PVR Superplex Inorbit: LUXE, PXL, 4DX: Cyberabad | 3D | LUXE": {
    "dates": [
     "2026-12-19",
-    "2026-12-20"
+    "2026-12-20",
+    "2026-12-21",
+    "2026-12-22",
+    "2026-12-23"
    ],
    "seats": [
     "ROYAL ROWS ₹774"
@@ -1446,7 +1449,8 @@
   "Avengers: Doomsday | PVR: Musarambagh, Hyderabad | 2D | (no label)": {
    "dates": [
     "2026-12-19",
-    "2026-12-20"
+    "2026-12-20",
+    "2026-12-23"
    ],
    "seats": [
     "CLASSIC ₹295"
@@ -1454,11 +1458,23 @@
   },
   "Avengers: Doomsday | PVR: Musarambagh, Hyderabad | 3D | (no label)": {
    "dates": [
-    "2026-12-19"
+    "2026-12-19",
+    "2026-12-20",
+    "2026-12-21",
+    "2026-12-22",
+    "2026-12-23"
    ],
    "seats": [
     "CLASSIC ₹345",
     "RECLINER ₹404"
+   ]
+  },
+  "Avengers: Doomsday | PVR: Next Galleria Mall, Panjagutta | 3D | (no label)": {
+   "dates": [
+    "2026-12-20"
+   ],
+   "seats": [
+    "CLASSIC ₹345"
    ]
   },
   "Avengers: Doomsday | PVR: Next Galleria Mall, Panjagutta | MS INFVSN 3D | ATMOS": {
@@ -2018,6 +2034,17 @@
     "PREMIUM ₹225"
    ]
   },
+  "Dune: Part Three | Cinepolis: DSL Virtue Mall Uppal, Hyderabad | 2D | (no label)": {
+   "dates": [
+    "2026-12-19",
+    "2026-12-20"
+   ],
+   "seats": [
+    "EXECUTIVE ₹295",
+    "NORMAL ₹295",
+    "VIP ₹354"
+   ]
+  },
   "Dune: Part Three | Cinepolis: Lulu Mall, Hyderabad | 2D | 2K LASER DOLBY 7.1": {
    "dates": [
     "2026-12-19",
@@ -2379,7 +2406,10 @@
   "Dune: Part Three | PVR: Musarambagh, Hyderabad | 2D | (no label)": {
    "dates": [
     "2026-12-19",
-    "2026-12-20"
+    "2026-12-20",
+    "2026-12-21",
+    "2026-12-22",
+    "2026-12-23"
    ],
    "seats": [
     "CLASSIC ₹295",
@@ -3205,7 +3235,7 @@
    "what": "[AMB Gachibowli] Avengers: Doomsday · AMB Cinemas: Gachibowli · Sun 20 Dec 10:45 PM · MS INFVSN 2D · BARCO FLAGSHIP  DOLBY ATMOS"
   },
   "ET00526287|AMBH|20261220|122918": {
-   "open": true,
+   "open": false,
    "what": "[AMB Gachibowli] Avengers: Doomsday · AMB Cinemas: Gachibowli · Sun 20 Dec 01:15 PM · MS INFVSN 2D · HDR BY BARCO"
   },
   "ET00526287|AMBH|20261220|122927": {
