@@ -1283,7 +1283,8 @@
   "Avengers: Doomsday | PVR Superplex Inorbit: LUXE, PXL, 4DX: Cyberabad | MS INFVSN 4DX 3D | 4DX": {
    "dates": [
     "2026-12-19",
-    "2026-12-20"
+    "2026-12-20",
+    "2026-12-23"
    ],
    "seats": [
     "CLASSIC ROWS ₹656"
@@ -2312,7 +2313,10 @@
   "Dune: Part Three | PVR Superplex Inorbit: LUXE, PXL, 4DX: Cyberabad | 4DX | 4DX": {
    "dates": [
     "2026-12-19",
-    "2026-12-20"
+    "2026-12-20",
+    "2026-12-21",
+    "2026-12-22",
+    "2026-12-23"
    ],
    "seats": [
     "CLASSIC ROWS ₹590"
@@ -2713,12 +2717,6 @@
    "web_name": "avengers-doomsday-ms-infinity-vision4dx-3d"
   },
   "ET00526336|20261219": {
-   "language": "English",
-   "movie": "Avengers: Doomsday",
-   "type": "DOLBY CINEMA 3D",
-   "web_name": "avengers-doomsday-dolby-cinema-3d"
-  },
-  "ET00526336|20261220": {
    "language": "English",
    "movie": "Avengers: Doomsday",
    "type": "DOLBY CINEMA 3D",
