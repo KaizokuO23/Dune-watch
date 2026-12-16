@@ -1063,7 +1063,8 @@
    "dates": [
     "2026-12-19",
     "2026-12-20",
-    "2026-12-21"
+    "2026-12-21",
+    "2026-12-22"
    ],
    "seats": [
     "CLASSIC ₹295"
@@ -1248,6 +1249,15 @@
     "LOUNGERS ROWS ₹404",
     "PRIME ROWS ₹345",
     "RECLINER ROWS ₹404"
+   ]
+  },
+  "Avengers: Doomsday | PVR: Irrum Manzil, Hyderabad | 2D | (no label)": {
+   "dates": [
+    "2026-12-19"
+   ],
+   "seats": [
+    "CLASSIC ₹295",
+    "RECLINER ₹354"
    ]
   },
   "Avengers: Doomsday | PVR: Irrum Manzil, Hyderabad | 3D | (no label)": {
@@ -2076,7 +2086,8 @@
    "dates": [
     "2026-12-19",
     "2026-12-20",
-    "2026-12-21"
+    "2026-12-21",
+    "2026-12-22"
    ],
    "seats": [
     "CLASSIC ₹295",
@@ -2969,7 +2980,7 @@
    "what": "[Allu Cinemas] Avengers: Doomsday · ALLU Cinemas: Kokapet · Sun 20 Dec 10:15 AM · MS INFVSN 2D · LASER 4K ATMOS"
   },
   "ET00526287|AMBH|20261219|122563": {
-   "open": true,
+   "open": false,
    "what": "[AMB Gachibowli] Avengers: Doomsday · AMB Cinemas: Gachibowli · Sat 19 Dec 10:05 AM · MS INFVSN 2D · HDR BY BARCO"
   },
   "ET00526287|AMBH|20261219|122564": {
