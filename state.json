@@ -948,6 +948,7 @@
   },
   "Avengers: Doomsday | Miraj Cinemas: Shalini Shivani, Kothapet | 2D | (no label)": {
    "dates": [
+    "2026-12-19",
     "2026-12-20"
    ],
    "seats": [
@@ -1056,6 +1057,15 @@
     "3D GOLD ₹345",
     "3D SILVER ₹345",
     "3D SOFA ₹400"
+   ]
+  },
+  "Avengers: Doomsday | PVR ICON: Hitech, Madhapur, Hyderabad | 2D | (no label)": {
+   "dates": [
+    "2026-12-19",
+    "2026-12-20"
+   ],
+   "seats": [
+    "CLASSIC ₹295"
    ]
   },
   "Avengers: Doomsday | PVR ICON: Hitech, Madhapur, Hyderabad | 3D | (no label)": {
@@ -1599,6 +1609,17 @@
     "3D GOLD ₹325",
     "3D LOUNGERS ₹325",
     "3D RECLINER ₹380"
+   ]
+  },
+  "Avengers: Doomsday | UK Cineplex: Nacharam, Hyderabad | 2D | (no label)": {
+   "dates": [
+    "2026-12-19",
+    "2026-12-20"
+   ],
+   "seats": [
+    "Gold ₹295",
+    "Recliner ₹350",
+    "Silver ₹295"
    ]
   },
   "Avengers: Doomsday | UK Cineplex: Nacharam, Hyderabad | 3D | (no label)": {
