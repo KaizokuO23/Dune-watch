@@ -66,7 +66,7 @@ Sat 19 Dec, Sun 20 Dec, Mon 21 Dec, Tue 22 Dec, Wed 23 Dec, Thu 24 Dec, Fri 25 D
 | Avengers: Doomsday | Cinepolis: Lulu Mall, Hyderabad | MS-Infinity Vsn 3d | 2K LASER DOLBY 7.1 | NORMAL ₹345, VIP ₹400 | Sat 19 Dec, Sun 20 Dec |
 | Avengers: Doomsday | Cinepolis: Mantra Mall, Attapur | MS INFVSN 3D | (no label) | NORMAL ₹345, VIP ₹404 | Sat 19 Dec, Sun 20 Dec |
 | Avengers: Doomsday | Cinepolis: Mantra Mall, Attapur | MS-Infinity Vsn 3d | (no label) | NORMAL ₹345, VIP ₹404 | Sat 19 Dec, Sun 20 Dec |
-| Avengers: Doomsday | Cinepolis: Sudha Cinemas, Hyderabad | 3D | (no label) | EXECUTIVE ₹345, NORMAL ₹345 | Sat 19 Dec |
+| Avengers: Doomsday | Cinepolis: Sudha Cinemas, Hyderabad | 3D | (no label) | EXECUTIVE ₹345, NORMAL ₹345 | Sat 19 Dec, Sun 20 Dec |
 | Avengers: Doomsday | Cinepolis: TNR North City, Suchitra, Hyderabad | MS INFVSN 2D | 2K LASER DOLBY 7.1 | EXECUTIVE ₹295, VIP ₹354 | Sat 19 Dec, Sun 20 Dec |
 | Avengers: Doomsday | Cinepolis: TNR North City, Suchitra, Hyderabad | MS INFVSN 3D | 2K LASER DOLBY 7.1 | EXECUTIVE ₹345, VIP ₹400 | Sat 19 Dec, Sun 20 Dec |
 | Avengers: Doomsday | Cinepolis: TNR North City, Suchitra, Hyderabad | MS INFVSN 3D | MACRO XE | EXECUTIVE ₹345 | Sat 19 Dec, Sun 20 Dec |
@@ -208,7 +208,7 @@ Sat 19 Dec, Sun 20 Dec, Mon 21 Dec, Tue 22 Dec, Wed 23 Dec, Thu 24 Dec, Fri 25 D
 | Dune: Part Three | JP Cinemas: Chandanagar | 2D | DOLBY ATMOS RGB LASER | GOLD ₹250, RECLINER ₹300 | Sat 19 Dec, Sun 20 Dec |
 | Dune: Part Three | Miraj Cinemas: A2A Central Mall, Balanagar | 2D | Atmos | EXECUTIVE ₹295, GOLD ₹354 | Sat 19 Dec, Sun 20 Dec |
 | Dune: Part Three | Miraj Cinemas: Anand Mall and Movies, Narsingi | 2D | (no label) | EXECUTIVE ₹295 | Sat 19 Dec, Sun 20 Dec |
-| Dune: Part Three | Miraj Cinemas: Geeta, Chandanagar | 2D | (no label) | 3D EXECUTIVE ₹345, 3D GOLD ₹400, EXECUTIVE ₹295, GOLD ₹350 | Sat 19 Dec, Sun 20 Dec |
+| Dune: Part Three | Miraj Cinemas: Geeta, Chandanagar | 2D | (no label) | 3D EXECUTIVE ₹345, 3D GOLD ₹400, EXECUTIVE ₹295, GOLD ₹350 | Sat 19 Dec, Sun 20 Dec, Mon 21 Dec, Tue 22 Dec, Wed 23 Dec |
 | Dune: Part Three | Miraj Cinemas: Shalini Shivani, Kothapet | 2D | (no label) | EXECUTIVE ₹295 | Sat 19 Dec, Sun 20 Dec |
 | Dune: Part Three | MovieMax: AMR, ECIL Secunderabad | 2D | ATMOS | CLASSIC ₹250, PRIME ₹295, RECLINER ₹354 | Sat 19 Dec, Sun 20 Dec |
 | Dune: Part Three | PVR ICON: Hitech, Madhapur, Hyderabad | 2D | (no label) | CLASSIC ₹295, RECLINER ₹354 | Sat 19 Dec, Sun 20 Dec, Mon 21 Dec, Tue 22 Dec, Wed 23 Dec |
