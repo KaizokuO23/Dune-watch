@@ -1242,6 +1242,15 @@
     "CLASSIC ₹345"
    ]
   },
+  "Avengers: Doomsday | PVR Superplex Inorbit: LUXE, PXL, 4DX: Cyberabad | 3D | LUXE": {
+   "dates": [
+    "2026-12-19",
+    "2026-12-20"
+   ],
+   "seats": [
+    "ROYAL ROWS ₹774"
+   ]
+  },
   "Avengers: Doomsday | PVR Superplex Inorbit: LUXE, PXL, 4DX: Cyberabad | MS - Inf Vsn 4DX 3D | (no label)": {
    "dates": [
     "2026-12-19",
@@ -1431,6 +1440,15 @@
    ],
    "seats": [
     "4DX ₹479"
+   ]
+  },
+  "Avengers: Doomsday | PVR: Musarambagh, Hyderabad | 3D | (no label)": {
+   "dates": [
+    "2026-12-19"
+   ],
+   "seats": [
+    "CLASSIC ₹345",
+    "RECLINER ₹404"
    ]
   },
   "Avengers: Doomsday | PVR: Next Galleria Mall, Panjagutta | MS INFVSN 3D | ATMOS": {
@@ -3507,7 +3525,7 @@
    "what": "[Allu Cinemas] Avengers: Doomsday · ALLU Cinemas: Kokapet · Sat 19 Dec 04:20 PM · DOLBY CINEMA 3D · DOLBY CINEMA"
   },
   "ET00526336|ALUC|20261219|8027": {
-   "open": false,
+   "open": true,
    "what": "[Allu Cinemas] Avengers: Doomsday · ALLU Cinemas: Kokapet · Sat 19 Dec 07:45 PM · DOLBY CINEMA 3D · DOLBY CINEMA"
   },
   "ET00526336|ALUC|20261220|8029": {
