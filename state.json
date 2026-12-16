@@ -493,6 +493,15 @@
     "VIP ₹404"
    ]
   },
+  "Avengers: Doomsday | Cinepolis: Sudha Cinemas, Hyderabad | 3D | (no label)": {
+   "dates": [
+    "2026-12-19"
+   ],
+   "seats": [
+    "EXECUTIVE ₹345",
+    "NORMAL ₹345"
+   ]
+  },
   "Avengers: Doomsday | Cinepolis: TNR North City, Suchitra, Hyderabad | MS INFVSN 2D | 2K LASER DOLBY 7.1": {
    "dates": [
     "2026-12-19",
@@ -744,6 +753,15 @@
    ],
    "seats": [
     "Executive ₹295"
+   ]
+  },
+  "Avengers: Doomsday | INOX: Maheshwari Parmeshwari Mall, Kachiguda | 3D | (no label)": {
+   "dates": [
+    "2026-12-19",
+    "2026-12-20"
+   ],
+   "seats": [
+    "Executive ₹345"
    ]
   },
   "Avengers: Doomsday | INOX: Odeon 4K, LASER, ATMOS, DTS-X: RTC X Roads | 2D | (no label)": {
@@ -1050,6 +1068,15 @@
     "RECLINER ₹404"
    ]
   },
+  "Avengers: Doomsday | PVR ICON: Hitech, Madhapur, Hyderabad | 3D | ATMOS": {
+   "dates": [
+    "2026-12-19"
+   ],
+   "seats": [
+    "CLASSIC ₹345",
+    "RECLINER ₹404"
+   ]
+  },
   "Avengers: Doomsday | PVR Lakeshore PXL 4K Laser ATMOS DTS-X Y Junction | MS INFVSN 3D | PXL": {
    "dates": [
     "2026-12-19",
@@ -1141,7 +1168,8 @@
     "2026-12-19",
     "2026-12-20",
     "2026-12-21",
-    "2026-12-22"
+    "2026-12-22",
+    "2026-12-23"
    ],
    "seats": [
     "CLASSIC ₹184",
@@ -1155,7 +1183,8 @@
     "2026-12-19",
     "2026-12-20",
     "2026-12-21",
-    "2026-12-22"
+    "2026-12-22",
+    "2026-12-23"
    ],
    "seats": [
     "CLASSIC ₹345",
@@ -2908,7 +2937,7 @@
    "what": "[AMB Gachibowli] Avengers: Doomsday · AMB Cinemas: Gachibowli · Sat 19 Dec 07:40 PM · MS INFVSN 2D · HDR BY BARCO"
   },
   "ET00526287|AMBH|20261219|122565": {
-   "open": false,
+   "open": true,
    "what": "[AMB Gachibowli] Avengers: Doomsday · AMB Cinemas: Gachibowli · Sat 19 Dec 01:05 PM · MS INFVSN 2D · BARCO FLAGSHIP  DOLBY ATMOS"
   },
   "ET00526287|AMBH|20261219|122566": {
