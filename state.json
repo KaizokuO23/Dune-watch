@@ -1442,6 +1442,15 @@
     "4DX ₹479"
    ]
   },
+  "Avengers: Doomsday | PVR: Musarambagh, Hyderabad | 2D | (no label)": {
+   "dates": [
+    "2026-12-19",
+    "2026-12-20"
+   ],
+   "seats": [
+    "CLASSIC ₹295"
+   ]
+  },
   "Avengers: Doomsday | PVR: Musarambagh, Hyderabad | 3D | (no label)": {
    "dates": [
     "2026-12-19"
@@ -2282,7 +2291,10 @@
   "Dune: Part Three | PVR Superplex Inorbit: LUXE, PXL, 4DX: Cyberabad | 2D | (no label)": {
    "dates": [
     "2026-12-19",
-    "2026-12-20"
+    "2026-12-20",
+    "2026-12-21",
+    "2026-12-22",
+    "2026-12-23"
    ],
    "seats": [
     "CLASSIC ₹295"
@@ -2821,12 +2833,6 @@
    "web_name": "avengers-doomsday-hdr-by-barco"
   },
   "ET00526401|20261219": {
-   "language": "English",
-   "movie": "Dune: Part Three",
-   "type": "DOLBY CINEMA 2D",
-   "web_name": "dune-part-three-dolby-cinema-2d"
-  },
-  "ET00526401|20261220": {
    "language": "English",
    "movie": "Dune: Part Three",
    "type": "DOLBY CINEMA 2D",
