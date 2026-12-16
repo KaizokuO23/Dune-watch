@@ -240,6 +240,16 @@
     "3D RECLINERS ₹400"
    ]
   },
+  "Avengers: Doomsday | Aparna Cinemas: Nallagandla | 2D | 4K DOLBY ATMOS": {
+   "dates": [
+    "2026-12-19",
+    "2026-12-20"
+   ],
+   "seats": [
+    "EXECUTIVE ₹295",
+    "GOLD ₹350"
+   ]
+  },
   "Avengers: Doomsday | Aparna Cinemas: Nallagandla | 2D | INFINITY VISION DOLBY ATMOS": {
    "dates": [
     "2026-12-19",
@@ -263,6 +273,16 @@
     "GOLD ₹350"
    ]
   },
+  "Avengers: Doomsday | Aparna Cinemas: Shamshabad | 2D | Barco Dolby 7.1": {
+   "dates": [
+    "2026-12-19",
+    "2026-12-20"
+   ],
+   "seats": [
+    "CLASSIC ₹295",
+    "GOLD ₹350"
+   ]
+  },
   "Avengers: Doomsday | Aparna Cinemas: Shamshabad | 2D | Infinity Vision Dolby Atmos": {
    "dates": [
     "2026-12-19",
@@ -272,6 +292,15 @@
     "CLASSIC ₹295",
     "GOLD ₹350",
     "LOUNGES ₹295"
+   ]
+  },
+  "Avengers: Doomsday | Aparna Cinemas: Shamshabad | 2D | VIP SCREEN": {
+   "dates": [
+    "2026-12-19",
+    "2026-12-20"
+   ],
+   "seats": [
+    "GOLD ₹350"
    ]
   },
   "Avengers: Doomsday | Asian Cinemart: RC Puram | 2D | 4K DOLBY 7.1": {
