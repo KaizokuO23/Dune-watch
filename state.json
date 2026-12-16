@@ -417,6 +417,16 @@
     "VIP ₹400"
    ]
   },
+  "Avengers: Doomsday | Cinepolis: Lulu Mall, Hyderabad | 3D | 4K LASER": {
+   "dates": [
+    "2026-12-19",
+    "2026-12-20"
+   ],
+   "seats": [
+    "NORMAL ₹345",
+    "VIP ₹400"
+   ]
+  },
   "Avengers: Doomsday | Cinepolis: Lulu Mall, Hyderabad | MS - Infinity Vision | 2K LASER DOLBY 7.1": {
    "dates": [
     "2026-12-19",
@@ -666,6 +676,15 @@
    "seats": [
     "CLASSIC ₹345",
     "RECLINER ₹404"
+   ]
+  },
+  "Avengers: Doomsday | INOX: Sattva Necklace Mall, Kavadiguda | 3D | (no label)": {
+   "dates": [
+    "2026-12-19"
+   ],
+   "seats": [
+    "Executive ₹345",
+    "Royal ₹400"
    ]
   },
   "Avengers: Doomsday | Indra Venkataramana Padmavati Cinema: Kachiguda | 3D | (no label)": {
@@ -2912,7 +2931,7 @@
    "what": "[Prasads] Avengers: Doomsday · Prasads Multiplex: Hyderabad · Sun 27 Dec 08:30 PM · MS-Infinity Vsn 3d · PCX Screen"
   },
   "ET00526336|ALUC|20261219|8024": {
-   "open": false,
+   "open": true,
    "what": "[Allu Cinemas] Avengers: Doomsday · ALLU Cinemas: Kokapet · Sat 19 Dec 09:30 AM · DOLBY CINEMA 3D · DOLBY CINEMA"
   },
   "ET00526336|ALUC|20261219|8026": {
@@ -2920,7 +2939,7 @@
    "what": "[Allu Cinemas] Avengers: Doomsday · ALLU Cinemas: Kokapet · Sat 19 Dec 04:20 PM · DOLBY CINEMA 3D · DOLBY CINEMA"
   },
   "ET00526336|ALUC|20261219|8027": {
-   "open": false,
+   "open": true,
    "what": "[Allu Cinemas] Avengers: Doomsday · ALLU Cinemas: Kokapet · Sat 19 Dec 07:45 PM · DOLBY CINEMA 3D · DOLBY CINEMA"
   },
   "ET00526336|ALUC|20261220|8029": {
