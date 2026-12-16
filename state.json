@@ -394,6 +394,17 @@
     "PREMIUM ₹345"
    ]
   },
+  "Avengers: Doomsday | Cinepolis: DSL Virtue Mall Uppal, Hyderabad | 2D | (no label)": {
+   "dates": [
+    "2026-12-19",
+    "2026-12-20"
+   ],
+   "seats": [
+    "EXECUTIVE ₹295",
+    "NORMAL ₹295",
+    "VIP ₹354"
+   ]
+  },
   "Avengers: Doomsday | Cinepolis: DSL Virtue Mall Uppal, Hyderabad | 3D | (no label)": {
    "dates": [
     "2026-12-19",
@@ -1380,6 +1391,18 @@
     "CLASSIC ₹295"
    ]
   },
+  "Avengers: Doomsday | PVR: HSR ARC Hyderabad | 2D | (no label)": {
+   "dates": [
+    "2026-12-19",
+    "2026-12-20"
+   ],
+   "seats": [
+    "CLASSIC ROWS ₹295",
+    "CLASSIS PLUS ROWS ₹295",
+    "PRIME ROWS ₹295",
+    "RECLINER ROWS ₹354"
+   ]
+  },
   "Avengers: Doomsday | PVR: HSR ARC Hyderabad | 3D | (no label)": {
    "dates": [
     "2026-12-19",
@@ -1472,6 +1495,15 @@
    "seats": [
     "CLASSIC ₹345",
     "RECLINER ₹404"
+   ]
+  },
+  "Avengers: Doomsday | PVR: Next Galleria Mall, Panjagutta | 2D | (no label)": {
+   "dates": [
+    "2026-12-20"
+   ],
+   "seats": [
+    "CLASSIC ₹295",
+    "RECLINER ₹354"
    ]
   },
   "Avengers: Doomsday | PVR: Next Galleria Mall, Panjagutta | 3D | (no label)": {
