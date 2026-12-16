@@ -129,6 +129,7 @@ Sat 19 Dec, Sun 20 Dec, Mon 21 Dec, Tue 22 Dec, Wed 23 Dec, Thu 24 Dec, Fri 25 D
 | Avengers: Doomsday | PVR Lakeshore PXL 4K Laser ATMOS DTS-X Y Junction | MS INFVSN 3D | PXL | CLASSIC ROWS ₹359, LOUNGER ROWS ₹418, PRIME ROWS ₹359, RECLINER ROWS ₹418 | Sat 19 Dec, Sun 20 Dec, Mon 21 Dec, Tue 22 Dec, Wed 23 Dec |
 | Avengers: Doomsday | PVR Lakeshore PXL 4K Laser ATMOS DTS-X Y Junction | MS-Infinity Vsn 3d | PXL | CLASSIC ROWS ₹359, LOUNGER ROWS ₹418, PRIME ROWS ₹359, RECLINER ROWS ₹418 | Sat 19 Dec, Sun 20 Dec |
 | Avengers: Doomsday | PVR Superplex Inorbit: LUXE, PXL, 4DX: Cyberabad | 2D | (no label) | CLASSIC ₹295 | Sat 19 Dec, Sun 20 Dec, Mon 21 Dec, Tue 22 Dec, Wed 23 Dec |
+| Avengers: Doomsday | PVR Superplex Inorbit: LUXE, PXL, 4DX: Cyberabad | 2D | LUXE | ROYAL ROWS ₹708 | Sat 19 Dec, Sun 20 Dec, Mon 21 Dec, Tue 22 Dec, Wed 23 Dec |
 | Avengers: Doomsday | PVR Superplex Inorbit: LUXE, PXL, 4DX: Cyberabad | 3D | (no label) | CLASSIC ₹345 | Sat 19 Dec, Sun 20 Dec, Mon 21 Dec, Tue 22 Dec, Wed 23 Dec |
 | Avengers: Doomsday | PVR Superplex Inorbit: LUXE, PXL, 4DX: Cyberabad | MS - Inf Vsn 4DX 3D | (no label) | CLASSIC ROWS ₹656 | Sat 19 Dec, Sun 20 Dec |
 | Avengers: Doomsday | PVR Superplex Inorbit: LUXE, PXL, 4DX: Cyberabad | MS - Inf Vsn 4DX 3D | 4DX | CLASSIC ROWS ₹656 | Sat 19 Dec, Sun 20 Dec |
@@ -199,6 +200,7 @@ Sat 19 Dec, Sun 20 Dec, Mon 21 Dec, Tue 22 Dec, Wed 23 Dec, Thu 24 Dec, Fri 25 D
 | Dune: Part Three | Cinepolis: CCPL Mall Malkajgiri, Hyderabad | 2D | (no label) | EXECUTIVE ₹225, PREMIUM ₹225 | Sat 19 Dec, Sun 20 Dec |
 | Dune: Part Three | Cinepolis: Lulu Mall, Hyderabad | 2D | 2K LASER DOLBY 7.1 | NORMAL ₹295, VIP ₹354 | Sat 19 Dec, Sun 20 Dec |
 | Dune: Part Three | Cinepolis: Mantra Mall, Attapur | 2D | (no label) | NORMAL ₹295, VIP ₹354 | Sat 19 Dec, Sun 20 Dec |
+| Dune: Part Three | Cinepolis: TNR North City, Suchitra, Hyderabad | 2D | 2K LASER DOLBY 7.1 | EXECUTIVE ₹295 | Sat 19 Dec, Sun 20 Dec |
 | Dune: Part Three | Cinepolis: TNR North City, Suchitra, Hyderabad | 2D | MACRO XE | EXECUTIVE ₹295 | Sat 19 Dec, Sun 20 Dec |
 | Dune: Part Three | Cineverse Multiplex: Uppal | 2D | 2K DOLBY | GOLD ₹295, PLATINUM SOFA ₹350 | Sat 19 Dec, Sun 20 Dec |
 | Dune: Part Three | GPR Multiplex: Nizampet, Hyderabad | 2D | (no label) | GOLD ₹295, RECLINER ₹350 | Sat 19 Dec, Sun 20 Dec |
