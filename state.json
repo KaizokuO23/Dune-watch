@@ -737,13 +737,24 @@
     "ROYAL ₹404"
    ]
   },
+  "Avengers: Doomsday | INOX: Maheshwari Parmeshwari Mall, Kachiguda | 2D | (no label)": {
+   "dates": [
+    "2026-12-19",
+    "2026-12-20"
+   ],
+   "seats": [
+    "Executive ₹295"
+   ]
+  },
   "Avengers: Doomsday | INOX: Odeon 4K, LASER, ATMOS, DTS-X: RTC X Roads | 2D | (no label)": {
    "dates": [
     "2026-12-19",
     "2026-12-20"
    ],
    "seats": [
-    "PRIME ROWS ₹295"
+    "CLASSIC ROWS ₹295",
+    "PRIME ROWS ₹295",
+    "RECLINER ROWS ₹354"
    ]
   },
   "Avengers: Doomsday | INOX: Odeon 4K, LASER, ATMOS, DTS-X: RTC X Roads | 3D | (no label)": {
@@ -826,6 +837,15 @@
     "3D RECLINER ₹380"
    ]
   },
+  "Avengers: Doomsday | Miraj Cinemas: A2A Central Mall, Balanagar | 2D | (no label)": {
+   "dates": [
+    "2026-12-19",
+    "2026-12-20"
+   ],
+   "seats": [
+    "EXECUTIVE ₹295"
+   ]
+  },
   "Avengers: Doomsday | Miraj Cinemas: A2A Central Mall, Balanagar | MS INFVSN 3D | (no label)": {
    "dates": [
     "2026-12-19",
@@ -906,6 +926,14 @@
     "3D EXECUTIVE ₹225",
     "3D EXECUTIVEP ₹225",
     "3D GOLD ₹285"
+   ]
+  },
+  "Avengers: Doomsday | Miraj Cinemas: Shalini Shivani, Kothapet | 2D | (no label)": {
+   "dates": [
+    "2026-12-20"
+   ],
+   "seats": [
+    "EXECUTIVE ₹295"
    ]
   },
   "Avengers: Doomsday | Miraj Cinemas: Shalini Shivani, Kothapet | MS INFVSN 3D | (no label)": {
@@ -1955,6 +1983,15 @@
     "3D GOLD ₹400",
     "EXECUTIVE ₹295",
     "GOLD ₹350"
+   ]
+  },
+  "Dune: Part Three | Miraj Cinemas: Shalini Shivani, Kothapet | 2D | (no label)": {
+   "dates": [
+    "2026-12-19",
+    "2026-12-20"
+   ],
+   "seats": [
+    "EXECUTIVE ₹295"
    ]
   },
   "Dune: Part Three | MovieMax: AMR, ECIL Secunderabad | 2D | ATMOS": {
