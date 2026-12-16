@@ -1436,7 +1436,9 @@
    "dates": [
     "2026-12-19",
     "2026-12-20",
-    "2026-12-21"
+    "2026-12-21",
+    "2026-12-22",
+    "2026-12-23"
    ],
    "seats": [
     "CLASSIC ₹345",
@@ -2801,6 +2803,12 @@
    "type": "DOLBY CINEMA 3D",
    "web_name": "avengers-doomsday-dolby-cinema-3d"
   },
+  "ET00526336|20261220": {
+   "language": "English",
+   "movie": "Avengers: Doomsday",
+   "type": "DOLBY CINEMA 3D",
+   "web_name": "avengers-doomsday-dolby-cinema-3d"
+  },
   "ET00526336|20261221": {
    "language": "English",
    "movie": "Avengers: Doomsday",
@@ -3600,7 +3608,7 @@
    "what": "[Prasads] Avengers: Doomsday · Prasads Multiplex: Hyderabad · Sun 27 Dec 08:30 PM · MS-Infinity Vsn 3d · PCX Screen"
   },
   "ET00526336|ALUC|20261219|8024": {
-   "open": true,
+   "open": false,
    "what": "[Allu Cinemas] Avengers: Doomsday · ALLU Cinemas: Kokapet · Sat 19 Dec 09:30 AM · DOLBY CINEMA 3D · DOLBY CINEMA"
   },
   "ET00526336|ALUC|20261219|8026": {
