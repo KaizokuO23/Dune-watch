@@ -98,7 +98,7 @@ Sat 19 Dec, Sun 20 Dec, Mon 21 Dec, Tue 22 Dec, Wed 23 Dec, Thu 24 Dec, Fri 25 D
 | Avengers: Doomsday | INOX: Prism Mall, Hyderabad | 3D | (no label) | CLASSIC ₹345, RECLINER ₹404 | Sat 19 Dec, Sun 20 Dec, Mon 21 Dec, Tue 22 Dec, Wed 23 Dec |
 | Avengers: Doomsday | INOX: SMR Vinay Metro Mall, Dolby ATMOS: Miyapur | 3D | (no label) | CLASSIC ROWS ₹345, PRIME PLUS ROWS ₹345, PRIME ROWS ₹345, RECLINER ROWS ₹404 | Sat 19 Dec, Sun 20 Dec, Mon 21 Dec, Tue 22 Dec, Wed 23 Dec |
 | Avengers: Doomsday | INOX: Sattva Necklace Mall, Kavadiguda | 2D | Atmos | Executive ₹295, Royal ₹354 | Sat 19 Dec, Sun 20 Dec, Mon 21 Dec, Tue 22 Dec |
-| Avengers: Doomsday | INOX: Sattva Necklace Mall, Kavadiguda | 3D | (no label) | Executive ₹345, Royal ₹400 | Sat 19 Dec, Sun 20 Dec |
+| Avengers: Doomsday | INOX: Sattva Necklace Mall, Kavadiguda | 3D | (no label) | Executive ₹345, Royal ₹400 | Sat 19 Dec, Sun 20 Dec, Mon 21 Dec, Tue 22 Dec |
 | Avengers: Doomsday | Indra Venkataramana Padmavati Cinema: Kachiguda | 3D | (no label) | 3D Economy ₹80, 3D Premium ₹205, 3D Prime ₹180 | Sat 19 Dec, Sun 20 Dec |
 | Avengers: Doomsday | JP Cinemas: Chandanagar | 3D | DOLBY 7.1 | 3D GOLD ₹325, 3D SOFA ₹325 | Sat 19 Dec, Sun 20 Dec |
 | Avengers: Doomsday | JP Cinemas: Chandanagar | 3D | DOLBY ATMOS RGB LASER | 3D GOLD ₹325, 3D RECLINER ₹380 | Sat 19 Dec, Sun 20 Dec |
@@ -222,7 +222,7 @@ Sat 19 Dec, Sun 20 Dec, Mon 21 Dec, Tue 22 Dec, Wed 23 Dec, Thu 24 Dec, Fri 25 D
 | Dune: Part Three | INOX: Odeon 4K, LASER, ATMOS, DTS-X: RTC X Roads | 2D | ATMOS | CLASSIC ROWS ₹295, PRIME ROWS ₹295, RECLINER ROWS ₹354 | Sat 19 Dec, Sun 20 Dec, Mon 21 Dec, Tue 22 Dec, Wed 23 Dec |
 | Dune: Part Three | INOX: Prism Mall, Hyderabad | 2D | (no label) | CLASSIC ₹295, RECLINER ₹354 | Sat 19 Dec, Sun 20 Dec, Mon 21 Dec, Tue 22 Dec, Wed 23 Dec |
 | Dune: Part Three | INOX: SMR Vinay Metro Mall, Dolby ATMOS: Miyapur | 2D | (no label) | CLASSIC ROWS ₹295, PRIME PLUS ROWS ₹295, PRIME ROWS ₹295, RECLINER ROWS ₹354 | Sat 19 Dec, Sun 20 Dec, Mon 21 Dec, Tue 22 Dec, Wed 23 Dec |
-| Dune: Part Three | INOX: Sattva Necklace Mall, Kavadiguda | 2D | Atmos | Executive ₹295, Royal ₹354 | Sat 19 Dec, Sun 20 Dec |
+| Dune: Part Three | INOX: Sattva Necklace Mall, Kavadiguda | 2D | Atmos | Executive ₹295, Royal ₹354 | Sat 19 Dec, Sun 20 Dec, Mon 21 Dec, Tue 22 Dec |
 | Dune: Part Three | JP Cinemas: Chandanagar | 2D | DOLBY ATMOS RGB LASER | GOLD ₹250, RECLINER ₹300 | Sat 19 Dec, Sun 20 Dec |
 | Dune: Part Three | Miraj Cinemas: A2A Central Mall, Balanagar | 2D | Atmos | EXECUTIVE ₹295, GOLD ₹354 | Sat 19 Dec, Sun 20 Dec |
 | Dune: Part Three | Miraj Cinemas: Anand Mall and Movies, Narsingi | 2D | (no label) | EXECUTIVE ₹295 | Sat 19 Dec, Sun 20 Dec |
