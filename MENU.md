@@ -40,7 +40,7 @@ Sat 19 Dec, Sun 20 Dec, Mon 21 Dec, Tue 22 Dec, Wed 23 Dec, Thu 24 Dec, Fri 25 D
 | Avengers: Doomsday | AMB Cinemas: Gachibowli | MS INFVSN 2D | BARCO FLAGSHIP LASER DOLBY ATMOS | GOLD ₹295, LOUNGERS ₹295, PLATINUM ₹350 | Sat 19 Dec, Sun 20 Dec, Mon 21 Dec |
 | Avengers: Doomsday | AMB Cinemas: Gachibowli | MS INFVSN 2D | HDR BY BARCO | GOLD ₹295, LOUNGERS ₹295, PLATINUM ₹350 | Sat 19 Dec, Sun 20 Dec, Mon 21 Dec, Tue 22 Dec |
 | Avengers: Doomsday | ART CINEMAS: Vanasthalipuram | 2D | 4K  | GOLD ₹295, RECLINERS ₹350 | Sat 19 Dec, Sun 20 Dec |
-| Avengers: Doomsday | ART CINEMAS: Vanasthalipuram | 2D | 4K ATMOS | GOLD ₹295, RECLINERS ₹350 | Sat 19 Dec, Sun 20 Dec, Mon 21 Dec |
+| Avengers: Doomsday | ART CINEMAS: Vanasthalipuram | 2D | 4K ATMOS | GOLD ₹295, RECLINERS ₹350 | Sat 19 Dec, Sun 20 Dec, Mon 21 Dec, Tue 22 Dec |
 | Avengers: Doomsday | ART CINEMAS: Vanasthalipuram | 3D | 4K ATMOS | 3D GOLD ₹325, 3D RECLINERS ₹380 | Mon 21 Dec |
 | Avengers: Doomsday | ART CINEMAS: Vanasthalipuram | MS INFVSN 3D | EPIQ | 3D GOLD ₹345, 3D LOUNGERS ₹345, 3D RECLINERS ₹400 | Sat 19 Dec, Sun 20 Dec, Mon 21 Dec |
 | Avengers: Doomsday | ART CINEMAS: Vanasthalipuram | MS-Infinity Vsn 3d | EPIQ | 3D GOLD ₹345, 3D LOUNGERS ₹345, 3D RECLINERS ₹400 | Sat 19 Dec, Sun 20 Dec |
