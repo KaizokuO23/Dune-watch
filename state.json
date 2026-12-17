@@ -2021,7 +2021,8 @@
    "dates": [
     "2026-12-19",
     "2026-12-20",
-    "2026-12-21"
+    "2026-12-21",
+    "2026-12-22"
    ],
    "seats": [
     "GOLD ₹295",
@@ -3815,6 +3816,14 @@
   "ET00526390|AMBH|20261221|123568": {
    "open": true,
    "what": "[AMB Gachibowli] Dune: Part Three · AMB Cinemas: Gachibowli · Mon 21 Dec 10:45 PM · HDR By Barco"
+  },
+  "ET00526390|AMBH|20261222|124288": {
+   "open": true,
+   "what": "[AMB Gachibowli] Dune: Part Three · AMB Cinemas: Gachibowli · Tue 22 Dec 04:10 PM · HDR By Barco"
+  },
+  "ET00526390|AMBH|20261222|124290": {
+   "open": true,
+   "what": "[AMB Gachibowli] Dune: Part Three · AMB Cinemas: Gachibowli · Tue 22 Dec 10:20 PM · HDR By Barco"
   },
   "ET00526390|PRHN|20261219|259412": {
    "open": true,
