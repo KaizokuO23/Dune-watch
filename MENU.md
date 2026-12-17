@@ -30,7 +30,7 @@ Sat 19 Dec, Sun 20 Dec, Mon 21 Dec, Tue 22 Dec, Wed 23 Dec, Thu 24 Dec, Fri 25 D
 | Avengers: Doomsday | ALLU Cinemas: Kokapet | MS INFVSN 2D | LASER 4K ATMOS | GOLD ₹295, PLATINUM ₹350 | Sat 19 Dec, Sun 20 Dec |
 | Avengers: Doomsday | ALLU Cinemas: Kokapet | MS INFVSN 3D | LASER 4K ATMOS | 3D GOLD ₹335, 3D PLATINUM ₹390 | Sat 19 Dec, Sun 20 Dec, Mon 21 Dec, Tue 22 Dec, Wed 23 Dec |
 | Avengers: Doomsday | ALLU Cinemas: Kokapet | MS-Infinity Vsn 3d | LASER 4K ATMOS | 3D GOLD ₹335, 3D PLATINUM ₹390 | Sat 19 Dec, Sun 20 Dec, Mon 21 Dec, Tue 22 Dec, Wed 23 Dec |
-| Avengers: Doomsday | AMB Cinemas: Gachibowli | 2D | BARCO FLAGSHIP  DOLBY ATMOS | GOLD ₹295, LOUNGERS ₹295, PLATINUM ₹350 | Sat 19 Dec, Sun 20 Dec, Mon 21 Dec, Tue 22 Dec |
+| Avengers: Doomsday | AMB Cinemas: Gachibowli | 2D | BARCO FLAGSHIP  DOLBY ATMOS | GOLD ₹295, LOUNGERS ₹295, PLATINUM ₹350 | Sat 19 Dec, Sun 20 Dec, Mon 21 Dec, Tue 22 Dec, Wed 23 Dec |
 | Avengers: Doomsday | AMB Cinemas: Gachibowli | 2D | VIP SCREEN | PLATINUM ₹350 | Sat 19 Dec |
 | Avengers: Doomsday | AMB Cinemas: Gachibowli | 3D | BARCO FLAGSHIP  DOLBY ATMOS | 3D GOLD ₹325, 3D LOUNGERS ₹325, 3D PLATINUM ₹380 | Sat 19 Dec, Sun 20 Dec, Mon 21 Dec |
 | Avengers: Doomsday | AMB Cinemas: Gachibowli | MS - Infinity Vision | BARCO FLAGSHIP LASER DOLBY ATMOS | GOLD ₹295, LOUNGERS ₹295, PLATINUM ₹350 | Sat 19 Dec, Sun 20 Dec, Mon 21 Dec |
@@ -38,7 +38,7 @@ Sat 19 Dec, Sun 20 Dec, Mon 21 Dec, Tue 22 Dec, Wed 23 Dec, Thu 24 Dec, Fri 25 D
 | Avengers: Doomsday | AMB Cinemas: Gachibowli | MS INFVSN 2D | (no label) | GOLD ₹295, LOUNGERS ₹295, PLATINUM ₹350 | Sat 19 Dec, Sun 20 Dec, Mon 21 Dec |
 | Avengers: Doomsday | AMB Cinemas: Gachibowli | MS INFVSN 2D | BARCO FLAGSHIP  DOLBY ATMOS | GOLD ₹295, LOUNGERS ₹295, PLATINUM ₹350 | Sat 19 Dec, Sun 20 Dec, Mon 21 Dec |
 | Avengers: Doomsday | AMB Cinemas: Gachibowli | MS INFVSN 2D | BARCO FLAGSHIP LASER DOLBY ATMOS | GOLD ₹295, LOUNGERS ₹295, PLATINUM ₹350 | Sat 19 Dec, Sun 20 Dec, Mon 21 Dec |
-| Avengers: Doomsday | AMB Cinemas: Gachibowli | MS INFVSN 2D | HDR BY BARCO | GOLD ₹295, LOUNGERS ₹295, PLATINUM ₹350 | Sat 19 Dec, Sun 20 Dec, Mon 21 Dec, Tue 22 Dec |
+| Avengers: Doomsday | AMB Cinemas: Gachibowli | MS INFVSN 2D | HDR BY BARCO | GOLD ₹295, LOUNGERS ₹295, PLATINUM ₹350 | Sat 19 Dec, Sun 20 Dec, Mon 21 Dec, Tue 22 Dec, Wed 23 Dec |
 | Avengers: Doomsday | ART CINEMAS: Vanasthalipuram | 2D | 4K  | GOLD ₹295, RECLINERS ₹350 | Sat 19 Dec, Sun 20 Dec |
 | Avengers: Doomsday | ART CINEMAS: Vanasthalipuram | 2D | 4K ATMOS | GOLD ₹295, RECLINERS ₹350 | Sat 19 Dec, Sun 20 Dec, Mon 21 Dec, Tue 22 Dec |
 | Avengers: Doomsday | ART CINEMAS: Vanasthalipuram | 3D | 4K ATMOS | 3D GOLD ₹325, 3D RECLINERS ₹380 | Mon 21 Dec, Tue 22 Dec |
@@ -198,7 +198,7 @@ Sat 19 Dec, Sun 20 Dec, Mon 21 Dec, Tue 22 Dec, Wed 23 Dec, Thu 24 Dec, Fri 25 D
 | Dune: Part Three | ALLU Cinemas: Kokapet | 2D | LASER 4K ATMOS | GOLD ₹295, PLATINUM ₹350 | Sat 19 Dec, Sun 20 Dec, Mon 21 Dec, Tue 22 Dec, Wed 23 Dec |
 | Dune: Part Three | ALLU Cinemas: Kokapet | DOLBY CINEMA 2D | DOLBY CINEMA | DIRECTOR CHOICE ₹350, GOLD ₹295, GOLD. ₹295, PLATINUM ₹350 | Sat 19 Dec, Sun 20 Dec, Mon 21 Dec, Tue 22 Dec, Wed 23 Dec |
 | Dune: Part Three | AMB Cinemas: Gachibowli | 2D | (no label) | GOLD ₹295, LOUNGERS ₹295, PLATINUM ₹350 | Sat 19 Dec, Sun 20 Dec, Mon 21 Dec |
-| Dune: Part Three | AMB Cinemas: Gachibowli | 2D | BARCO FLAGSHIP  DOLBY ATMOS | GOLD ₹295, LOUNGERS ₹295, PLATINUM ₹350 | Sat 19 Dec, Sun 20 Dec, Mon 21 Dec, Tue 22 Dec |
+| Dune: Part Three | AMB Cinemas: Gachibowli | 2D | BARCO FLAGSHIP  DOLBY ATMOS | GOLD ₹295, LOUNGERS ₹295, PLATINUM ₹350 | Sat 19 Dec, Sun 20 Dec, Mon 21 Dec, Tue 22 Dec, Wed 23 Dec |
 | Dune: Part Three | AMB Cinemas: Gachibowli | 2D | BARCO FLAGSHIP LASER DOLBY ATMOS | GOLD ₹295, LOUNGERS ₹295, PLATINUM ₹350 | Sat 19 Dec, Sun 20 Dec, Mon 21 Dec |
 | Dune: Part Three | AMB Cinemas: Gachibowli | HDR By Barco | HDR BY BARCO | GOLD ₹295, LOUNGERS ₹295, PLATINUM ₹350 | Sat 19 Dec, Sun 20 Dec, Mon 21 Dec, Tue 22 Dec, Wed 23 Dec |
 | Dune: Part Three | ART CINEMAS: Vanasthalipuram | 2D | 4K ATMOS | GOLD ₹295, RECLINERS ₹350 | Sat 19 Dec, Sun 20 Dec |

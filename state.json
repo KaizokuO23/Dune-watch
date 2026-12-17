@@ -108,7 +108,8 @@
     "2026-12-19",
     "2026-12-20",
     "2026-12-21",
-    "2026-12-22"
+    "2026-12-22",
+    "2026-12-23"
    ],
    "seats": [
     "GOLD ₹295",
@@ -201,7 +202,8 @@
     "2026-12-19",
     "2026-12-20",
     "2026-12-21",
-    "2026-12-22"
+    "2026-12-22",
+    "2026-12-23"
    ],
    "seats": [
     "GOLD ₹295",
@@ -2044,7 +2046,8 @@
     "2026-12-19",
     "2026-12-20",
     "2026-12-21",
-    "2026-12-22"
+    "2026-12-22",
+    "2026-12-23"
    ],
    "seats": [
     "GOLD ₹295",
@@ -3149,6 +3152,10 @@
    "open": true,
    "what": "[AMB Gachibowli] Avengers: Doomsday · AMB Cinemas: Gachibowli · Tue 22 Dec 10:40 PM · 2D · BARCO FLAGSHIP  DOLBY ATMOS"
   },
+  "ET00439706|AMBH|20261223|124330": {
+   "open": true,
+   "what": "[AMB Gachibowli] Avengers: Doomsday · AMB Cinemas: Gachibowli · Wed 23 Dec 04:30 PM · 2D · BARCO FLAGSHIP  DOLBY ATMOS"
+  },
   "ET00439706|PRHN|20261219|259350": {
    "open": true,
    "what": "[Prasads] Avengers: Doomsday · Prasads Multiplex: Hyderabad · Sat 19 Dec 08:00 AM · 2D"
@@ -3296,6 +3303,14 @@
   "ET00491771|AMBH|20261222|124294": {
    "open": true,
    "what": "[AMB Gachibowli] Dune: Part Three · AMB Cinemas: Gachibowli · Tue 22 Dec 07:35 PM · 2D · BARCO FLAGSHIP  DOLBY ATMOS"
+  },
+  "ET00491771|AMBH|20261223|124328": {
+   "open": true,
+   "what": "[AMB Gachibowli] Dune: Part Three · AMB Cinemas: Gachibowli · Wed 23 Dec 10:20 AM · 2D · BARCO FLAGSHIP  DOLBY ATMOS"
+  },
+  "ET00491771|AMBH|20261223|124329": {
+   "open": true,
+   "what": "[AMB Gachibowli] Dune: Part Three · AMB Cinemas: Gachibowli · Wed 23 Dec 01:25 PM · 2D · BARCO FLAGSHIP  DOLBY ATMOS"
   },
   "ET00491771|PRHN|20261219|259425": {
    "open": true,
@@ -3504,6 +3519,14 @@
   "ET00526287|AMBH|20261222|124289": {
    "open": true,
    "what": "[AMB Gachibowli] Avengers: Doomsday · AMB Cinemas: Gachibowli · Tue 22 Dec 07:15 PM · MS INFVSN 2D · HDR BY BARCO"
+  },
+  "ET00526287|AMBH|20261223|124323": {
+   "open": true,
+   "what": "[AMB Gachibowli] Avengers: Doomsday · AMB Cinemas: Gachibowli · Wed 23 Dec 10:00 AM · MS INFVSN 2D · HDR BY BARCO"
+  },
+  "ET00526287|AMBH|20261223|124324": {
+   "open": true,
+   "what": "[AMB Gachibowli] Avengers: Doomsday · AMB Cinemas: Gachibowli · Wed 23 Dec 01:05 PM · MS INFVSN 2D · HDR BY BARCO"
   },
   "ET00526289|AMBH|20261219|124248": {
    "open": true,
