@@ -2249,7 +2249,9 @@
   "Dune: Part Three | ART CINEMAS: Vanasthalipuram | EPIQ | EPIQ": {
    "dates": [
     "2026-12-19",
-    "2026-12-20"
+    "2026-12-20",
+    "2026-12-21",
+    "2026-12-22"
    ],
    "seats": [
     "GOLD ₹295",
@@ -3251,6 +3253,18 @@
    "web_name": "dune-part-three-epiq"
   },
   "ET00526402|20261220": {
+   "language": "English",
+   "movie": "Dune: Part Three",
+   "type": "EPIQ",
+   "web_name": "dune-part-three-epiq"
+  },
+  "ET00526402|20261221": {
+   "language": "English",
+   "movie": "Dune: Part Three",
+   "type": "EPIQ",
+   "web_name": "dune-part-three-epiq"
+  },
+  "ET00526402|20261222": {
    "language": "English",
    "movie": "Dune: Part Three",
    "type": "EPIQ",
