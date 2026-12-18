@@ -2229,7 +2229,9 @@
   "Dune: Part Three | ART CINEMAS: Vanasthalipuram | 2D | 4K ": {
    "dates": [
     "2026-12-19",
-    "2026-12-20"
+    "2026-12-20",
+    "2026-12-21",
+    "2026-12-22"
    ],
    "seats": [
     "GOLD ₹295",
@@ -2239,7 +2241,8 @@
   "Dune: Part Three | ART CINEMAS: Vanasthalipuram | 2D | 4K ATMOS": {
    "dates": [
     "2026-12-19",
-    "2026-12-20"
+    "2026-12-20",
+    "2026-12-22"
    ],
    "seats": [
     "GOLD ₹295",
@@ -3649,7 +3652,7 @@
    "what": "[AMB Gachibowli] Avengers: Doomsday · AMB Cinemas: Gachibowli · Sat 19 Dec 07:25 PM · MS INFVSN 2D · BARCO FLAGSHIP  DOLBY ATMOS"
   },
   "ET00526287|AMBH|20261219|123131": {
-   "open": true,
+   "open": false,
    "what": "[AMB Gachibowli] Avengers: Doomsday · AMB Cinemas: Gachibowli · Sat 19 Dec 10:00 AM · MS INFVSN 2D · BARCO FLAGSHIP  DOLBY ATMOS"
   },
   "ET00526287|AMBH|20261220|122567": {
