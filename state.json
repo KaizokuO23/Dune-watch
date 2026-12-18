@@ -1186,7 +1186,18 @@
   },
   "Avengers: Doomsday | MovieMax: AMR, ECIL Secunderabad | 3D | DOLBY 7.1  ": {
    "dates": [
-    "2026-12-19"
+    "2026-12-19",
+    "2026-12-20"
+   ],
+   "seats": [
+    "3D CLASSIC ₹345",
+    "3D PRIME ₹345",
+    "3D RECLINER ₹404"
+   ]
+  },
+  "Avengers: Doomsday | MovieMax: AMR, ECIL Secunderabad | MS INFVSN 3D | DOLBY 7.1  ": {
+   "dates": [
+    "2026-12-20"
    ],
    "seats": [
     "3D CLASSIC ₹345",
@@ -3749,7 +3760,7 @@
    "what": "[Prasads] Avengers: Doomsday · Prasads Multiplex: Hyderabad · Sat 19 Dec 02:15 PM · MS INFVSN 3D · PCX Screen"
   },
   "ET00526306|PRHN|20261219|259428": {
-   "open": true,
+   "open": false,
    "what": "[Prasads] Avengers: Doomsday · Prasads Multiplex: Hyderabad · Sat 19 Dec 08:30 PM · MS INFVSN 3D · PCX Screen"
   },
   "ET00526306|PRHN|20261219|259478": {
@@ -3801,7 +3812,7 @@
    "what": "[Prasads] Avengers: Doomsday · Prasads Multiplex: Hyderabad · Sat 19 Dec 08:00 PM · MS INFVSN 3D · Infinity Vision 3D"
   },
   "ET00526306|PRHN|20261220|259430": {
-   "open": false,
+   "open": true,
    "what": "[Prasads] Avengers: Doomsday · Prasads Multiplex: Hyderabad · Sun 20 Dec 08:00 AM · MS INFVSN 3D · PCX Screen"
   },
   "ET00526306|PRHN|20261220|259432": {
