@@ -1236,7 +1236,9 @@
   "Avengers: Doomsday | Movietime Cinemas: SKY Mall, Erragadda X Road | 3D | DOLBY 7.1": {
    "dates": [
     "2026-12-19",
-    "2026-12-20"
+    "2026-12-20",
+    "2026-12-21",
+    "2026-12-22"
    ],
    "seats": [
     "3D GOLD ₹345",
@@ -1247,7 +1249,10 @@
   "Avengers: Doomsday | Movietime Cinemas: SKY Mall, Erragadda X Road | 3D | LASER + ATMOS": {
    "dates": [
     "2026-12-19",
-    "2026-12-20"
+    "2026-12-20",
+    "2026-12-21",
+    "2026-12-22",
+    "2026-12-23"
    ],
    "seats": [
     "3D GOLD ₹345",
@@ -3760,7 +3765,7 @@
    "what": "[Prasads] Avengers: Doomsday · Prasads Multiplex: Hyderabad · Sat 19 Dec 02:15 PM · MS INFVSN 3D · PCX Screen"
   },
   "ET00526306|PRHN|20261219|259428": {
-   "open": false,
+   "open": true,
    "what": "[Prasads] Avengers: Doomsday · Prasads Multiplex: Hyderabad · Sat 19 Dec 08:30 PM · MS INFVSN 3D · PCX Screen"
   },
   "ET00526306|PRHN|20261219|259478": {
