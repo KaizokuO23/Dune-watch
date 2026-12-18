@@ -421,7 +421,9 @@
    "dates": [
     "2026-12-19",
     "2026-12-20",
-    "2026-12-21"
+    "2026-12-21",
+    "2026-12-22",
+    "2026-12-23"
    ],
    "seats": [
     "EXECUTIVE ₹345",
@@ -3837,7 +3839,7 @@
    "what": "[Prasads] Avengers: Doomsday · Prasads Multiplex: Hyderabad · Sat 19 Dec 08:00 AM · MS INFVSN 3D · PCX Screen"
   },
   "ET00526306|PRHN|20261219|259426": {
-   "open": true,
+   "open": false,
    "what": "[Prasads] Avengers: Doomsday · Prasads Multiplex: Hyderabad · Sat 19 Dec 02:15 PM · MS INFVSN 3D · PCX Screen"
   },
   "ET00526306|PRHN|20261219|259428": {
