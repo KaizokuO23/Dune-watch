@@ -129,6 +129,7 @@ Sat 19 Dec, Sun 20 Dec, Mon 21 Dec, Tue 22 Dec, Wed 23 Dec, Thu 24 Dec, Fri 25 D
 | Avengers: Doomsday | MovieMax: AMR, ECIL Secunderabad | MS INFVSN 3D | DOLBY 7.1   | 3D CLASSIC ₹345, 3D PRIME ₹345, 3D RECLINER ₹404 | Sun 20 Dec |
 | Avengers: Doomsday | MovieMax: AMR, ECIL Secunderabad | MS INFVSN 3D | LASER & 7.1 | 3D CLASSIC ₹345, 3D PRIME ₹345, 3D RECLINER ₹404 | Sat 19 Dec, Sun 20 Dec, Mon 21 Dec, Tue 22 Dec, Wed 23 Dec |
 | Avengers: Doomsday | MovieMax: AMR, ECIL Secunderabad | MS-Infinity Vsn 3d | LASER & 7.1 | 3D CLASSIC ₹345, 3D PRIME ₹345, 3D RECLINER ₹404 | Sat 19 Dec, Sun 20 Dec, Mon 21 Dec, Tue 22 Dec, Wed 23 Dec |
+| Avengers: Doomsday | Movietime Cinemas: SKY Mall, Erragadda X Road | 2D | DOLBY 7.1 | GOLD ₹295, RECLINER ₹350, SILVER ₹295 | Sat 19 Dec, Sun 20 Dec |
 | Avengers: Doomsday | Movietime Cinemas: SKY Mall, Erragadda X Road | 3D | DOLBY 7.1 | 3D GOLD ₹345, 3D RECLINER ₹400, 3D SILVER ₹345 | Sat 19 Dec, Sun 20 Dec, Mon 21 Dec, Tue 22 Dec |
 | Avengers: Doomsday | Movietime Cinemas: SKY Mall, Erragadda X Road | 3D | LASER + ATMOS | 3D GOLD ₹345, 3D SILVER ₹345, 3D SOFA ₹400 | Sat 19 Dec, Sun 20 Dec, Mon 21 Dec, Tue 22 Dec, Wed 23 Dec |
 | Avengers: Doomsday | PVR ICON: Hitech, Madhapur, Hyderabad | 2D | (no label) | CLASSIC ₹295 | Sat 19 Dec, Sun 20 Dec, Mon 21 Dec, Tue 22 Dec, Wed 23 Dec |
