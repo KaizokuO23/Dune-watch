@@ -305,7 +305,8 @@
   "Avengers: Doomsday | Aparna Cinemas: Nallagandla | 2D | VIP SCREEN": {
    "dates": [
     "2026-12-19",
-    "2026-12-20"
+    "2026-12-20",
+    "2026-12-21"
    ],
    "seats": [
     "GOLD ₹350"
@@ -3331,6 +3332,10 @@
    "open": false,
    "what": "[AMB Gachibowli] Avengers: Doomsday · AMB Cinemas: Gachibowli · Sat 19 Dec 09:50 AM · 2D · VIP SCREEN"
   },
+  "ET00439706|AMBH|20261219|124135": {
+   "open": true,
+   "what": "[AMB Gachibowli] Avengers: Doomsday · AMB Cinemas: Gachibowli · Sat 19 Dec 12:55 PM · 2D · VIP SCREEN"
+  },
   "ET00439706|AMBH|20261219|124136": {
    "open": false,
    "what": "[AMB Gachibowli] Avengers: Doomsday · AMB Cinemas: Gachibowli · Sat 19 Dec 07:05 PM · 2D · VIP SCREEN"
@@ -3656,7 +3661,7 @@
    "what": "[Prasads] Dune: Part Three · Prasads Multiplex: Hyderabad · Sun 27 Dec 11:35 PM · 2D · PCX Screen"
   },
   "ET00526287|ALUC|20261219|8052": {
-   "open": false,
+   "open": true,
    "what": "[Allu Cinemas] Avengers: Doomsday · ALLU Cinemas: Kokapet · Sat 19 Dec 01:05 PM · MS INFVSN 2D · LASER 4K ATMOS"
   },
   "ET00526287|ALUC|20261219|8060": {
