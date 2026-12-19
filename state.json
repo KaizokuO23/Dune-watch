@@ -1086,7 +1086,9 @@
   "Avengers: Doomsday | Miraj Cinemas: A2A Central Mall, Balanagar | MS INFVSN 3D | (no label)": {
    "dates": [
     "2026-12-19",
-    "2026-12-20"
+    "2026-12-20",
+    "2026-12-22",
+    "2026-12-23"
    ],
    "seats": [
     "3D EXECUTIVE ₹345",
@@ -1095,7 +1097,9 @@
   },
   "Avengers: Doomsday | Miraj Cinemas: A2A Central Mall, Balanagar | MS INFVSN 3D | Atmos": {
    "dates": [
-    "2026-12-20"
+    "2026-12-20",
+    "2026-12-22",
+    "2026-12-23"
    ],
    "seats": [
     "3D EXECUTIVE ₹345",
@@ -1229,7 +1233,9 @@
    "dates": [
     "2026-12-19",
     "2026-12-20",
-    "2026-12-21"
+    "2026-12-21",
+    "2026-12-22",
+    "2026-12-23"
    ],
    "seats": [
     "3D EXECUTIVE ₹345",
@@ -3272,12 +3278,6 @@
    "movie": "Avengers: Doomsday",
    "type": "DOLBY CINEMA 3D",
    "web_name": "avengers-doomsday-dolby-cinema-3d"
-  },
-  "ET00526390|20261219": {
-   "language": "English",
-   "movie": "Dune: Part Three",
-   "type": "HDR By Barco",
-   "web_name": "dune-part-three-hdr-by-barco"
   },
   "ET00526390|20261220": {
    "language": "English",
