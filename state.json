@@ -3934,7 +3934,7 @@
    "what": "[Allu Cinemas] Avengers: Doomsday · ALLU Cinemas: Kokapet · Sat 19 Dec 10:00 AM · MS INFVSN 3D · LASER 4K ATMOS"
   },
   "ET00526306|ALUC|20261219|7051": {
-   "open": false,
+   "open": true,
    "what": "[Allu Cinemas] Avengers: Doomsday · ALLU Cinemas: Kokapet · Sat 19 Dec 11:00 PM · MS INFVSN 3D · LASER 4K ATMOS"
   },
   "ET00526306|ALUC|20261219|8061": {
@@ -3958,7 +3958,7 @@
    "what": "[Allu Cinemas] Avengers: Doomsday · ALLU Cinemas: Kokapet · Sun 20 Dec 11:00 PM · MS INFVSN 3D · LASER 4K ATMOS"
   },
   "ET00526306|ALUC|20261220|8065": {
-   "open": true,
+   "open": false,
    "what": "[Allu Cinemas] Avengers: Doomsday · ALLU Cinemas: Kokapet · Sun 20 Dec 01:20 PM · MS INFVSN 3D · LASER 4K ATMOS"
   },
   "ET00526306|ALUC|20261220|8066": {
@@ -4090,7 +4090,7 @@
    "what": "[Prasads] Avengers: Doomsday · Prasads Multiplex: Hyderabad · Sat 19 Dec 08:00 PM · MS INFVSN 3D · Infinity Vision 3D"
   },
   "ET00526306|PRHN|20261220|259430": {
-   "open": false,
+   "open": true,
    "what": "[Prasads] Avengers: Doomsday · Prasads Multiplex: Hyderabad · Sun 20 Dec 08:00 AM · MS INFVSN 3D · PCX Screen"
   },
   "ET00526306|PRHN|20261220|259432": {
