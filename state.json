@@ -1093,6 +1093,15 @@
     "3D GOLD ₹400"
    ]
   },
+  "Avengers: Doomsday | Miraj Cinemas: A2A Central Mall, Balanagar | MS INFVSN 3D | Atmos": {
+   "dates": [
+    "2026-12-20"
+   ],
+   "seats": [
+    "3D EXECUTIVE ₹345",
+    "3D GOLD ₹400"
+   ]
+  },
   "Avengers: Doomsday | Miraj Cinemas: Anand Mall and Movies, Narsingi | 3D | (no label)": {
    "dates": [
     "2026-12-19",
@@ -1219,7 +1228,8 @@
   "Avengers: Doomsday | Miraj Cinemas: Shalini Shivani, Kothapet | MS INFVSN 3D | (no label)": {
    "dates": [
     "2026-12-19",
-    "2026-12-20"
+    "2026-12-20",
+    "2026-12-21"
    ],
    "seats": [
     "3D EXECUTIVE ₹345",
@@ -2696,7 +2706,10 @@
   "Dune: Part Three | Miraj Cinemas: Shalini Shivani, Kothapet | 2D | (no label)": {
    "dates": [
     "2026-12-19",
-    "2026-12-20"
+    "2026-12-20",
+    "2026-12-21",
+    "2026-12-22",
+    "2026-12-23"
    ],
    "seats": [
     "EXECUTIVE ₹295"
