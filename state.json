@@ -4401,7 +4401,7 @@
    "what": "[Allu Cinemas] Avengers: Doomsday · ALLU Cinemas: Kokapet · Wed 23 Dec 07:45 PM · DOLBY CINEMA 3D · DOLBY CINEMA"
   },
   "ET00526390|AMBH|20261219|122909": {
-   "open": false,
+   "open": true,
    "what": "[AMB Gachibowli] Dune: Part Three · AMB Cinemas: Gachibowli · Sat 19 Dec 04:25 PM · HDR By Barco"
   },
   "ET00526390|AMBH|20261219|122910": {
@@ -4491,6 +4491,10 @@
   "ET00526390|PRHN|20261223|259751": {
    "open": true,
    "what": "[Prasads] Dune: Part Three · Prasads Multiplex: Hyderabad · Wed 23 Dec 02:30 PM · HDR By Barco · PCX HDR by BARCO"
+  },
+  "ET00526390|PRHN|20261223|259753": {
+   "open": true,
+   "what": "[Prasads] Dune: Part Three · Prasads Multiplex: Hyderabad · Wed 23 Dec 08:35 PM · HDR By Barco · PCX HDR by BARCO"
   },
   "ET00526390|PRHN|20261225|260201": {
    "open": true,
