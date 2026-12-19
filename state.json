@@ -3398,7 +3398,7 @@
   },
   "ET00439706|AMBH|20261219|124136": {
    "open": false,
-   "what": "[AMB Gachibowli] Avengers: Doomsday · AMB Cinemas: Gachibowli · Sat 19 Dec 07:05 PM · 2D · VIP SCREEN"
+   "what": "[AMB Gachibowli] Avengers: Doomsday · AMB Cinemas: Gachibowli · Sat 19 Dec 07:15 PM · 2D · VIP SCREEN"
   },
   "ET00439706|AMBH|20261219|124198": {
    "open": true,
@@ -3543,6 +3543,14 @@
   "ET00439706|PRHN|20261223|260359": {
    "open": true,
    "what": "[Prasads] Avengers: Doomsday · Prasads Multiplex: Hyderabad · Wed 23 Dec 11:10 AM · 2D"
+  },
+  "ET00439706|PRHN|20261223|260397": {
+   "open": true,
+   "what": "[Prasads] Avengers: Doomsday · Prasads Multiplex: Hyderabad · Wed 23 Dec 08:00 AM · 2D"
+  },
+  "ET00439706|PRHN|20261223|260398": {
+   "open": true,
+   "what": "[Prasads] Avengers: Doomsday · Prasads Multiplex: Hyderabad · Wed 23 Dec 11:00 AM · 2D"
   },
   "ET00491771|ALUC|20261219|8057": {
    "open": true,
