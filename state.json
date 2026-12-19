@@ -1270,7 +1270,9 @@
   "Avengers: Doomsday | MovieMax: AMR, ECIL Secunderabad | 3D | DOLBY 7.1  ": {
    "dates": [
     "2026-12-19",
-    "2026-12-20"
+    "2026-12-20",
+    "2026-12-21",
+    "2026-12-22"
    ],
    "seats": [
     "3D CLASSIC ₹345",
@@ -3786,7 +3788,7 @@
    "what": "[AMB Gachibowli] Avengers: Doomsday · AMB Cinemas: Gachibowli · Sun 20 Dec 10:05 AM · MS INFVSN 2D · HDR BY BARCO"
   },
   "ET00526287|AMBH|20261220|122568": {
-   "open": true,
+   "open": false,
    "what": "[AMB Gachibowli] Avengers: Doomsday · AMB Cinemas: Gachibowli · Sun 20 Dec 07:40 PM · MS INFVSN 2D · HDR BY BARCO"
   },
   "ET00526287|AMBH|20261220|122569": {
@@ -3894,7 +3896,7 @@
    "what": "[AMB Gachibowli] Avengers: Doomsday · AMB Cinemas: Gachibowli · Sat 19 Dec 07:10 PM · 3D · BARCO FLAGSHIP  DOLBY ATMOS"
   },
   "ET00526289|AMBH|20261220|124253": {
-   "open": true,
+   "open": false,
    "what": "[AMB Gachibowli] Avengers: Doomsday · AMB Cinemas: Gachibowli · Sun 20 Dec 01:00 PM · 3D · BARCO FLAGSHIP  DOLBY ATMOS"
   },
   "ET00526289|AMBH|20261220|124255": {
@@ -3922,7 +3924,7 @@
    "what": "[Allu Cinemas] Avengers: Doomsday · ALLU Cinemas: Kokapet · Sat 19 Dec 01:20 PM · MS INFVSN 3D · LASER 4K ATMOS"
   },
   "ET00526306|ALUC|20261219|8062": {
-   "open": false,
+   "open": true,
    "what": "[Allu Cinemas] Avengers: Doomsday · ALLU Cinemas: Kokapet · Sat 19 Dec 04:35 PM · MS INFVSN 3D · LASER 4K ATMOS"
   },
   "ET00526306|ALUC|20261219|8063": {
