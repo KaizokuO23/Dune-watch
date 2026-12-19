@@ -2130,7 +2130,8 @@
   "Avengers: Doomsday | Tivoli Cinemas: Secunderabad | 3D | LASER DOLBY 7.1": {
    "dates": [
     "2026-12-19",
-    "2026-12-20"
+    "2026-12-20",
+    "2026-12-21"
    ],
    "seats": [
     "3D GOLD ₹325",
@@ -2497,7 +2498,8 @@
   "Dune: Part Three | GPR Multiplex: Nizampet, Hyderabad | 2D | (no label)": {
    "dates": [
     "2026-12-19",
-    "2026-12-20"
+    "2026-12-20",
+    "2026-12-21"
    ],
    "seats": [
     "GOLD ₹295",
@@ -2507,7 +2509,8 @@
   "Dune: Part Three | GPR Multiplex: Nizampet, Hyderabad | 2D | Dolby Atmos": {
    "dates": [
     "2026-12-19",
-    "2026-12-20"
+    "2026-12-20",
+    "2026-12-21"
    ],
    "seats": [
     "GOLD ₹295",
@@ -2970,7 +2973,9 @@
   "Dune: Part Three | Tivoli Cinemas: Secunderabad | 2D | LASER DOLBY 7.1": {
    "dates": [
     "2026-12-19",
-    "2026-12-20"
+    "2026-12-20",
+    "2026-12-21",
+    "2026-12-23"
    ],
    "seats": [
     "GOLD LOWER ₹250",
@@ -3773,11 +3778,11 @@
    "what": "[AMB Gachibowli] Avengers: Doomsday · AMB Cinemas: Gachibowli · Sat 19 Dec 01:15 PM · MS INFVSN 2D · HDR BY BARCO"
   },
   "ET00526287|AMBH|20261219|122916": {
-   "open": true,
+   "open": false,
    "what": "[AMB Gachibowli] Avengers: Doomsday · AMB Cinemas: Gachibowli · Sat 19 Dec 04:15 PM · MS INFVSN 2D · BARCO FLAGSHIP  DOLBY ATMOS"
   },
   "ET00526287|AMBH|20261219|122917": {
-   "open": false,
+   "open": true,
    "what": "[AMB Gachibowli] Avengers: Doomsday · AMB Cinemas: Gachibowli · Sat 19 Dec 07:25 PM · MS INFVSN 2D · BARCO FLAGSHIP  DOLBY ATMOS"
   },
   "ET00526287|AMBH|20261219|123131": {
@@ -3893,11 +3898,11 @@
    "what": "[AMB Gachibowli] Avengers: Doomsday · AMB Cinemas: Gachibowli · Sat 19 Dec 01:00 PM · 3D · BARCO FLAGSHIP  DOLBY ATMOS"
   },
   "ET00526289|AMBH|20261219|124250": {
-   "open": false,
+   "open": true,
    "what": "[AMB Gachibowli] Avengers: Doomsday · AMB Cinemas: Gachibowli · Sat 19 Dec 07:10 PM · 3D · BARCO FLAGSHIP  DOLBY ATMOS"
   },
   "ET00526289|AMBH|20261220|124253": {
-   "open": false,
+   "open": true,
    "what": "[AMB Gachibowli] Avengers: Doomsday · AMB Cinemas: Gachibowli · Sun 20 Dec 01:00 PM · 3D · BARCO FLAGSHIP  DOLBY ATMOS"
   },
   "ET00526289|AMBH|20261220|124255": {
