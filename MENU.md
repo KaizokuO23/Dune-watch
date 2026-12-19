@@ -175,7 +175,7 @@ Sat 19 Dec, Sun 20 Dec, Mon 21 Dec, Tue 22 Dec, Wed 23 Dec, Thu 24 Dec, Fri 25 D
 | Avengers: Doomsday | PVR: Nexus Mall Kukatpally, Hyderabad | MS INFVSN 4DX 3D | 4DX | 4DX ₹479 | Sat 19 Dec, Sun 20 Dec, Mon 21 Dec, Tue 22 Dec, Wed 23 Dec |
 | Avengers: Doomsday | PVR: Preston, Gachibowli Hyderabad | 3D | ATMOS | CLASSIC ₹345 | Sat 19 Dec, Sun 20 Dec, Mon 21 Dec, Tue 22 Dec, Wed 23 Dec |
 | Avengers: Doomsday | PVR: RK Cineplex, Hyderabad | 3D | (no label) | CLASSIC ₹345, RECLINER ₹404 | Sat 19 Dec, Sun 20 Dec, Mon 21 Dec, Tue 22 Dec, Wed 23 Dec |
-| Avengers: Doomsday | PVR: RK Cineplex, Hyderabad | MS INFVSN 3D | ATMOS | CLASSIC ₹345, RECLINER ₹404 | Sat 19 Dec, Sun 20 Dec, Mon 21 Dec |
+| Avengers: Doomsday | PVR: RK Cineplex, Hyderabad | MS INFVSN 3D | ATMOS | CLASSIC ₹345, RECLINER ₹404 | Sat 19 Dec, Sun 20 Dec, Mon 21 Dec, Tue 22 Dec, Wed 23 Dec |
 | Avengers: Doomsday | PVR: RK Cineplex, Hyderabad | MS-Infinity Vsn 3d | ATMOS | CLASSIC ₹345, RECLINER ₹404 | Sat 19 Dec, Sun 20 Dec |
 | Avengers: Doomsday | Platinum Movietime Cinema: Gachibowli SLN Terminus | 2D | RECLINER | RECLINER ₹350 | Sat 19 Dec, Sun 20 Dec, Mon 21 Dec, Tue 22 Dec, Wed 23 Dec |
 | Avengers: Doomsday | Platinum Movietime Cinema: Gachibowli SLN Terminus | 3D | RECLINER | 3D RECLINER ₹400 | Sat 19 Dec, Sun 20 Dec, Mon 21 Dec, Tue 22 Dec, Wed 23 Dec |
