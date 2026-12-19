@@ -984,7 +984,10 @@
   },
   "Avengers: Doomsday | Miraj Cinemas: A2A Central Mall, Balanagar | 2D | (no label)": {
    "dates": [
-    "2026-12-20"
+    "2026-12-20",
+    "2026-12-21",
+    "2026-12-22",
+    "2026-12-23"
    ],
    "seats": [
     "EXECUTIVE ₹295"
@@ -1122,7 +1125,10 @@
   },
   "Avengers: Doomsday | Miraj Cinemas: Shalini Shivani, Kothapet | 2D | (no label)": {
    "dates": [
-    "2026-12-20"
+    "2026-12-20",
+    "2026-12-21",
+    "2026-12-22",
+    "2026-12-23"
    ],
    "seats": [
     "EXECUTIVE ₹295"
@@ -2448,7 +2454,10 @@
   },
   "Dune: Part Three | Miraj Cinemas: A2A Central Mall, Balanagar | 2D | Atmos": {
    "dates": [
-    "2026-12-20"
+    "2026-12-20",
+    "2026-12-21",
+    "2026-12-22",
+    "2026-12-23"
    ],
    "seats": [
     "EXECUTIVE ₹295",
@@ -2457,7 +2466,9 @@
   },
   "Dune: Part Three | Miraj Cinemas: Anand Mall and Movies, Narsingi | 2D | (no label)": {
    "dates": [
-    "2026-12-20"
+    "2026-12-20",
+    "2026-12-21",
+    "2026-12-22"
    ],
    "seats": [
     "EXECUTIVE ₹295"
@@ -3503,7 +3514,7 @@
    "what": "[AMB Gachibowli] Avengers: Doomsday · AMB Cinemas: Gachibowli · Sat 19 Dec 10:00 AM · MS INFVSN 2D · BARCO FLAGSHIP  DOLBY ATMOS"
   },
   "ET00526287|AMBH|20261220|122567": {
-   "open": true,
+   "open": false,
    "what": "[AMB Gachibowli] Avengers: Doomsday · AMB Cinemas: Gachibowli · Sun 20 Dec 10:05 AM · MS INFVSN 2D · HDR BY BARCO"
   },
   "ET00526287|AMBH|20261220|122568": {
@@ -3519,7 +3530,7 @@
    "what": "[AMB Gachibowli] Avengers: Doomsday · AMB Cinemas: Gachibowli · Sun 20 Dec 10:45 PM · MS INFVSN 2D · BARCO FLAGSHIP  DOLBY ATMOS"
   },
   "ET00526287|AMBH|20261220|122918": {
-   "open": true,
+   "open": false,
    "what": "[AMB Gachibowli] Avengers: Doomsday · AMB Cinemas: Gachibowli · Sun 20 Dec 01:15 PM · MS INFVSN 2D · HDR BY BARCO"
   },
   "ET00526287|AMBH|20261220|122927": {
