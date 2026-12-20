@@ -2815,6 +2815,7 @@
   },
   "Dune: Part Three | Tivoli Cinemas: Secunderabad | 2D | SCREEN 3": {
    "dates": [
+    "2026-12-20",
     "2026-12-21"
    ],
    "seats": [
@@ -2882,6 +2883,24 @@
    "web_name": "dune-part-three"
   },
   "ET00491771|20261224": {
+   "language": "English",
+   "movie": "Dune: Part Three",
+   "type": "2D",
+   "web_name": "dune-part-three"
+  },
+  "ET00491771|20261225": {
+   "language": "English",
+   "movie": "Dune: Part Three",
+   "type": "2D",
+   "web_name": "dune-part-three"
+  },
+  "ET00491771|20261226": {
+   "language": "English",
+   "movie": "Dune: Part Three",
+   "type": "2D",
+   "web_name": "dune-part-three"
+  },
+  "ET00491771|20261227": {
    "language": "English",
    "movie": "Dune: Part Three",
    "type": "2D",
@@ -3596,7 +3615,7 @@
    "what": "[AMB Gachibowli] Avengers: Doomsday · AMB Cinemas: Gachibowli · Sun 20 Dec 10:05 AM · MS INFVSN 2D · HDR BY BARCO"
   },
   "ET00526287|AMBH|20261220|122568": {
-   "open": false,
+   "open": true,
    "what": "[AMB Gachibowli] Avengers: Doomsday · AMB Cinemas: Gachibowli · Sun 20 Dec 07:40 PM · MS INFVSN 2D · HDR BY BARCO"
   },
   "ET00526287|AMBH|20261220|122569": {
@@ -3608,7 +3627,7 @@
    "what": "[AMB Gachibowli] Avengers: Doomsday · AMB Cinemas: Gachibowli · Sun 20 Dec 10:45 PM · MS INFVSN 2D · BARCO FLAGSHIP  DOLBY ATMOS"
   },
   "ET00526287|AMBH|20261220|122918": {
-   "open": true,
+   "open": false,
    "what": "[AMB Gachibowli] Avengers: Doomsday · AMB Cinemas: Gachibowli · Sun 20 Dec 01:15 PM · MS INFVSN 2D · HDR BY BARCO"
   },
   "ET00526287|AMBH|20261220|122927": {
