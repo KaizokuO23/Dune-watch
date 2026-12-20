@@ -2765,6 +2765,7 @@
     "2026-12-21",
     "2026-12-22",
     "2026-12-23",
+    "2026-12-24",
     "2026-12-25",
     "2026-12-26",
     "2026-12-27"
@@ -3294,6 +3295,10 @@
    "open": true,
    "what": "[AMB Gachibowli] Avengers: Doomsday · AMB Cinemas: Gachibowli · Wed 23 Dec 04:30 PM · 2D · BARCO FLAGSHIP  DOLBY ATMOS"
   },
+  "ET00439706|AMBH|20261223|124335": {
+   "open": true,
+   "what": "[AMB Gachibowli] Avengers: Doomsday · AMB Cinemas: Gachibowli · Wed 23 Dec 04:45 PM · 2D · BARCO FLAGSHIP  DOLBY ATMOS"
+  },
   "ET00439706|PRHN|20261219|259350": {
    "open": true,
    "what": "[Prasads] Avengers: Doomsday · Prasads Multiplex: Hyderabad · Sat 19 Dec 08:00 AM · 2D"
@@ -3521,6 +3526,18 @@
   "ET00491771|PRHN|20261223|259656": {
    "open": true,
    "what": "[Prasads] Dune: Part Three · Prasads Multiplex: Hyderabad · Wed 23 Dec 05:20 PM · 2D · PCX Screen"
+  },
+  "ET00491771|PRHN|20261224|259660": {
+   "open": true,
+   "what": "[Prasads] Dune: Part Three · Prasads Multiplex: Hyderabad · Thu 24 Dec 11:05 AM · 2D · PCX Screen"
+  },
+  "ET00491771|PRHN|20261224|259662": {
+   "open": true,
+   "what": "[Prasads] Dune: Part Three · Prasads Multiplex: Hyderabad · Thu 24 Dec 05:20 PM · 2D · PCX Screen"
+  },
+  "ET00491771|PRHN|20261224|259664": {
+   "open": true,
+   "what": "[Prasads] Dune: Part Three · Prasads Multiplex: Hyderabad · Thu 24 Dec 11:35 PM · 2D · PCX Screen"
   },
   "ET00491771|PRHN|20261225|260183": {
    "open": true,
@@ -4447,7 +4464,7 @@
    "what": "[Allu Cinemas] Dune: Part Three · ALLU Cinemas: Kokapet · Sat 19 Dec 11:10 PM · DOLBY CINEMA 2D · DOLBY CINEMA"
   },
   "ET00526401|ALUC|20261220|8030": {
-   "open": true,
+   "open": false,
    "what": "[Allu Cinemas] Dune: Part Three · ALLU Cinemas: Kokapet · Sun 20 Dec 12:55 PM · DOLBY CINEMA 2D · DOLBY CINEMA"
   },
   "ET00526401|ALUC|20261220|8033": {
