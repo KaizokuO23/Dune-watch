@@ -27,7 +27,7 @@ Sun 20 Dec, Mon 21 Dec, Tue 22 Dec, Wed 23 Dec, Thu 24 Dec, Fri 25 Dec, Sat 26 D
 | Avengers: Doomsday | AAA Cinemas: Ameerpet | MS - Infinity Vision | LASER DOLBY ATMOS | GOLD ₹295, LOUNGERS ₹295, RECLINER ₹350 | Sun 20 Dec |
 | Avengers: Doomsday | AAA Cinemas: Ameerpet | MS INFVSN 2D | LASER DOLBY ATMOS | GOLD ₹295, LOUNGERS ₹295, RECLINER ₹350 | Sun 20 Dec, Mon 21 Dec, Tue 22 Dec, Wed 23 Dec |
 | Avengers: Doomsday | ALLU Cinemas: Kokapet | DOLBY CINEMA 3D | DOLBY CINEMA | 3D DIRECTOR CHOICE ₹450, 3D GOLD ₹395, 3D GOLD. ₹395, 3D PLATINUM ₹450, DIRECTOR CHOICE ₹450, GOLD ₹395, GOLD. ₹395, PLATINUM ₹450 | Sun 20 Dec, Mon 21 Dec, Tue 22 Dec, Wed 23 Dec |
-| Avengers: Doomsday | ALLU Cinemas: Kokapet | MS INFVSN 2D | LASER 4K ATMOS | GOLD ₹295, PLATINUM ₹350 | Sun 20 Dec, Mon 21 Dec |
+| Avengers: Doomsday | ALLU Cinemas: Kokapet | MS INFVSN 2D | LASER 4K ATMOS | GOLD ₹295, PLATINUM ₹350 | Sun 20 Dec, Mon 21 Dec, Tue 22 Dec, Wed 23 Dec |
 | Avengers: Doomsday | ALLU Cinemas: Kokapet | MS INFVSN 3D | LASER 4K ATMOS | 3D GOLD ₹335, 3D PLATINUM ₹390 | Sun 20 Dec, Mon 21 Dec, Tue 22 Dec, Wed 23 Dec |
 | Avengers: Doomsday | ALLU Cinemas: Kokapet | MS-Infinity Vsn 3d | LASER 4K ATMOS | 3D GOLD ₹335, 3D PLATINUM ₹390 | Sun 20 Dec, Mon 21 Dec, Tue 22 Dec, Wed 23 Dec |
 | Avengers: Doomsday | AMB Cinemas: Gachibowli | 2D | BARCO FLAGSHIP  DOLBY ATMOS | GOLD ₹295, LOUNGERS ₹295, PLATINUM ₹350 | Sun 20 Dec, Mon 21 Dec, Tue 22 Dec, Wed 23 Dec |
@@ -153,8 +153,8 @@ Sun 20 Dec, Mon 21 Dec, Tue 22 Dec, Wed 23 Dec, Thu 24 Dec, Fri 25 Dec, Sat 26 D
 | Avengers: Doomsday | PVR: Atrium Gachibowli, Hyderabad | 3D | ATMOS | CLASSIC ₹184, CLASSIC ₹345, RECLINER ₹284, RECLINER ₹400 | Sun 20 Dec, Mon 21 Dec, Tue 22 Dec, Wed 23 Dec |
 | Avengers: Doomsday | PVR: Atrium Gachibowli, Hyderabad | MS INFVSN 3D | ATMOS | CLASSIC ₹345, RECLINER ₹404 | Sun 20 Dec, Mon 21 Dec, Tue 22 Dec, Wed 23 Dec |
 | Avengers: Doomsday | PVR: Atrium Gachibowli, Hyderabad | MS-Infinity Vsn 3d | ATMOS | CLASSIC ₹345, RECLINER ₹404 | Sun 20 Dec |
-| Avengers: Doomsday | PVR: Central Mall, Panjagutta | 3D | (no label) | CLASSIC ₹345, RECLINER ₹404 | Sun 20 Dec, Mon 21 Dec |
-| Avengers: Doomsday | PVR: Central Mall, Panjagutta | MS INFVSN 2D | (no label) | CLASSIC ₹295 | Sun 20 Dec, Mon 21 Dec |
+| Avengers: Doomsday | PVR: Central Mall, Panjagutta | 3D | (no label) | CLASSIC ₹345, RECLINER ₹404 | Sun 20 Dec, Mon 21 Dec, Tue 22 Dec, Wed 23 Dec |
+| Avengers: Doomsday | PVR: Central Mall, Panjagutta | MS INFVSN 2D | (no label) | CLASSIC ₹295 | Sun 20 Dec, Mon 21 Dec, Tue 22 Dec, Wed 23 Dec |
 | Avengers: Doomsday | PVR: HSR ARC Hyderabad | 2D | (no label) | CLASSIC ROWS ₹295, CLASSIS PLUS ROWS ₹295, PRIME ROWS ₹295, RECLINER ROWS ₹354 | Sun 20 Dec, Mon 21 Dec, Tue 22 Dec, Wed 23 Dec |
 | Avengers: Doomsday | PVR: HSR ARC Hyderabad | 3D | (no label) | CLASSIC ROWS ₹345, CLASSIS PLUS ROWS ₹345, LOUNGERS ROWS ₹404, PRIME ROWS ₹345, RECLINER ROWS ₹404 | Sun 20 Dec, Mon 21 Dec, Tue 22 Dec, Wed 23 Dec |
 | Avengers: Doomsday | PVR: Irrum Manzil, Hyderabad | 2D | (no label) | CLASSIC ₹295, RECLINER ₹354 | Sun 20 Dec, Mon 21 Dec, Tue 22 Dec, Wed 23 Dec |
@@ -248,7 +248,7 @@ Sun 20 Dec, Mon 21 Dec, Tue 22 Dec, Wed 23 Dec, Thu 24 Dec, Fri 25 Dec, Sat 26 D
 | Dune: Part Three | PVR Superplex Inorbit: LUXE, PXL, 4DX: Cyberabad | 4DX | (no label) | CLASSIC ROWS ₹590 | Sun 20 Dec |
 | Dune: Part Three | PVR Superplex Inorbit: LUXE, PXL, 4DX: Cyberabad | 4DX | 4DX | CLASSIC ROWS ₹590 | Sun 20 Dec, Mon 21 Dec, Tue 22 Dec, Wed 23 Dec |
 | Dune: Part Three | PVR: Atrium Gachibowli, Hyderabad | 2D | ATMOS | CLASSIC ₹295, RECLINER ₹354 | Sun 20 Dec, Mon 21 Dec, Tue 22 Dec, Wed 23 Dec |
-| Dune: Part Three | PVR: Central Mall, Panjagutta | 2D | (no label) | CLASSIC ₹295 | Sun 20 Dec, Mon 21 Dec |
+| Dune: Part Three | PVR: Central Mall, Panjagutta | 2D | (no label) | CLASSIC ₹295 | Sun 20 Dec, Mon 21 Dec, Tue 22 Dec, Wed 23 Dec |
 | Dune: Part Three | PVR: HSR ARC Hyderabad | 2D | (no label) | CLASSIC ROWS ₹295, CLASSIS PLUS ROWS ₹295, LOUNGERS ROWS ₹354, PRIME ROWS ₹295, RECLINER ROWS ₹354 | Sun 20 Dec, Mon 21 Dec, Tue 22 Dec, Wed 23 Dec |
 | Dune: Part Three | PVR: Irrum Manzil, Hyderabad | 2D | (no label) | CLASSIC ₹295, RECLINER ₹354 | Sun 20 Dec, Mon 21 Dec, Tue 22 Dec, Wed 23 Dec |
 | Dune: Part Three | PVR: Irrum Manzil, Hyderabad | 4DX | 4DX | 4DX ₹413 | Sun 20 Dec, Mon 21 Dec, Tue 22 Dec, Wed 23 Dec |
