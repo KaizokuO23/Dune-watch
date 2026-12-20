@@ -3857,7 +3857,7 @@
    "what": "[AMB Gachibowli] Avengers: Doomsday · AMB Cinemas: Gachibowli · Sun 20 Dec 01:00 PM · 3D · BARCO FLAGSHIP  DOLBY ATMOS"
   },
   "ET00526289|AMBH|20261220|124255": {
-   "open": true,
+   "open": false,
    "what": "[AMB Gachibowli] Avengers: Doomsday · AMB Cinemas: Gachibowli · Sun 20 Dec 07:10 PM · 3D · BARCO FLAGSHIP  DOLBY ATMOS"
   },
   "ET00526289|AMBH|20261221|124275": {
@@ -3897,7 +3897,7 @@
    "what": "[Allu Cinemas] Avengers: Doomsday · ALLU Cinemas: Kokapet · Sun 20 Dec 10:00 AM · MS INFVSN 3D · LASER 4K ATMOS"
   },
   "ET00526306|ALUC|20261220|7052": {
-   "open": false,
+   "open": true,
    "what": "[Allu Cinemas] Avengers: Doomsday · ALLU Cinemas: Kokapet · Sun 20 Dec 11:00 PM · MS INFVSN 3D · LASER 4K ATMOS"
   },
   "ET00526306|ALUC|20261220|8065": {
