@@ -1517,7 +1517,8 @@
   },
   "Avengers: Doomsday | PVR: Central Mall, Panjagutta | 3D | (no label)": {
    "dates": [
-    "2026-12-20"
+    "2026-12-20",
+    "2026-12-21"
    ],
    "seats": [
     "CLASSIC ₹345",
@@ -1526,7 +1527,8 @@
   },
   "Avengers: Doomsday | PVR: Central Mall, Panjagutta | MS INFVSN 2D | (no label)": {
    "dates": [
-    "2026-12-20"
+    "2026-12-20",
+    "2026-12-21"
    ],
    "seats": [
     "CLASSIC ₹295"
@@ -2614,7 +2616,8 @@
   },
   "Dune: Part Three | PVR: Central Mall, Panjagutta | 2D | (no label)": {
    "dates": [
-    "2026-12-20"
+    "2026-12-20",
+    "2026-12-21"
    ],
    "seats": [
     "CLASSIC ₹295"
@@ -2800,6 +2803,14 @@
    "seats": [
     "GOLD LOWER ₹250",
     "GOLD UPPER ₹250"
+   ]
+  },
+  "Dune: Part Three | Tivoli Cinemas: Secunderabad | 2D | SCREEN 3": {
+   "dates": [
+    "2026-12-21"
+   ],
+   "seats": [
+    "GOLD ₹250"
    ]
   },
   "Dune: Part Three | UK Cineplex: Nacharam, Hyderabad | 2D | (no label)": {
@@ -3336,6 +3347,10 @@
    "open": true,
    "what": "[Allu Cinemas] Dune: Part Three · ALLU Cinemas: Kokapet · Mon 21 Dec 07:30 PM · 2D · LASER 4K ATMOS"
   },
+  "ET00491771|ALUC|20261221|8127": {
+   "open": true,
+   "what": "[Allu Cinemas] Dune: Part Three · ALLU Cinemas: Kokapet · Mon 21 Dec 04:50 PM · 2D · LASER 4K ATMOS"
+  },
   "ET00491771|ALUC|20261222|8101": {
    "open": true,
    "what": "[Allu Cinemas] Dune: Part Three · ALLU Cinemas: Kokapet · Tue 22 Dec 07:30 PM · 2D · LASER 4K ATMOS"
@@ -3511,6 +3526,14 @@
   "ET00526287|ALUC|20261221|8125": {
    "open": true,
    "what": "[Allu Cinemas] Avengers: Doomsday · ALLU Cinemas: Kokapet · Mon 21 Dec 10:30 AM · MS INFVSN 2D · LASER 4K ATMOS"
+  },
+  "ET00526287|ALUC|20261221|8131": {
+   "open": true,
+   "what": "[Allu Cinemas] Avengers: Doomsday · ALLU Cinemas: Kokapet · Mon 21 Dec 01:40 PM · MS INFVSN 2D · LASER 4K ATMOS"
+  },
+  "ET00526287|ALUC|20261221|8133": {
+   "open": true,
+   "what": "[Allu Cinemas] Avengers: Doomsday · ALLU Cinemas: Kokapet · Mon 21 Dec 11:20 PM · MS INFVSN 2D · LASER 4K ATMOS"
   },
   "ET00526287|AMBH|20261219|122563": {
    "open": false,
