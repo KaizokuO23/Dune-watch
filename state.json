@@ -3867,7 +3867,7 @@
    "what": "[Allu Cinemas] Avengers: Doomsday · ALLU Cinemas: Kokapet · Sun 20 Dec 10:00 AM · MS INFVSN 3D · LASER 4K ATMOS"
   },
   "ET00526306|ALUC|20261220|7052": {
-   "open": false,
+   "open": true,
    "what": "[Allu Cinemas] Avengers: Doomsday · ALLU Cinemas: Kokapet · Sun 20 Dec 11:00 PM · MS INFVSN 3D · LASER 4K ATMOS"
   },
   "ET00526306|ALUC|20261220|8065": {
@@ -4290,13 +4290,37 @@
    "open": true,
    "what": "[Prasads] Avengers: Doomsday · Prasads Multiplex: Hyderabad · Mon 28 Dec 08:00 AM · MS INFVSN 3D · PCX Screen"
   },
+  "ET00526306|PRHN|20261228|260440": {
+   "open": true,
+   "what": "[Prasads] Avengers: Doomsday · Prasads Multiplex: Hyderabad · Mon 28 Dec 02:15 PM · MS INFVSN 3D · PCX Screen"
+  },
+  "ET00526306|PRHN|20261228|260442": {
+   "open": true,
+   "what": "[Prasads] Avengers: Doomsday · Prasads Multiplex: Hyderabad · Mon 28 Dec 08:30 PM · MS INFVSN 3D · PCX Screen"
+  },
   "ET00526306|PRHN|20261229|260444": {
    "open": true,
    "what": "[Prasads] Avengers: Doomsday · Prasads Multiplex: Hyderabad · Tue 29 Dec 08:00 AM · MS INFVSN 3D · PCX Screen"
   },
+  "ET00526306|PRHN|20261229|260446": {
+   "open": true,
+   "what": "[Prasads] Avengers: Doomsday · Prasads Multiplex: Hyderabad · Tue 29 Dec 02:15 PM · MS INFVSN 3D · PCX Screen"
+  },
+  "ET00526306|PRHN|20261229|260448": {
+   "open": true,
+   "what": "[Prasads] Avengers: Doomsday · Prasads Multiplex: Hyderabad · Tue 29 Dec 08:30 PM · MS INFVSN 3D · PCX Screen"
+  },
   "ET00526306|PRHN|20261230|260450": {
    "open": true,
    "what": "[Prasads] Avengers: Doomsday · Prasads Multiplex: Hyderabad · Wed 30 Dec 08:00 AM · MS INFVSN 3D · PCX Screen"
+  },
+  "ET00526306|PRHN|20261230|260452": {
+   "open": true,
+   "what": "[Prasads] Avengers: Doomsday · Prasads Multiplex: Hyderabad · Wed 30 Dec 02:15 PM · MS INFVSN 3D · PCX Screen"
+  },
+  "ET00526306|PRHN|20261230|260454": {
+   "open": true,
+   "what": "[Prasads] Avengers: Doomsday · Prasads Multiplex: Hyderabad · Wed 30 Dec 08:30 PM · MS INFVSN 3D · PCX Screen"
   },
   "ET00526336|ALUC|20261219|8024": {
    "open": false,
