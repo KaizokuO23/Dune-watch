@@ -3529,6 +3529,10 @@
    "open": true,
    "what": "[Prasads] Dune: Part Three · Prasads Multiplex: Hyderabad · Wed 23 Dec 05:20 PM · 2D · PCX Screen"
   },
+  "ET00491771|PRHN|20261223|259658": {
+   "open": true,
+   "what": "[Prasads] Dune: Part Three · Prasads Multiplex: Hyderabad · Wed 23 Dec 11:35 PM · 2D · PCX Screen"
+  },
   "ET00491771|PRHN|20261224|259660": {
    "open": true,
    "what": "[Prasads] Dune: Part Three · Prasads Multiplex: Hyderabad · Thu 24 Dec 11:05 AM · 2D · PCX Screen"
@@ -3666,7 +3670,7 @@
    "what": "[AMB Gachibowli] Avengers: Doomsday · AMB Cinemas: Gachibowli · Sun 20 Dec 10:45 PM · MS INFVSN 2D · BARCO FLAGSHIP  DOLBY ATMOS"
   },
   "ET00526287|AMBH|20261220|122918": {
-   "open": true,
+   "open": false,
    "what": "[AMB Gachibowli] Avengers: Doomsday · AMB Cinemas: Gachibowli · Sun 20 Dec 01:15 PM · MS INFVSN 2D · HDR BY BARCO"
   },
   "ET00526287|AMBH|20261220|122927": {
@@ -4128,6 +4132,10 @@
   "ET00526306|PRHN|20261223|259655": {
    "open": true,
    "what": "[Prasads] Avengers: Doomsday · Prasads Multiplex: Hyderabad · Wed 23 Dec 02:15 PM · MS INFVSN 3D · PCX Screen"
+  },
+  "ET00526306|PRHN|20261223|259657": {
+   "open": true,
+   "what": "[Prasads] Avengers: Doomsday · Prasads Multiplex: Hyderabad · Wed 23 Dec 08:30 PM · MS INFVSN 3D · PCX Screen"
   },
   "ET00526306|PRHN|20261223|259947": {
    "open": true,
