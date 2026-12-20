@@ -117,6 +117,14 @@
     "PLATINUM ₹350"
    ]
   },
+  "Avengers: Doomsday | AMB Cinemas: Gachibowli | 2D | VIP SCREEN": {
+   "dates": [
+    "2026-12-20"
+   ],
+   "seats": [
+    "PLATINUM ₹350"
+   ]
+  },
   "Avengers: Doomsday | AMB Cinemas: Gachibowli | 3D | BARCO FLAGSHIP  DOLBY ATMOS": {
    "dates": [
     "2026-12-20",
@@ -3175,6 +3183,10 @@
    "open": true,
    "what": "[AMB Gachibowli] Avengers: Doomsday · AMB Cinemas: Gachibowli · Sun 20 Dec 11:00 PM · 2D · BARCO FLAGSHIP  DOLBY ATMOS"
   },
+  "ET00439706|AMBH|20261220|124204": {
+   "open": true,
+   "what": "[AMB Gachibowli] Avengers: Doomsday · AMB Cinemas: Gachibowli · Sun 20 Dec 12:55 PM · 2D · VIP SCREEN"
+  },
   "ET00439706|AMBH|20261220|124252": {
    "open": true,
    "what": "[AMB Gachibowli] Avengers: Doomsday · AMB Cinemas: Gachibowli · Sun 20 Dec 09:50 AM · 2D · BARCO FLAGSHIP  DOLBY ATMOS"
@@ -3820,7 +3832,7 @@
    "what": "[Prasads] Avengers: Doomsday · Prasads Multiplex: Hyderabad · Sun 20 Dec 08:00 AM · MS INFVSN 3D · PCX Screen"
   },
   "ET00526306|PRHN|20261220|259432": {
-   "open": true,
+   "open": false,
    "what": "[Prasads] Avengers: Doomsday · Prasads Multiplex: Hyderabad · Sun 20 Dec 02:15 PM · MS INFVSN 3D · PCX Screen"
   },
   "ET00526306|PRHN|20261220|259434": {
