@@ -2770,7 +2770,10 @@
     "2026-12-24",
     "2026-12-25",
     "2026-12-26",
-    "2026-12-27"
+    "2026-12-27",
+    "2026-12-28",
+    "2026-12-29",
+    "2026-12-30"
    ],
    "seats": [
     "GOLD ₹295"
@@ -2918,6 +2921,24 @@
    "web_name": "dune-part-three"
   },
   "ET00491771|20261227": {
+   "language": "English",
+   "movie": "Dune: Part Three",
+   "type": "2D",
+   "web_name": "dune-part-three"
+  },
+  "ET00491771|20261228": {
+   "language": "English",
+   "movie": "Dune: Part Three",
+   "type": "2D",
+   "web_name": "dune-part-three"
+  },
+  "ET00491771|20261229": {
+   "language": "English",
+   "movie": "Dune: Part Three",
+   "type": "2D",
+   "web_name": "dune-part-three"
+  },
+  "ET00491771|20261230": {
    "language": "English",
    "movie": "Dune: Part Three",
    "type": "2D",
@@ -3580,6 +3601,42 @@
   "ET00491771|PRHN|20261227|260199": {
    "open": true,
    "what": "[Prasads] Dune: Part Three · Prasads Multiplex: Hyderabad · Sun 27 Dec 11:35 PM · 2D · PCX Screen"
+  },
+  "ET00491771|PRHN|20261228|260439": {
+   "open": true,
+   "what": "[Prasads] Dune: Part Three · Prasads Multiplex: Hyderabad · Mon 28 Dec 11:05 AM · 2D · PCX Screen"
+  },
+  "ET00491771|PRHN|20261228|260441": {
+   "open": true,
+   "what": "[Prasads] Dune: Part Three · Prasads Multiplex: Hyderabad · Mon 28 Dec 05:20 PM · 2D · PCX Screen"
+  },
+  "ET00491771|PRHN|20261228|260443": {
+   "open": true,
+   "what": "[Prasads] Dune: Part Three · Prasads Multiplex: Hyderabad · Mon 28 Dec 11:35 PM · 2D · PCX Screen"
+  },
+  "ET00491771|PRHN|20261229|260445": {
+   "open": true,
+   "what": "[Prasads] Dune: Part Three · Prasads Multiplex: Hyderabad · Tue 29 Dec 11:05 AM · 2D · PCX Screen"
+  },
+  "ET00491771|PRHN|20261229|260447": {
+   "open": true,
+   "what": "[Prasads] Dune: Part Three · Prasads Multiplex: Hyderabad · Tue 29 Dec 05:20 PM · 2D · PCX Screen"
+  },
+  "ET00491771|PRHN|20261229|260449": {
+   "open": true,
+   "what": "[Prasads] Dune: Part Three · Prasads Multiplex: Hyderabad · Tue 29 Dec 11:35 PM · 2D · PCX Screen"
+  },
+  "ET00491771|PRHN|20261230|260451": {
+   "open": true,
+   "what": "[Prasads] Dune: Part Three · Prasads Multiplex: Hyderabad · Wed 30 Dec 11:05 AM · 2D · PCX Screen"
+  },
+  "ET00491771|PRHN|20261230|260453": {
+   "open": true,
+   "what": "[Prasads] Dune: Part Three · Prasads Multiplex: Hyderabad · Wed 30 Dec 05:20 PM · 2D · PCX Screen"
+  },
+  "ET00491771|PRHN|20261230|260455": {
+   "open": true,
+   "what": "[Prasads] Dune: Part Three · Prasads Multiplex: Hyderabad · Wed 30 Dec 11:35 PM · 2D · PCX Screen"
   },
   "ET00526287|ALUC|20261219|8052": {
    "open": false,
