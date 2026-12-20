@@ -101,7 +101,7 @@ Sun 20 Dec, Mon 21 Dec, Tue 22 Dec, Wed 23 Dec, Thu 24 Dec, Fri 25 Dec, Sat 26 D
 | Avengers: Doomsday | INOX: Odeon 4K, LASER, ATMOS, DTS-X: RTC X Roads | 3D | ATMOS | CLASSIC ROWS ₹345, PRIME ROWS ₹345, RECLINER ROWS ₹404 | Sun 20 Dec, Mon 21 Dec, Tue 22 Dec, Wed 23 Dec |
 | Avengers: Doomsday | INOX: Prism Mall, Hyderabad | 3D | (no label) | CLASSIC ₹345, RECLINER ₹404 | Sun 20 Dec, Mon 21 Dec, Tue 22 Dec, Wed 23 Dec |
 | Avengers: Doomsday | INOX: SMR Vinay Metro Mall, Dolby ATMOS: Miyapur | 3D | (no label) | CLASSIC ROWS ₹345, PRIME PLUS ROWS ₹345, PRIME ROWS ₹345, RECLINER ROWS ₹404 | Sun 20 Dec, Mon 21 Dec, Tue 22 Dec, Wed 23 Dec |
-| Avengers: Doomsday | INOX: Sattva Necklace Mall, Kavadiguda | 2D | Atmos | Executive ₹295, Royal ₹354 | Sun 20 Dec, Mon 21 Dec, Tue 22 Dec |
+| Avengers: Doomsday | INOX: Sattva Necklace Mall, Kavadiguda | 2D | Atmos | Executive ₹295, Royal ₹354 | Sun 20 Dec, Mon 21 Dec, Tue 22 Dec, Wed 23 Dec |
 | Avengers: Doomsday | INOX: Sattva Necklace Mall, Kavadiguda | 3D | (no label) | Executive ₹345, Royal ₹400 | Sun 20 Dec, Mon 21 Dec, Tue 22 Dec, Wed 23 Dec |
 | Avengers: Doomsday | INOX: Sattva Necklace Mall, Kavadiguda | MS INFVSN 3D | (no label) | Executive ₹345, Royal ₹404 | Sun 20 Dec, Mon 21 Dec, Tue 22 Dec, Wed 23 Dec |
 | Avengers: Doomsday | Indra Venkataramana Padmavati Cinema: Kachiguda | 3D | (no label) | 3D Economy ₹80, 3D Premium ₹205, 3D Prime ₹180 | Sun 20 Dec |
