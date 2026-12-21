@@ -178,6 +178,7 @@ Mon 21 Dec, Tue 22 Dec, Wed 23 Dec, Thu 24 Dec, Fri 25 Dec, Sat 26 Dec, Sun 27 D
 | Dune: Part Three | Aparna Cinemas: Shamshabad | 2D | Barco Dolby 7.1 | CLASSIC ₹295, GOLD ₹350 | Mon 21 Dec, Tue 22 Dec, Wed 23 Dec |
 | Dune: Part Three | Aparna Cinemas: Shamshabad | 2D | Largescreen Atms | CLASSIC ₹295, GOLD ₹350, LOUNGES ₹295 | Mon 21 Dec, Tue 22 Dec, Wed 23 Dec, Thu 24 Dec |
 | Dune: Part Three | Asian Cinemart: RC Puram | 2D | 4K DOLBY 7.1 | PLATINUM ₹250, SOFA ₹300 | Mon 21 Dec, Tue 22 Dec, Wed 23 Dec |
+| Dune: Part Three | Asian Cineplanet Multiplex: Kompally | 2D | SCREEN 1 | GOLD ₹250 | Mon 21 Dec |
 | Dune: Part Three | Asian Cineplanet Multiplex: Kompally | 2D | SCREEN 2 | GOLD ₹200, GOLD ₹250 | Mon 21 Dec, Tue 22 Dec, Wed 23 Dec |
 | Dune: Part Three | Asian Cineplanet Multiplex: Kompally | 2D | SCREEN 3 | GOLD ₹200, GOLD ₹250 | Mon 21 Dec, Tue 22 Dec, Wed 23 Dec |
 | Dune: Part Three | Asian Cineplanet Multiplex: Kompally | 2D | SCREEN 4 | GOLD ₹250 | Mon 21 Dec, Tue 22 Dec, Wed 23 Dec |
