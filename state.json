@@ -27,7 +27,8 @@
    "dates": [
     "2026-12-21",
     "2026-12-22",
-    "2026-12-23"
+    "2026-12-23",
+    "2026-12-24"
    ],
    "seats": [
     "3D DIRECTOR CHOICE ₹450",
@@ -1634,7 +1635,8 @@
    "dates": [
     "2026-12-21",
     "2026-12-22",
-    "2026-12-23"
+    "2026-12-23",
+    "2026-12-24"
    ],
    "seats": [
     "DIRECTOR CHOICE ₹350",
@@ -2550,6 +2552,12 @@
    "type": "DOLBY CINEMA 3D",
    "web_name": "avengers-doomsday-dolby-cinema-3d"
   },
+  "ET00526336|20261224": {
+   "language": "English",
+   "movie": "Avengers: Doomsday",
+   "type": "DOLBY CINEMA 3D",
+   "web_name": "avengers-doomsday-dolby-cinema-3d"
+  },
   "ET00526390|20261221": {
    "language": "English",
    "movie": "Dune: Part Three",
@@ -2617,6 +2625,12 @@
    "web_name": "dune-part-three-dolby-cinema-2d"
   },
   "ET00526401|20261223": {
+   "language": "English",
+   "movie": "Dune: Part Three",
+   "type": "DOLBY CINEMA 2D",
+   "web_name": "dune-part-three-dolby-cinema-2d"
+  },
+  "ET00526401|20261224": {
    "language": "English",
    "movie": "Dune: Part Three",
    "type": "DOLBY CINEMA 2D",
@@ -3856,6 +3870,14 @@
    "open": true,
    "what": "[Allu Cinemas] Avengers: Doomsday · ALLU Cinemas: Kokapet · Wed 23 Dec 07:45 PM · DOLBY CINEMA 3D · DOLBY CINEMA"
   },
+  "ET00526336|ALUC|20261224|8123": {
+   "open": true,
+   "what": "[Allu Cinemas] Avengers: Doomsday · ALLU Cinemas: Kokapet · Thu 24 Dec 07:50 PM · DOLBY CINEMA 3D · DOLBY CINEMA"
+  },
+  "ET00526336|ALUC|20261224|8164": {
+   "open": true,
+   "what": "[Allu Cinemas] Avengers: Doomsday · ALLU Cinemas: Kokapet · Thu 24 Dec 09:30 AM · DOLBY CINEMA 3D · DOLBY CINEMA"
+  },
   "ET00526390|AMBH|20261219|122909": {
    "open": false,
    "what": "[AMB Gachibowli] Dune: Part Three · AMB Cinemas: Gachibowli · Sat 19 Dec 04:25 PM · HDR By Barco"
@@ -4075,6 +4097,10 @@
   "ET00526401|ALUC|20261223|8048": {
    "open": true,
    "what": "[Allu Cinemas] Dune: Part Three · ALLU Cinemas: Kokapet · Wed 23 Dec 11:10 PM · DOLBY CINEMA 2D · DOLBY CINEMA"
+  },
+  "ET00526401|ALUC|20261224|8134": {
+   "open": true,
+   "what": "[Allu Cinemas] Dune: Part Three · ALLU Cinemas: Kokapet · Thu 24 Dec 04:25 PM · DOLBY CINEMA 2D · DOLBY CINEMA"
   }
  }
 }

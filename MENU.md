@@ -23,7 +23,7 @@ Mon 21 Dec, Tue 22 Dec, Wed 23 Dec, Thu 24 Dec, Fri 25 Dec, Sat 26 Dec, Sun 27 D
 |---|---|---|---|---|---|
 | Avengers: Doomsday | AAA Cinemas: Ameerpet | 2D | LASER DOLBY DIGITAL 7.1 | GOLD ₹295, SEMI RECLINERS ₹350 | Mon 21 Dec, Tue 22 Dec, Wed 23 Dec |
 | Avengers: Doomsday | AAA Cinemas: Ameerpet | MS INFVSN 2D | LASER DOLBY ATMOS | GOLD ₹295, LOUNGERS ₹295, RECLINER ₹350 | Mon 21 Dec, Tue 22 Dec, Wed 23 Dec |
-| Avengers: Doomsday | ALLU Cinemas: Kokapet | DOLBY CINEMA 3D | DOLBY CINEMA | 3D DIRECTOR CHOICE ₹450, 3D GOLD ₹395, 3D GOLD. ₹395, 3D PLATINUM ₹450, DIRECTOR CHOICE ₹450, GOLD ₹395, GOLD. ₹395, PLATINUM ₹450 | Mon 21 Dec, Tue 22 Dec, Wed 23 Dec |
+| Avengers: Doomsday | ALLU Cinemas: Kokapet | DOLBY CINEMA 3D | DOLBY CINEMA | 3D DIRECTOR CHOICE ₹450, 3D GOLD ₹395, 3D GOLD. ₹395, 3D PLATINUM ₹450, DIRECTOR CHOICE ₹450, GOLD ₹395, GOLD. ₹395, PLATINUM ₹450 | Mon 21 Dec, Tue 22 Dec, Wed 23 Dec, Thu 24 Dec |
 | Avengers: Doomsday | ALLU Cinemas: Kokapet | MS INFVSN 2D | LASER 4K ATMOS | GOLD ₹295, PLATINUM ₹350 | Mon 21 Dec, Tue 22 Dec, Wed 23 Dec |
 | Avengers: Doomsday | ALLU Cinemas: Kokapet | MS INFVSN 3D | LASER 4K ATMOS | 3D GOLD ₹335, 3D PLATINUM ₹390 | Mon 21 Dec, Tue 22 Dec, Wed 23 Dec |
 | Avengers: Doomsday | ALLU Cinemas: Kokapet | MS-Infinity Vsn 3d | LASER 4K ATMOS | 3D GOLD ₹335, 3D PLATINUM ₹390 | Mon 21 Dec, Tue 22 Dec, Wed 23 Dec |
@@ -167,7 +167,7 @@ Mon 21 Dec, Tue 22 Dec, Wed 23 Dec, Thu 24 Dec, Fri 25 Dec, Sat 26 Dec, Sun 27 D
 | Dune: Part Three | AAA Cinemas: Ameerpet | 2D | LASER DOLBY ATMOS | GOLD ₹250, LOUNGERS ₹250, RECLINER ₹350 | Mon 21 Dec, Tue 22 Dec, Wed 23 Dec |
 | Dune: Part Three | AAA Cinemas: Ameerpet | 2D | LED SCREEN DOLBY ATMOS | GOLD ₹250, SEMI RECLINERS ₹300 | Mon 21 Dec, Tue 22 Dec, Wed 23 Dec |
 | Dune: Part Three | ALLU Cinemas: Kokapet | 2D | LASER 4K ATMOS | GOLD ₹295, PLATINUM ₹350 | Mon 21 Dec, Tue 22 Dec, Wed 23 Dec |
-| Dune: Part Three | ALLU Cinemas: Kokapet | DOLBY CINEMA 2D | DOLBY CINEMA | DIRECTOR CHOICE ₹350, GOLD ₹295, GOLD. ₹295, PLATINUM ₹350 | Mon 21 Dec, Tue 22 Dec, Wed 23 Dec |
+| Dune: Part Three | ALLU Cinemas: Kokapet | DOLBY CINEMA 2D | DOLBY CINEMA | DIRECTOR CHOICE ₹350, GOLD ₹295, GOLD. ₹295, PLATINUM ₹350 | Mon 21 Dec, Tue 22 Dec, Wed 23 Dec, Thu 24 Dec |
 | Dune: Part Three | AMB Cinemas: Gachibowli | 2D | (no label) | GOLD ₹295, LOUNGERS ₹295, PLATINUM ₹350 | Mon 21 Dec |
 | Dune: Part Three | AMB Cinemas: Gachibowli | 2D | BARCO FLAGSHIP  DOLBY ATMOS | GOLD ₹295, LOUNGERS ₹295, PLATINUM ₹350 | Mon 21 Dec, Tue 22 Dec, Wed 23 Dec |
 | Dune: Part Three | AMB Cinemas: Gachibowli | 2D | BARCO FLAGSHIP LASER DOLBY ATMOS | GOLD ₹295, LOUNGERS ₹295, PLATINUM ₹350 | Mon 21 Dec |
