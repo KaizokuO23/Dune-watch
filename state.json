@@ -1624,7 +1624,8 @@
    "dates": [
     "2026-12-21",
     "2026-12-22",
-    "2026-12-23"
+    "2026-12-23",
+    "2026-12-24"
    ],
    "seats": [
     "GOLD ₹295",
@@ -2889,6 +2890,10 @@
   "ET00491771|ALUC|20261223|8114": {
    "open": true,
    "what": "[Allu Cinemas] Dune: Part Three · ALLU Cinemas: Kokapet · Wed 23 Dec 07:30 PM · 2D · LASER 4K ATMOS"
+  },
+  "ET00491771|ALUC|20261224|8167": {
+   "open": true,
+   "what": "[Allu Cinemas] Dune: Part Three · ALLU Cinemas: Kokapet · Thu 24 Dec 11:25 PM · 2D · LASER 4K ATMOS"
   },
   "ET00491771|AMBH|20261219|122911": {
    "open": true,
