@@ -47,6 +47,7 @@ Tue 22 Dec, Wed 23 Dec, Thu 24 Dec, Fri 25 Dec, Sat 26 Dec, Sun 27 Dec, Mon 28 D
 | Avengers: Doomsday | Aparna Cinemas: Shamshabad | 2D | VIP SCREEN | GOLD ₹350 | Tue 22 Dec, Wed 23 Dec, Thu 24 Dec |
 | Avengers: Doomsday | Asian Cinemart: RC Puram | 2D | 4K DOLBY 7.1 | PLATINUM ₹295, SOFA ₹330 | Tue 22 Dec, Wed 23 Dec, Thu 24 Dec |
 | Avengers: Doomsday | Asian Cineplanet Multiplex: Kompally | 2D | SCREEN 3 | GOLD ₹295 | Thu 24 Dec |
+| Avengers: Doomsday | Asian Cineplanet Multiplex: Kompally | 2D | SCREEN 4 | GOLD ₹295 | Fri 25 Dec, Sat 26 Dec, Sun 27 Dec |
 | Avengers: Doomsday | Asian Cineplanet Multiplex: Kompally | 3D | SCREEN 1 | 3D GOLD ₹325 | Tue 22 Dec, Wed 23 Dec |
 | Avengers: Doomsday | Asian Cineplanet Multiplex: Kompally | 3D | SCREEN 3 | 3D GOLD ₹325 | Tue 22 Dec, Wed 23 Dec |
 | Avengers: Doomsday | Asian M Cube Mall: Attapur | 3D | 4K DOLBY ATMOS | 3D GOLD ₹325, 3D RECLINERS ₹380 | Tue 22 Dec, Wed 23 Dec |
@@ -214,7 +215,7 @@ Tue 22 Dec, Wed 23 Dec, Thu 24 Dec, Fri 25 Dec, Sat 26 Dec, Sun 27 Dec, Mon 28 D
 | Dune: Part Three | PVR ICON: Hitech, Madhapur, Hyderabad | 2D | (no label) | CLASSIC ₹295, RECLINER ₹354 | Tue 22 Dec, Wed 23 Dec, Thu 24 Dec |
 | Dune: Part Three | PVR Lakeshore PXL 4K Laser ATMOS DTS-X Y Junction | 2D | (no label) | CLASSIC ROWS ₹295, LOUNGER ROWS ₹354, PRIME ROWS ₹295, RECLINER ROWS ₹354 | Tue 22 Dec, Wed 23 Dec, Thu 24 Dec |
 | Dune: Part Three | PVR Superplex Inorbit: LUXE, PXL, 4DX: Cyberabad | 2D | (no label) | CLASSIC ₹295 | Tue 22 Dec, Wed 23 Dec, Thu 24 Dec |
-| Dune: Part Three | PVR Superplex Inorbit: LUXE, PXL, 4DX: Cyberabad | 4DX | 4DX | CLASSIC ROWS ₹590 | Tue 22 Dec, Wed 23 Dec |
+| Dune: Part Three | PVR Superplex Inorbit: LUXE, PXL, 4DX: Cyberabad | 4DX | 4DX | CLASSIC ROWS ₹590 | Tue 22 Dec, Wed 23 Dec, Thu 24 Dec |
 | Dune: Part Three | PVR: Atrium Gachibowli, Hyderabad | 2D | ATMOS | CLASSIC ₹295, RECLINER ₹354 | Tue 22 Dec, Wed 23 Dec, Thu 24 Dec |
 | Dune: Part Three | PVR: Central Mall, Panjagutta | 2D | (no label) | CLASSIC ₹295, RECLINER ₹354 | Tue 22 Dec, Wed 23 Dec, Thu 24 Dec |
 | Dune: Part Three | PVR: HSR ARC Hyderabad | 2D | (no label) | CLASSIC ROWS ₹295, CLASSIS PLUS ROWS ₹295, LOUNGERS ROWS ₹354, PRIME ROWS ₹295, RECLINER ROWS ₹354 | Tue 22 Dec, Wed 23 Dec, Thu 24 Dec |
