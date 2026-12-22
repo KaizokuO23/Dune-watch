@@ -1140,7 +1140,8 @@
   "Avengers: Doomsday | PVR: Irrum Manzil, Hyderabad | MS INFVSN 4DX 3D | 4DX": {
    "dates": [
     "2026-12-22",
-    "2026-12-23"
+    "2026-12-23",
+    "2026-12-24"
    ],
    "seats": [
     "4DX ₹479"
@@ -1499,7 +1500,8 @@
   "Dune: Part Three | AMB Cinemas: Gachibowli | HDR By Barco | HDR BY BARCO": {
    "dates": [
     "2026-12-22",
-    "2026-12-23"
+    "2026-12-23",
+    "2026-12-24"
    ],
    "seats": [
     "GOLD ₹295",
@@ -1962,7 +1964,8 @@
   "Dune: Part Three | PVR: Irrum Manzil, Hyderabad | 4DX | 4DX": {
    "dates": [
     "2026-12-22",
-    "2026-12-23"
+    "2026-12-23",
+    "2026-12-24"
    ],
    "seats": [
     "4DX ₹413"
@@ -2297,6 +2300,12 @@
    "type": "MS INFVSN 4DX 3D",
    "web_name": "avengers-doomsday-ms-infinity-vision4dx-3d"
   },
+  "ET00526320|20261224": {
+   "language": "English",
+   "movie": "Avengers: Doomsday",
+   "type": "MS INFVSN 4DX 3D",
+   "web_name": "avengers-doomsday-ms-infinity-vision4dx-3d"
+  },
   "ET00526336|20261222": {
    "language": "English",
    "movie": "Avengers: Doomsday",
@@ -2345,6 +2354,12 @@
    "type": "HDR By Barco",
    "web_name": "dune-part-three-hdr-by-barco"
   },
+  "ET00526390|20261224": {
+   "language": "English",
+   "movie": "Dune: Part Three",
+   "type": "HDR By Barco",
+   "web_name": "dune-part-three-hdr-by-barco"
+  },
   "ET00526391|20261222": {
    "language": "English",
    "movie": "Dune: Part Three",
@@ -2352,6 +2367,12 @@
    "web_name": "dune-part-three-4dx"
   },
   "ET00526391|20261223": {
+   "language": "English",
+   "movie": "Dune: Part Three",
+   "type": "4DX",
+   "web_name": "dune-part-three-4dx"
+  },
+  "ET00526391|20261224": {
    "language": "English",
    "movie": "Dune: Part Three",
    "type": "4DX",
@@ -3706,6 +3727,10 @@
   "ET00526390|AMBH|20261223|124327": {
    "open": true,
    "what": "[AMB Gachibowli] Dune: Part Three · AMB Cinemas: Gachibowli · Wed 23 Dec 10:20 PM · HDR By Barco"
+  },
+  "ET00526390|AMBH|20261224|124387": {
+   "open": true,
+   "what": "[AMB Gachibowli] Dune: Part Three · AMB Cinemas: Gachibowli · Thu 24 Dec 04:30 PM · HDR By Barco"
   },
   "ET00526390|PRHN|20261219|259412": {
    "open": true,
