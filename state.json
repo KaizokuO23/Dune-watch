@@ -155,6 +155,15 @@
     "RECLINERS ₹350"
    ]
   },
+  "Avengers: Doomsday | ART CINEMAS: Vanasthalipuram | 3D | 4K ": {
+   "dates": [
+    "2026-12-24"
+   ],
+   "seats": [
+    "3D GOLD ₹325",
+    "3D RECLINERS ₹380"
+   ]
+  },
   "Avengers: Doomsday | ART CINEMAS: Vanasthalipuram | 3D | 4K ATMOS": {
    "dates": [
     "2026-12-22"
@@ -167,7 +176,8 @@
   "Avengers: Doomsday | ART CINEMAS: Vanasthalipuram | MS INFVSN 3D | EPIQ": {
    "dates": [
     "2026-12-22",
-    "2026-12-23"
+    "2026-12-23",
+    "2026-12-24"
    ],
    "seats": [
     "3D GOLD ₹345",
@@ -806,6 +816,15 @@
     "GOLD ₹235"
    ]
   },
+  "Avengers: Doomsday | Miraj Cinemas: Raghavendra, Malkajgiri | 3D | (no label)": {
+   "dates": [
+    "2026-12-24"
+   ],
+   "seats": [
+    "3D EXECUTIVEP ₹225",
+    "3D GOLD ₹285"
+   ]
+  },
   "Avengers: Doomsday | Miraj Cinemas: Raghavendra, Malkajgiri | MS INFVSN 3D | (no label)": {
    "dates": [
     "2026-12-22",
@@ -1091,7 +1110,8 @@
   "Avengers: Doomsday | PVR: Central Mall, Panjagutta | MS INFVSN 2D | (no label)": {
    "dates": [
     "2026-12-22",
-    "2026-12-23"
+    "2026-12-23",
+    "2026-12-24"
    ],
    "seats": [
     "CLASSIC ₹295"
