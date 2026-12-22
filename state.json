@@ -426,7 +426,8 @@
   "Avengers: Doomsday | Cinepolis: Lulu Mall, Hyderabad | MS INFVSN 3D | 2K LASER DOLBY 7.1": {
    "dates": [
     "2026-12-22",
-    "2026-12-23"
+    "2026-12-23",
+    "2026-12-24"
    ],
    "seats": [
     "NORMAL ₹345",
@@ -534,6 +535,15 @@
     "3D LOWER BALCONY ₹280",
     "3D SECOND CLASS ₹130",
     "3D UPPER BALCONY ₹280"
+   ]
+  },
+  "Avengers: Doomsday | GPR Multiplex: Nizampet, Hyderabad | 3D | (no label)": {
+   "dates": [
+    "2026-12-22"
+   ],
+   "seats": [
+    "3D GOLD ₹325",
+    "3D RECLINER ₹380"
    ]
   },
   "Avengers: Doomsday | GPR Multiplex: Nizampet, Hyderabad | 3D | Dolby Atmos": {
@@ -977,7 +987,8 @@
   },
   "Avengers: Doomsday | Movietime Cinemas: SKY Mall, Erragadda X Road | 3D | DOLBY 7.1": {
    "dates": [
-    "2026-12-22"
+    "2026-12-22",
+    "2026-12-23"
    ],
    "seats": [
     "3D GOLD ₹345",
@@ -1788,7 +1799,8 @@
   "Dune: Part Three | Cinepolis: Mantra Mall, Attapur | 2D | (no label)": {
    "dates": [
     "2026-12-22",
-    "2026-12-23"
+    "2026-12-23",
+    "2026-12-24"
    ],
    "seats": [
     "NORMAL ₹295",
