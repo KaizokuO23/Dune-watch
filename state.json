@@ -643,7 +643,8 @@
   "Avengers: Doomsday | INOX: SMR Vinay Metro Mall, Dolby ATMOS: Miyapur | 3D | (no label)": {
    "dates": [
     "2026-12-22",
-    "2026-12-23"
+    "2026-12-23",
+    "2026-12-24"
    ],
    "seats": [
     "CLASSIC ROWS ₹345",
@@ -920,7 +921,8 @@
   "Avengers: Doomsday | PVR ICON: Hitech, Madhapur, Hyderabad | 3D | ATMOS": {
    "dates": [
     "2026-12-22",
-    "2026-12-23"
+    "2026-12-23",
+    "2026-12-24"
    ],
    "seats": [
     "CLASSIC ₹345",
@@ -1121,7 +1123,8 @@
   "Avengers: Doomsday | PVR: Irrum Manzil, Hyderabad | MS INFVSN 2D | (no label)": {
    "dates": [
     "2026-12-22",
-    "2026-12-23"
+    "2026-12-23",
+    "2026-12-24"
    ],
    "seats": [
     "CLASSIC ₹295",
@@ -1718,6 +1721,15 @@
     "ROYALE ₹354"
    ]
   },
+  "Dune: Part Three | INOX: GSM Mall, Hyderabad | 2D | (no label)": {
+   "dates": [
+    "2026-12-24"
+   ],
+   "seats": [
+    "EXECUTIVE ₹295",
+    "ROYAL ₹354"
+   ]
+  },
   "Dune: Part Three | INOX: GSM Mall, Hyderabad | 2D | ATMOS": {
    "dates": [
     "2026-12-22",
@@ -1741,7 +1753,8 @@
   "Dune: Part Three | INOX: Odeon 4K, LASER, ATMOS, DTS-X: RTC X Roads | 2D | ATMOS": {
    "dates": [
     "2026-12-22",
-    "2026-12-23"
+    "2026-12-23",
+    "2026-12-24"
    ],
    "seats": [
     "CLASSIC ROWS ₹295",
@@ -1762,7 +1775,8 @@
   "Dune: Part Three | INOX: SMR Vinay Metro Mall, Dolby ATMOS: Miyapur | 2D | (no label)": {
    "dates": [
     "2026-12-22",
-    "2026-12-23"
+    "2026-12-23",
+    "2026-12-24"
    ],
    "seats": [
     "CLASSIC ROWS ₹295",
@@ -1774,7 +1788,8 @@
   "Dune: Part Three | INOX: Sattva Necklace Mall, Kavadiguda | 2D | Atmos": {
    "dates": [
     "2026-12-22",
-    "2026-12-23"
+    "2026-12-23",
+    "2026-12-24"
    ],
    "seats": [
     "Executive ₹295",
@@ -1855,7 +1870,8 @@
   "Dune: Part Three | PVR ICON: Hitech, Madhapur, Hyderabad | 2D | (no label)": {
    "dates": [
     "2026-12-22",
-    "2026-12-23"
+    "2026-12-23",
+    "2026-12-24"
    ],
    "seats": [
     "CLASSIC ₹295",
@@ -1953,6 +1969,14 @@
    "seats": [
     "CLASSIC ₹295",
     "RECLINER ₹354"
+   ]
+  },
+  "Dune: Part Three | PVR: Next Galleria Mall, Panjagutta | 2D | (no label)": {
+   "dates": [
+    "2026-12-24"
+   ],
+   "seats": [
+    "CLASSIC ₹295"
    ]
   },
   "Dune: Part Three | PVR: Next Galleria Mall, Panjagutta | 2D | ATMOS": {
@@ -2171,6 +2195,12 @@
    "web_name": "avengers-doomsday-ms-infinity-vision-2d"
   },
   "ET00526287|20261223": {
+   "language": "English",
+   "movie": "Avengers: Doomsday",
+   "type": "MS INFVSN 2D",
+   "web_name": "avengers-doomsday-ms-infinity-vision-2d"
+  },
+  "ET00526287|20261224": {
    "language": "English",
    "movie": "Avengers: Doomsday",
    "type": "MS INFVSN 2D",
