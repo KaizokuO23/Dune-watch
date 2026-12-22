@@ -55,7 +55,7 @@ Tue 22 Dec, Wed 23 Dec, Thu 24 Dec, Fri 25 Dec, Sat 26 Dec, Sun 27 Dec, Mon 28 D
 | Avengers: Doomsday | Asian Radhika Multiplex: ECIL | 2D | 2K | 3D GOLD ₹325, GOLD ₹295 | Tue 22 Dec, Wed 23 Dec, Thu 24 Dec |
 | Avengers: Doomsday | CONNPLEX Luxuriance Cinemas: Mpm Mall, Banjara Hil | 3D | DOLBY 7.1 | 3D LOUNGER ₹325, 3D MILLER ₹325 | Tue 22 Dec, Wed 23 Dec, Thu 24 Dec |
 | Avengers: Doomsday | Cinepolis: CCPL Mall Malkajgiri, Hyderabad | 2D | (no label) | EXECUTIVE ₹295, PREMIUM ₹295 | Tue 22 Dec, Wed 23 Dec |
-| Avengers: Doomsday | Cinepolis: CCPL Mall Malkajgiri, Hyderabad | 3D | (no label) | EXECUTIVE ₹345, PREMIUM ₹345 | Tue 22 Dec, Wed 23 Dec |
+| Avengers: Doomsday | Cinepolis: CCPL Mall Malkajgiri, Hyderabad | 3D | (no label) | EXECUTIVE ₹345, PREMIUM ₹345 | Tue 22 Dec, Wed 23 Dec, Thu 24 Dec |
 | Avengers: Doomsday | Cinepolis: DSL Virtue Mall Uppal, Hyderabad | 2D | (no label) | EXECUTIVE ₹295, NORMAL ₹295, VIP ₹354 | Tue 22 Dec, Wed 23 Dec |
 | Avengers: Doomsday | Cinepolis: DSL Virtue Mall Uppal, Hyderabad | 3D | (no label) | EXECUTIVE ₹345, NORMAL ₹345, VIP ₹400 | Tue 22 Dec, Wed 23 Dec |
 | Avengers: Doomsday | Cinepolis: DSL Virtue Mall Uppal, Hyderabad | MS INFVSN 3D | (no label) | EXECUTIVE ₹345, NORMAL ₹345, VIP ₹400 | Tue 22 Dec, Wed 23 Dec |
@@ -68,7 +68,7 @@ Tue 22 Dec, Wed 23 Dec, Thu 24 Dec, Fri 25 Dec, Sat 26 Dec, Sun 27 Dec, Mon 28 D
 | Avengers: Doomsday | Cinepolis: TNR North City, Suchitra, Hyderabad | MS INFVSN 2D | 2K LASER DOLBY 7.1 | EXECUTIVE ₹295, VIP ₹354 | Tue 22 Dec, Wed 23 Dec |
 | Avengers: Doomsday | Cinepolis: TNR North City, Suchitra, Hyderabad | MS INFVSN 3D | 2K LASER DOLBY 7.1 | EXECUTIVE ₹345, VIP ₹400 | Tue 22 Dec, Wed 23 Dec |
 | Avengers: Doomsday | Cinepolis: TNR North City, Suchitra, Hyderabad | MS INFVSN 3D | MACRO XE | EXECUTIVE ₹345 | Tue 22 Dec, Wed 23 Dec |
-| Avengers: Doomsday | Cineverse Multiplex: Uppal | 3D | 2K DOLBY | 3D GOLD ₹345, 3D PLATINUM SOFA ₹404 | Tue 22 Dec, Wed 23 Dec |
+| Avengers: Doomsday | Cineverse Multiplex: Uppal | 3D | 2K DOLBY | 3D GOLD ₹345, 3D PLATINUM SOFA ₹404 | Tue 22 Dec, Wed 23 Dec, Thu 24 Dec |
 | Avengers: Doomsday | Cineverse Multiplex: Uppal | MS INFVSN 2D | 4K RGB LASER LARGE SCREEN DOLBY 7.1 | GOLD ₹295, PLATINUM SOFA ₹354 | Tue 22 Dec, Wed 23 Dec |
 | Avengers: Doomsday | Cineverse Multiplex: Uppal | MS INFVSN 3D | 4K RGB LASER LARGE SCREEN DOLBY ATMOS | 3D GOLD ₹345, 3D PLATINUM SOFA ₹404 | Tue 22 Dec, Wed 23 Dec |
 | Avengers: Doomsday | Devi 70MM 4K Laser & Dolby Atmos: RTC X Roads | 3D | 4K DOLBY ATMOS | 3D FIRST CLASS ₹180, 3D LOWER BALCONY ₹280, 3D SECOND CLASS ₹130, 3D UPPER BALCONY ₹280 | Tue 22 Dec, Wed 23 Dec, Thu 24 Dec |
@@ -187,13 +187,13 @@ Tue 22 Dec, Wed 23 Dec, Thu 24 Dec, Fri 25 Dec, Sat 26 Dec, Sun 27 Dec, Mon 28 D
 | Dune: Part Three | Asian Cineplanet Multiplex: Kompally | 2D | SCREEN 3 | GOLD ₹200, GOLD ₹250 | Tue 22 Dec, Wed 23 Dec |
 | Dune: Part Three | Asian Cineplanet Multiplex: Kompally | 2D | SCREEN 4 | GOLD ₹250 | Tue 22 Dec, Wed 23 Dec, Thu 24 Dec, Fri 25 Dec, Sat 26 Dec, Sun 27 Dec |
 | Dune: Part Three | Asian M Cube Mall: Attapur | 2D | DOLBY 7.1 | GOLD ₹250 | Tue 22 Dec, Wed 23 Dec |
-| Dune: Part Three | Cinepolis: CCPL Mall Malkajgiri, Hyderabad | 2D | (no label) | EXECUTIVE ₹225, PREMIUM ₹225 | Tue 22 Dec, Wed 23 Dec |
+| Dune: Part Three | Cinepolis: CCPL Mall Malkajgiri, Hyderabad | 2D | (no label) | EXECUTIVE ₹225, PREMIUM ₹225 | Tue 22 Dec, Wed 23 Dec, Thu 24 Dec |
 | Dune: Part Three | Cinepolis: DSL Virtue Mall Uppal, Hyderabad | 2D | (no label) | EXECUTIVE ₹295, NORMAL ₹295, VIP ₹354 | Tue 22 Dec, Wed 23 Dec |
-| Dune: Part Three | Cinepolis: Lulu Mall, Hyderabad | 2D | 2K LASER DOLBY 7.1 | NORMAL ₹295, VIP ₹354 | Tue 22 Dec, Wed 23 Dec |
+| Dune: Part Three | Cinepolis: Lulu Mall, Hyderabad | 2D | 2K LASER DOLBY 7.1 | NORMAL ₹295, VIP ₹354 | Tue 22 Dec, Wed 23 Dec, Thu 24 Dec |
 | Dune: Part Three | Cinepolis: Mantra Mall, Attapur | 2D | (no label) | NORMAL ₹295, VIP ₹354 | Tue 22 Dec, Wed 23 Dec, Thu 24 Dec |
 | Dune: Part Three | Cinepolis: TNR North City, Suchitra, Hyderabad | 2D | 2K LASER DOLBY 7.1 | EXECUTIVE ₹295, VIP ₹354 | Tue 22 Dec, Wed 23 Dec |
 | Dune: Part Three | Cinepolis: TNR North City, Suchitra, Hyderabad | 2D | MACRO XE | EXECUTIVE ₹295 | Tue 22 Dec, Wed 23 Dec |
-| Dune: Part Three | Cineverse Multiplex: Uppal | 2D | 2K DOLBY | GOLD ₹295, PLATINUM SOFA ₹350 | Tue 22 Dec, Wed 23 Dec |
+| Dune: Part Three | Cineverse Multiplex: Uppal | 2D | 2K DOLBY | GOLD ₹295, PLATINUM SOFA ₹350 | Tue 22 Dec, Wed 23 Dec, Thu 24 Dec |
 | Dune: Part Three | GPR Multiplex: Nizampet, Hyderabad | 2D | (no label) | GOLD ₹295, RECLINER ₹350 | Tue 22 Dec, Wed 23 Dec |
 | Dune: Part Three | INOX GVK One, Banjara Hills: Hyderabad | 2D | (no label) | Executive ₹295, Royal ₹354 | Tue 22 Dec, Wed 23 Dec, Thu 24 Dec |
 | Dune: Part Three | INOX: Ashoka One, 4K LASER Dolby ATMOS: Kukatpally | 2D | (no label) | EXECUTIVE ₹295, ROYALE ₹354 | Tue 22 Dec, Wed 23 Dec, Thu 24 Dec |
