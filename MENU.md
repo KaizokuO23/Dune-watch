@@ -41,7 +41,7 @@ Tue 22 Dec, Wed 23 Dec, Thu 24 Dec, Fri 25 Dec, Sat 26 Dec, Sun 27 Dec, Mon 28 D
 | Avengers: Doomsday | Aparna Cinemas: Nallagandla | 2D | VIP SCREEN | GOLD ₹350 | Tue 22 Dec, Wed 23 Dec |
 | Avengers: Doomsday | Aparna Cinemas: Shamshabad | 2D | Infinity Vision Dolby Atmos | CLASSIC ₹295, GOLD ₹350, LOUNGES ₹295 | Tue 22 Dec, Wed 23 Dec |
 | Avengers: Doomsday | Aparna Cinemas: Shamshabad | 2D | Largescreen Atms | CLASSIC ₹295, GOLD ₹350, LOUNGES ₹295 | Tue 22 Dec, Wed 23 Dec |
-| Avengers: Doomsday | Aparna Cinemas: Shamshabad | 2D | VIP SCREEN | GOLD ₹350 | Tue 22 Dec, Wed 23 Dec |
+| Avengers: Doomsday | Aparna Cinemas: Shamshabad | 2D | VIP SCREEN | GOLD ₹350 | Tue 22 Dec, Wed 23 Dec, Thu 24 Dec |
 | Avengers: Doomsday | Asian Cinemart: RC Puram | 2D | 4K DOLBY 7.1 | PLATINUM ₹295, SOFA ₹330 | Tue 22 Dec, Wed 23 Dec |
 | Avengers: Doomsday | Asian Cineplanet Multiplex: Kompally | 3D | SCREEN 1 | 3D GOLD ₹325 | Tue 22 Dec, Wed 23 Dec |
 | Avengers: Doomsday | Asian Cineplanet Multiplex: Kompally | 3D | SCREEN 3 | 3D GOLD ₹325 | Tue 22 Dec, Wed 23 Dec |
@@ -169,7 +169,7 @@ Tue 22 Dec, Wed 23 Dec, Thu 24 Dec, Fri 25 Dec, Sat 26 Dec, Sun 27 Dec, Mon 28 D
 | Dune: Part Three | ART CINEMAS: Vanasthalipuram | 2D | 4K ATMOS | GOLD ₹295, RECLINERS ₹350 | Tue 22 Dec |
 | Dune: Part Three | ART CINEMAS: Vanasthalipuram | EPIQ | EPIQ | GOLD ₹295, LOUNGERS ₹295, RECLINERS ₹350 | Tue 22 Dec |
 | Dune: Part Three | Aparna Cinemas: Nallagandla | 2D | 4K DOLBY ATMOS | EXECUTIVE ₹295, GOLD ₹350 | Tue 22 Dec, Wed 23 Dec, Thu 24 Dec |
-| Dune: Part Three | Aparna Cinemas: Shamshabad | 2D | Barco Dolby 7.1 | CLASSIC ₹295, GOLD ₹350 | Tue 22 Dec, Wed 23 Dec |
+| Dune: Part Three | Aparna Cinemas: Shamshabad | 2D | Barco Dolby 7.1 | CLASSIC ₹295, GOLD ₹350 | Tue 22 Dec, Wed 23 Dec, Thu 24 Dec |
 | Dune: Part Three | Aparna Cinemas: Shamshabad | 2D | Largescreen Atms | CLASSIC ₹295, GOLD ₹350, LOUNGES ₹295 | Tue 22 Dec, Wed 23 Dec, Thu 24 Dec |
 | Dune: Part Three | Asian Cinemart: RC Puram | 2D | 4K DOLBY 7.1 | PLATINUM ₹250, SOFA ₹300 | Tue 22 Dec, Wed 23 Dec |
 | Dune: Part Three | Asian Cineplanet Multiplex: Kompally | 2D | SCREEN 1 | GOLD ₹250 | Tue 22 Dec |

@@ -218,7 +218,8 @@
   "Avengers: Doomsday | Aparna Cinemas: Shamshabad | 2D | VIP SCREEN": {
    "dates": [
     "2026-12-22",
-    "2026-12-23"
+    "2026-12-23",
+    "2026-12-24"
    ],
    "seats": [
     "GOLD ₹350"
@@ -1528,7 +1529,8 @@
   "Dune: Part Three | Aparna Cinemas: Shamshabad | 2D | Barco Dolby 7.1": {
    "dates": [
     "2026-12-22",
-    "2026-12-23"
+    "2026-12-23",
+    "2026-12-24"
    ],
    "seats": [
     "CLASSIC ₹295",
@@ -2086,6 +2088,12 @@
    "type": "2D",
    "web_name": "avengers-doomsday"
   },
+  "ET00439706|20261224": {
+   "language": "English",
+   "movie": "Avengers: Doomsday",
+   "type": "2D",
+   "web_name": "avengers-doomsday"
+  },
   "ET00491771|20261222": {
    "language": "English",
    "movie": "Dune: Part Three",
@@ -2439,6 +2447,10 @@
   "ET00439706|AMBH|20261222|124298": {
    "open": true,
    "what": "[AMB Gachibowli] Avengers: Doomsday · AMB Cinemas: Gachibowli · Tue 22 Dec 04:00 PM · 2D · BARCO FLAGSHIP  DOLBY ATMOS"
+  },
+  "ET00439706|AMBH|20261222|124300": {
+   "open": true,
+   "what": "[AMB Gachibowli] Avengers: Doomsday · AMB Cinemas: Gachibowli · Tue 22 Dec 10:10 PM · 2D · BARCO FLAGSHIP  DOLBY ATMOS"
   },
   "ET00439706|AMBH|20261223|124330": {
    "open": true,
