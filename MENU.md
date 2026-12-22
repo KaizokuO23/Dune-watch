@@ -37,8 +37,8 @@ Tue 22 Dec, Wed 23 Dec, Thu 24 Dec, Fri 25 Dec, Sat 26 Dec, Sun 27 Dec, Mon 28 D
 | Avengers: Doomsday | ART CINEMAS: Vanasthalipuram | 3D | 4K ATMOS | 3D GOLD ₹325, 3D RECLINERS ₹380 | Tue 22 Dec |
 | Avengers: Doomsday | ART CINEMAS: Vanasthalipuram | MS INFVSN 3D | EPIQ | 3D GOLD ₹345, 3D LOUNGERS ₹345, 3D RECLINERS ₹400 | Tue 22 Dec, Wed 23 Dec |
 | Avengers: Doomsday | Aparna Cinemas: Nallagandla | 2D | 4K DOLBY ATMOS | EXECUTIVE ₹295, GOLD ₹350 | Tue 22 Dec, Wed 23 Dec |
-| Avengers: Doomsday | Aparna Cinemas: Nallagandla | 2D | INFINITY VISION DOLBY ATMOS | EXECUTIVE ₹295, GOLD ₹350, LOUNGES ₹295 | Tue 22 Dec, Wed 23 Dec |
-| Avengers: Doomsday | Aparna Cinemas: Nallagandla | 2D | VIP SCREEN | GOLD ₹350 | Tue 22 Dec, Wed 23 Dec |
+| Avengers: Doomsday | Aparna Cinemas: Nallagandla | 2D | INFINITY VISION DOLBY ATMOS | EXECUTIVE ₹295, GOLD ₹350, LOUNGES ₹295 | Tue 22 Dec, Wed 23 Dec, Thu 24 Dec |
+| Avengers: Doomsday | Aparna Cinemas: Nallagandla | 2D | VIP SCREEN | GOLD ₹350 | Tue 22 Dec, Wed 23 Dec, Thu 24 Dec |
 | Avengers: Doomsday | Aparna Cinemas: Shamshabad | 2D | Infinity Vision Dolby Atmos | CLASSIC ₹295, GOLD ₹350, LOUNGES ₹295 | Tue 22 Dec, Wed 23 Dec |
 | Avengers: Doomsday | Aparna Cinemas: Shamshabad | 2D | Largescreen Atms | CLASSIC ₹295, GOLD ₹350, LOUNGES ₹295 | Tue 22 Dec, Wed 23 Dec |
 | Avengers: Doomsday | Aparna Cinemas: Shamshabad | 2D | VIP SCREEN | GOLD ₹350 | Tue 22 Dec, Wed 23 Dec, Thu 24 Dec |
