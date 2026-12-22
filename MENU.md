@@ -94,7 +94,7 @@ Tue 22 Dec, Wed 23 Dec, Thu 24 Dec, Fri 25 Dec, Sat 26 Dec, Sun 27 Dec, Mon 28 D
 | Avengers: Doomsday | Miraj Cinemas: A2A Central Mall, Balanagar | 2D | (no label) | EXECUTIVE ₹295 | Tue 22 Dec, Wed 23 Dec, Thu 24 Dec |
 | Avengers: Doomsday | Miraj Cinemas: A2A Central Mall, Balanagar | MS INFVSN 3D | (no label) | 3D EXECUTIVE ₹345, 3D GOLD ₹400 | Tue 22 Dec, Wed 23 Dec, Thu 24 Dec |
 | Avengers: Doomsday | Miraj Cinemas: A2A Central Mall, Balanagar | MS INFVSN 3D | Atmos | 3D EXECUTIVE ₹345, 3D GOLD ₹400 | Tue 22 Dec, Wed 23 Dec |
-| Avengers: Doomsday | Miraj Cinemas: Anand Mall and Movies, Narsingi | 3D | (no label) | 3D EXECUTIVE ₹345, 3D SOFA ₹345 | Tue 22 Dec, Wed 23 Dec |
+| Avengers: Doomsday | Miraj Cinemas: Anand Mall and Movies, Narsingi | 3D | (no label) | 3D EXECUTIVE ₹345, 3D SOFA ₹345 | Tue 22 Dec, Wed 23 Dec, Thu 24 Dec |
 | Avengers: Doomsday | Miraj Cinemas: CineTown, Miyapur | 2D | (no label) | EXECUTIVE ₹175, EXECUTIVEP ₹175, GOLD ₹235 | Tue 22 Dec, Wed 23 Dec |
 | Avengers: Doomsday | Miraj Cinemas: CineTown, Miyapur | MS INFVSN 3D | (no label) | 3D EXECUTIVE ₹225, 3D EXECUTIVEP ₹225, 3D GOLD ₹285 | Tue 22 Dec, Wed 23 Dec |
 | Avengers: Doomsday | Miraj Cinemas: Geeta, Chandanagar | 2D | (no label) | EXECUTIVE ₹295, GOLD ₹350 | Tue 22 Dec, Wed 23 Dec, Thu 24 Dec |
@@ -116,8 +116,8 @@ Tue 22 Dec, Wed 23 Dec, Thu 24 Dec, Fri 25 Dec, Sat 26 Dec, Sun 27 Dec, Mon 28 D
 | Avengers: Doomsday | PVR ICON: Hitech, Madhapur, Hyderabad | 3D | (no label) | CLASSIC ₹345, RECLINER ₹404 | Tue 22 Dec, Wed 23 Dec |
 | Avengers: Doomsday | PVR ICON: Hitech, Madhapur, Hyderabad | 3D | ATMOS | CLASSIC ₹345, RECLINER ₹404 | Tue 22 Dec, Wed 23 Dec, Thu 24 Dec |
 | Avengers: Doomsday | PVR Lakeshore PXL 4K Laser ATMOS DTS-X Y Junction | 2D | (no label) | CLASSIC ROWS ₹295, LOUNGER ROWS ₹354, PRIME ROWS ₹295, RECLINER ROWS ₹354 | Tue 22 Dec, Wed 23 Dec |
-| Avengers: Doomsday | PVR Lakeshore PXL 4K Laser ATMOS DTS-X Y Junction | 3D | (no label) | CLASSIC ROWS ₹345, LOUNGER ROWS ₹404, PRIME ROWS ₹345, RECLINER ROWS ₹404 | Tue 22 Dec, Wed 23 Dec |
-| Avengers: Doomsday | PVR Lakeshore PXL 4K Laser ATMOS DTS-X Y Junction | MS INFVSN 3D | PXL | CLASSIC ROWS ₹359, LOUNGER ROWS ₹418, PRIME ROWS ₹359, RECLINER ROWS ₹418 | Tue 22 Dec, Wed 23 Dec |
+| Avengers: Doomsday | PVR Lakeshore PXL 4K Laser ATMOS DTS-X Y Junction | 3D | (no label) | CLASSIC ROWS ₹345, LOUNGER ROWS ₹404, PRIME ROWS ₹345, RECLINER ROWS ₹404 | Tue 22 Dec, Wed 23 Dec, Thu 24 Dec |
+| Avengers: Doomsday | PVR Lakeshore PXL 4K Laser ATMOS DTS-X Y Junction | MS INFVSN 3D | PXL | CLASSIC ROWS ₹359, LOUNGER ROWS ₹418, PRIME ROWS ₹359, RECLINER ROWS ₹418 | Tue 22 Dec, Wed 23 Dec, Thu 24 Dec |
 | Avengers: Doomsday | PVR Superplex Inorbit: LUXE, PXL, 4DX: Cyberabad | 2D | (no label) | CLASSIC ₹295 | Tue 22 Dec, Wed 23 Dec |
 | Avengers: Doomsday | PVR Superplex Inorbit: LUXE, PXL, 4DX: Cyberabad | 2D | LUXE | ROYAL ROWS ₹708 | Tue 22 Dec, Wed 23 Dec |
 | Avengers: Doomsday | PVR Superplex Inorbit: LUXE, PXL, 4DX: Cyberabad | 3D | (no label) | CLASSIC ₹345 | Tue 22 Dec, Wed 23 Dec |
