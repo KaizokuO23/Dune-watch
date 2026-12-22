@@ -215,7 +215,7 @@ Tue 22 Dec, Wed 23 Dec, Thu 24 Dec, Fri 25 Dec, Sat 26 Dec, Sun 27 Dec, Mon 28 D
 | Dune: Part Three | PVR: Next Galleria Mall, Panjagutta | 2D | (no label) | CLASSIC ₹295 | Thu 24 Dec |
 | Dune: Part Three | PVR: Next Galleria Mall, Panjagutta | 2D | ATMOS | CLASSIC ₹295, RECLINER ₹354 | Tue 22 Dec, Wed 23 Dec |
 | Dune: Part Three | PVR: Nexus Mall Kukatpally, Hyderabad | 2D | (no label) | CLASSIC ₹295, RECLINER ₹354 | Tue 22 Dec, Wed 23 Dec |
-| Dune: Part Three | PVR: Nexus Mall Kukatpally, Hyderabad | 4DX | 4DX | 4DX ₹413 | Tue 22 Dec, Wed 23 Dec |
+| Dune: Part Three | PVR: Nexus Mall Kukatpally, Hyderabad | 4DX | 4DX | 4DX ₹413 | Tue 22 Dec, Wed 23 Dec, Thu 24 Dec |
 | Dune: Part Three | PVR: Preston, Gachibowli Hyderabad | 2D | ATMOS | CLASSIC ₹295 | Tue 22 Dec, Wed 23 Dec, Thu 24 Dec |
 | Dune: Part Three | PVR: RK Cineplex, Hyderabad | 2D | (no label) | CLASSIC ₹295, RECLINER ₹354 | Tue 22 Dec, Wed 23 Dec |
 | Dune: Part Three | Platinum Movietime Cinema: Gachibowli SLN Terminus | 2D | RECLINER | RECLINER ₹350 | Tue 22 Dec, Wed 23 Dec |
