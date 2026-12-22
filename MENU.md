@@ -21,7 +21,8 @@ Tue 22 Dec, Wed 23 Dec, Thu 24 Dec, Fri 25 Dec, Sat 26 Dec, Sun 27 Dec, Mon 28 D
 
 | Movie | Theatre | Type | Screen | Seat classes | Dates |
 |---|---|---|---|---|---|
-| Avengers: Doomsday | AAA Cinemas: Ameerpet | 2D | LASER DOLBY DIGITAL 7.1 | GOLD ₹295, SEMI RECLINERS ₹350 | Tue 22 Dec, Wed 23 Dec |
+| Avengers: Doomsday | AAA Cinemas: Ameerpet | 2D | LASER DOLBY DIGITAL 7.1 | GOLD ₹295, SEMI RECLINERS ₹350 | Tue 22 Dec, Wed 23 Dec, Thu 24 Dec |
+| Avengers: Doomsday | AAA Cinemas: Ameerpet | 2D | LED SCREEN DOLBY ATMOS | GOLD ₹295, SEMI RECLINERS ₹350 | Thu 24 Dec |
 | Avengers: Doomsday | AAA Cinemas: Ameerpet | MS INFVSN 2D | LASER DOLBY ATMOS | GOLD ₹295, LOUNGERS ₹295, RECLINER ₹350 | Tue 22 Dec, Wed 23 Dec |
 | Avengers: Doomsday | ALLU Cinemas: Kokapet | DOLBY CINEMA 3D | DOLBY CINEMA | 3D DIRECTOR CHOICE ₹450, 3D GOLD ₹395, 3D GOLD. ₹395, 3D PLATINUM ₹450, DIRECTOR CHOICE ₹450, GOLD ₹395, GOLD. ₹395, PLATINUM ₹450 | Tue 22 Dec, Wed 23 Dec, Thu 24 Dec, Fri 25 Dec, Sat 26 Dec, Sun 27 Dec |
 | Avengers: Doomsday | ALLU Cinemas: Kokapet | MS INFVSN 2D | LASER 4K ATMOS | GOLD ₹295, PLATINUM ₹350 | Tue 22 Dec, Wed 23 Dec |
@@ -44,7 +45,8 @@ Tue 22 Dec, Wed 23 Dec, Thu 24 Dec, Fri 25 Dec, Sat 26 Dec, Sun 27 Dec, Mon 28 D
 | Avengers: Doomsday | Aparna Cinemas: Shamshabad | 2D | Infinity Vision Dolby Atmos | CLASSIC ₹295, GOLD ₹350, LOUNGES ₹295 | Tue 22 Dec, Wed 23 Dec |
 | Avengers: Doomsday | Aparna Cinemas: Shamshabad | 2D | Largescreen Atms | CLASSIC ₹295, GOLD ₹350, LOUNGES ₹295 | Tue 22 Dec, Wed 23 Dec |
 | Avengers: Doomsday | Aparna Cinemas: Shamshabad | 2D | VIP SCREEN | GOLD ₹350 | Tue 22 Dec, Wed 23 Dec, Thu 24 Dec |
-| Avengers: Doomsday | Asian Cinemart: RC Puram | 2D | 4K DOLBY 7.1 | PLATINUM ₹295, SOFA ₹330 | Tue 22 Dec, Wed 23 Dec |
+| Avengers: Doomsday | Asian Cinemart: RC Puram | 2D | 4K DOLBY 7.1 | PLATINUM ₹295, SOFA ₹330 | Tue 22 Dec, Wed 23 Dec, Thu 24 Dec |
+| Avengers: Doomsday | Asian Cineplanet Multiplex: Kompally | 2D | SCREEN 3 | GOLD ₹295 | Thu 24 Dec |
 | Avengers: Doomsday | Asian Cineplanet Multiplex: Kompally | 3D | SCREEN 1 | 3D GOLD ₹325 | Tue 22 Dec, Wed 23 Dec |
 | Avengers: Doomsday | Asian Cineplanet Multiplex: Kompally | 3D | SCREEN 3 | 3D GOLD ₹325 | Tue 22 Dec, Wed 23 Dec |
 | Avengers: Doomsday | Asian M Cube Mall: Attapur | 3D | 4K DOLBY ATMOS | 3D GOLD ₹325, 3D RECLINERS ₹380 | Tue 22 Dec, Wed 23 Dec |
@@ -163,7 +165,7 @@ Tue 22 Dec, Wed 23 Dec, Thu 24 Dec, Fri 25 Dec, Sat 26 Dec, Sun 27 Dec, Mon 28 D
 | Avengers: Doomsday | UK Cineplex: Nacharam, Hyderabad | 2D | (no label) | Gold ₹295, Recliner ₹350, Silver ₹295 | Tue 22 Dec, Wed 23 Dec |
 | Avengers: Doomsday | UK Cineplex: Nacharam, Hyderabad | 3D | (no label) | Gold ₹325, Silver ₹325 | Tue 22 Dec, Wed 23 Dec |
 | Dune: Part Three | AAA Cinemas: Ameerpet | 2D | LASER DOLBY ATMOS | GOLD ₹250, LOUNGERS ₹250, RECLINER ₹350 | Tue 22 Dec, Wed 23 Dec |
-| Dune: Part Three | AAA Cinemas: Ameerpet | 2D | LED SCREEN DOLBY ATMOS | GOLD ₹250, SEMI RECLINERS ₹300 | Tue 22 Dec, Wed 23 Dec |
+| Dune: Part Three | AAA Cinemas: Ameerpet | 2D | LED SCREEN DOLBY ATMOS | GOLD ₹250, SEMI RECLINERS ₹300 | Tue 22 Dec, Wed 23 Dec, Thu 24 Dec |
 | Dune: Part Three | ALLU Cinemas: Kokapet | 2D | LASER 4K ATMOS | GOLD ₹295, PLATINUM ₹350 | Tue 22 Dec, Wed 23 Dec, Thu 24 Dec |
 | Dune: Part Three | ALLU Cinemas: Kokapet | DOLBY CINEMA 2D | DOLBY CINEMA | DIRECTOR CHOICE ₹350, GOLD ₹295, GOLD. ₹295, PLATINUM ₹350 | Tue 22 Dec, Wed 23 Dec, Thu 24 Dec |
 | Dune: Part Three | AMB Cinemas: Gachibowli | 2D | BARCO FLAGSHIP  DOLBY ATMOS | GOLD ₹295, LOUNGERS ₹295, PLATINUM ₹350 | Tue 22 Dec, Wed 23 Dec, Thu 24 Dec |
@@ -174,11 +176,11 @@ Tue 22 Dec, Wed 23 Dec, Thu 24 Dec, Fri 25 Dec, Sat 26 Dec, Sun 27 Dec, Mon 28 D
 | Dune: Part Three | Aparna Cinemas: Nallagandla | 2D | 4K DOLBY ATMOS | EXECUTIVE ₹295, GOLD ₹350 | Tue 22 Dec, Wed 23 Dec, Thu 24 Dec |
 | Dune: Part Three | Aparna Cinemas: Shamshabad | 2D | Barco Dolby 7.1 | CLASSIC ₹295, GOLD ₹350 | Tue 22 Dec, Wed 23 Dec, Thu 24 Dec |
 | Dune: Part Three | Aparna Cinemas: Shamshabad | 2D | Largescreen Atms | CLASSIC ₹295, GOLD ₹350, LOUNGES ₹295 | Tue 22 Dec, Wed 23 Dec, Thu 24 Dec |
-| Dune: Part Three | Asian Cinemart: RC Puram | 2D | 4K DOLBY 7.1 | PLATINUM ₹250, SOFA ₹300 | Tue 22 Dec, Wed 23 Dec |
+| Dune: Part Three | Asian Cinemart: RC Puram | 2D | 4K DOLBY 7.1 | PLATINUM ₹250, SOFA ₹300 | Tue 22 Dec, Wed 23 Dec, Thu 24 Dec |
 | Dune: Part Three | Asian Cineplanet Multiplex: Kompally | 2D | SCREEN 1 | GOLD ₹250 | Tue 22 Dec |
 | Dune: Part Three | Asian Cineplanet Multiplex: Kompally | 2D | SCREEN 2 | GOLD ₹200, GOLD ₹250 | Tue 22 Dec, Wed 23 Dec |
 | Dune: Part Three | Asian Cineplanet Multiplex: Kompally | 2D | SCREEN 3 | GOLD ₹200, GOLD ₹250 | Tue 22 Dec, Wed 23 Dec |
-| Dune: Part Three | Asian Cineplanet Multiplex: Kompally | 2D | SCREEN 4 | GOLD ₹250 | Tue 22 Dec, Wed 23 Dec |
+| Dune: Part Three | Asian Cineplanet Multiplex: Kompally | 2D | SCREEN 4 | GOLD ₹250 | Tue 22 Dec, Wed 23 Dec, Thu 24 Dec |
 | Dune: Part Three | Asian M Cube Mall: Attapur | 2D | DOLBY 7.1 | GOLD ₹250 | Tue 22 Dec, Wed 23 Dec |
 | Dune: Part Three | Cinepolis: CCPL Mall Malkajgiri, Hyderabad | 2D | (no label) | EXECUTIVE ₹225, PREMIUM ₹225 | Tue 22 Dec, Wed 23 Dec |
 | Dune: Part Three | Cinepolis: DSL Virtue Mall Uppal, Hyderabad | 2D | (no label) | EXECUTIVE ₹295, NORMAL ₹295, VIP ₹354 | Tue 22 Dec, Wed 23 Dec |
@@ -200,14 +202,14 @@ Tue 22 Dec, Wed 23 Dec, Thu 24 Dec, Fri 25 Dec, Sat 26 Dec, Sun 27 Dec, Mon 28 D
 | Dune: Part Three | JP Cinemas: Chandanagar | 2D | DOLBY ATMOS RGB LASER | GOLD ₹250, RECLINER ₹300 | Tue 22 Dec, Wed 23 Dec |
 | Dune: Part Three | Miraj Cinemas: A2A Central Mall, Balanagar | 2D | (no label) | EXECUTIVE ₹295 | Thu 24 Dec |
 | Dune: Part Three | Miraj Cinemas: A2A Central Mall, Balanagar | 2D | Atmos | EXECUTIVE ₹295, GOLD ₹354 | Tue 22 Dec, Wed 23 Dec |
-| Dune: Part Three | Miraj Cinemas: Anand Mall and Movies, Narsingi | 2D | (no label) | EXECUTIVE ₹295 | Tue 22 Dec, Wed 23 Dec |
+| Dune: Part Three | Miraj Cinemas: Anand Mall and Movies, Narsingi | 2D | (no label) | EXECUTIVE ₹295, SOFA ₹295 | Tue 22 Dec, Wed 23 Dec, Thu 24 Dec |
 | Dune: Part Three | Miraj Cinemas: CineTown, Miyapur | 2D | (no label) | EXECUTIVE ₹175, EXECUTIVEP ₹175, GOLD ₹235 | Tue 22 Dec, Wed 23 Dec |
 | Dune: Part Three | Miraj Cinemas: Geeta, Chandanagar | 2D | (no label) | 3D EXECUTIVE ₹345, 3D GOLD ₹400, EXECUTIVE ₹295, GOLD ₹350 | Tue 22 Dec, Wed 23 Dec, Thu 24 Dec |
 | Dune: Part Three | Miraj Cinemas: Shalini Shivani, Kothapet | 2D | (no label) | EXECUTIVE ₹295 | Tue 22 Dec, Wed 23 Dec, Thu 24 Dec |
 | Dune: Part Three | MovieMax: AMR, ECIL Secunderabad | 2D | ATMOS | CLASSIC ₹250, PRIME ₹295, RECLINER ₹354 | Tue 22 Dec |
 | Dune: Part Three | PVR ICON: Hitech, Madhapur, Hyderabad | 2D | (no label) | CLASSIC ₹295, RECLINER ₹354 | Tue 22 Dec, Wed 23 Dec, Thu 24 Dec |
-| Dune: Part Three | PVR Lakeshore PXL 4K Laser ATMOS DTS-X Y Junction | 2D | (no label) | CLASSIC ROWS ₹295, LOUNGER ROWS ₹354, PRIME ROWS ₹295, RECLINER ROWS ₹354 | Tue 22 Dec, Wed 23 Dec |
-| Dune: Part Three | PVR Superplex Inorbit: LUXE, PXL, 4DX: Cyberabad | 2D | (no label) | CLASSIC ₹295 | Tue 22 Dec, Wed 23 Dec |
+| Dune: Part Three | PVR Lakeshore PXL 4K Laser ATMOS DTS-X Y Junction | 2D | (no label) | CLASSIC ROWS ₹295, LOUNGER ROWS ₹354, PRIME ROWS ₹295, RECLINER ROWS ₹354 | Tue 22 Dec, Wed 23 Dec, Thu 24 Dec |
+| Dune: Part Three | PVR Superplex Inorbit: LUXE, PXL, 4DX: Cyberabad | 2D | (no label) | CLASSIC ₹295 | Tue 22 Dec, Wed 23 Dec, Thu 24 Dec |
 | Dune: Part Three | PVR Superplex Inorbit: LUXE, PXL, 4DX: Cyberabad | 4DX | 4DX | CLASSIC ROWS ₹590 | Tue 22 Dec, Wed 23 Dec |
 | Dune: Part Three | PVR: Atrium Gachibowli, Hyderabad | 2D | ATMOS | CLASSIC ₹295, RECLINER ₹354 | Tue 22 Dec, Wed 23 Dec, Thu 24 Dec |
 | Dune: Part Three | PVR: Central Mall, Panjagutta | 2D | (no label) | CLASSIC ₹295, RECLINER ₹354 | Tue 22 Dec, Wed 23 Dec, Thu 24 Dec |
