@@ -821,7 +821,8 @@
   "Avengers: Doomsday | Miraj Cinemas: Shalini Shivani, Kothapet | MS INFVSN 3D | (no label)": {
    "dates": [
     "2026-12-22",
-    "2026-12-23"
+    "2026-12-23",
+    "2026-12-24"
    ],
    "seats": [
     "3D EXECUTIVE ₹345",
@@ -1251,7 +1252,8 @@
   "Avengers: Doomsday | PVR: RK Cineplex, Hyderabad | 3D | (no label)": {
    "dates": [
     "2026-12-22",
-    "2026-12-23"
+    "2026-12-23",
+    "2026-12-24"
    ],
    "seats": [
     "CLASSIC ₹345",
@@ -3129,6 +3131,10 @@
   "ET00526287|AMBH|20261223|124342": {
    "open": true,
    "what": "[AMB Gachibowli] Avengers: Doomsday · AMB Cinemas: Gachibowli · Wed 23 Dec 04:20 PM · MS INFVSN 2D · BARCO FLAGSHIP  DOLBY ATMOS"
+  },
+  "ET00526287|AMBH|20261223|124343": {
+   "open": true,
+   "what": "[AMB Gachibowli] Avengers: Doomsday · AMB Cinemas: Gachibowli · Wed 23 Dec 07:25 PM · MS INFVSN 2D · BARCO FLAGSHIP  DOLBY ATMOS"
   },
   "ET00526287|AMBH|20261223|124344": {
    "open": true,
