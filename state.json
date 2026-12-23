@@ -2104,6 +2104,7 @@
    "dates": [
     "2026-12-23",
     "2026-12-24",
+    "2026-12-25",
     "2026-12-26",
     "2026-12-27"
    ],
@@ -2213,9 +2214,13 @@
   },
   "Dune: Part Three | PVR: Next Galleria Mall, Panjagutta | 2D | (no label)": {
    "dates": [
-    "2026-12-24"
+    "2026-12-24",
+    "2026-12-25",
+    "2026-12-26",
+    "2026-12-27"
    ],
    "seats": [
+    "CLASSIC ₹199",
     "CLASSIC ₹295"
    ]
   },
@@ -3106,6 +3111,10 @@
   "ET00491771|AMBH|20261223|124331": {
    "open": true,
    "what": "[AMB Gachibowli] Dune: Part Three · AMB Cinemas: Gachibowli · Wed 23 Dec 07:35 PM · 2D · BARCO FLAGSHIP  DOLBY ATMOS"
+  },
+  "ET00491771|AMBH|20261223|124549": {
+   "open": true,
+   "what": "[AMB Gachibowli] Dune: Part Three · AMB Cinemas: Gachibowli · Wed 23 Dec 10:50 PM · 2D · BARCO FLAGSHIP  DOLBY ATMOS"
   },
   "ET00491771|AMBH|20261224|124389": {
    "open": true,
