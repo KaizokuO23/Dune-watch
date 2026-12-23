@@ -26,7 +26,7 @@ Wed 23 Dec, Thu 24 Dec, Fri 25 Dec, Sat 26 Dec, Sun 27 Dec, Mon 28 Dec, Tue 29 D
 | Avengers: Doomsday | AAA Cinemas: Ameerpet | MS INFVSN 2D | LASER DOLBY ATMOS | GOLD ₹295, LOUNGERS ₹295, RECLINER ₹350 | Wed 23 Dec |
 | Avengers: Doomsday | ALLU Cinemas: Kokapet | DOLBY CINEMA 3D | DOLBY CINEMA | 3D DIRECTOR CHOICE ₹450, 3D GOLD ₹395, 3D GOLD. ₹395, 3D PLATINUM ₹450, DIRECTOR CHOICE ₹450, GOLD ₹395, GOLD. ₹395, PLATINUM ₹450 | Wed 23 Dec, Thu 24 Dec, Fri 25 Dec, Sat 26 Dec, Sun 27 Dec |
 | Avengers: Doomsday | ALLU Cinemas: Kokapet | MS INFVSN 2D | LASER 4K ATMOS | GOLD ₹295, PLATINUM ₹350 | Wed 23 Dec |
-| Avengers: Doomsday | ALLU Cinemas: Kokapet | MS INFVSN 3D | LASER 4K ATMOS | 3D GOLD ₹335, 3D PLATINUM ₹390 | Wed 23 Dec, Thu 24 Dec |
+| Avengers: Doomsday | ALLU Cinemas: Kokapet | MS INFVSN 3D | LASER 4K ATMOS | 3D GOLD ₹335, 3D PLATINUM ₹390 | Wed 23 Dec, Thu 24 Dec, Fri 25 Dec |
 | Avengers: Doomsday | ALLU Cinemas: Kokapet | MS-Infinity Vsn 3d | LASER 4K ATMOS | 3D GOLD ₹335, 3D PLATINUM ₹390 | Wed 23 Dec |
 | Avengers: Doomsday | AMB Cinemas: Gachibowli | 2D | BARCO FLAGSHIP  DOLBY ATMOS | GOLD ₹295, LOUNGERS ₹295, PLATINUM ₹350 | Wed 23 Dec, Thu 24 Dec |
 | Avengers: Doomsday | AMB Cinemas: Gachibowli | 2D | M B LUXE | SEMI RECLINER ₹350 | Wed 23 Dec |
@@ -72,6 +72,7 @@ Wed 23 Dec, Thu 24 Dec, Fri 25 Dec, Sat 26 Dec, Sun 27 Dec, Mon 28 Dec, Tue 29 D
 | Avengers: Doomsday | Cineverse Multiplex: Uppal | MS INFVSN 2D | 4K RGB LASER LARGE SCREEN DOLBY 7.1 | GOLD ₹295, PLATINUM SOFA ₹354 | Wed 23 Dec |
 | Avengers: Doomsday | Cineverse Multiplex: Uppal | MS INFVSN 3D | 4K RGB LASER LARGE SCREEN DOLBY ATMOS | 3D GOLD ₹345, 3D PLATINUM SOFA ₹404 | Wed 23 Dec |
 | Avengers: Doomsday | Devi 70MM 4K Laser & Dolby Atmos: RTC X Roads | 3D | 4K DOLBY ATMOS | 3D FIRST CLASS ₹180, 3D LOWER BALCONY ₹280, 3D SECOND CLASS ₹130, 3D UPPER BALCONY ₹280 | Wed 23 Dec, Thu 24 Dec |
+| Avengers: Doomsday | GPR Multiplex: Nizampet, Hyderabad | 3D | (no label) | 3D GOLD ₹325, 3D RECLINER ₹380 | Thu 24 Dec |
 | Avengers: Doomsday | GPR Multiplex: Nizampet, Hyderabad | 3D | Dolby Atmos | 3D GOLD ₹325, 3D RECLINER ₹380 | Wed 23 Dec |
 | Avengers: Doomsday | Gokul 70MM 4K DTS: Erragadda | 3D | (no label) | 3D FIRST CLASS ₹180, 3D LOWER BALCONY ₹205, 3D SECOND CLASS ₹80, 3D UPPER BALCONY ₹205 | Wed 23 Dec |
 | Avengers: Doomsday | INOX GVK One, Banjara Hills: Hyderabad | 3D | (no label) | Executive ₹345, Royal ₹404 | Wed 23 Dec |
@@ -170,14 +171,14 @@ Wed 23 Dec, Thu 24 Dec, Fri 25 Dec, Sat 26 Dec, Sun 27 Dec, Mon 28 Dec, Tue 29 D
 | Avengers: Doomsday | UK Cineplex: Nacharam, Hyderabad | 3D | (no label) | Gold ₹325, Silver ₹325 | Wed 23 Dec, Thu 24 Dec |
 | Dune: Part Three | AAA Cinemas: Ameerpet | 2D | LASER DOLBY ATMOS | GOLD ₹250, LOUNGERS ₹250, RECLINER ₹350 | Wed 23 Dec |
 | Dune: Part Three | AAA Cinemas: Ameerpet | 2D | LED SCREEN DOLBY ATMOS | GOLD ₹200, GOLD ₹250, SEMI RECLINERS ₹250, SEMI RECLINERS ₹300 | Wed 23 Dec, Thu 24 Dec, Fri 25 Dec, Sat 26 Dec, Sun 27 Dec |
-| Dune: Part Three | ALLU Cinemas: Kokapet | 2D | LASER 4K ATMOS | GOLD ₹295, PLATINUM ₹350 | Wed 23 Dec, Thu 24 Dec |
+| Dune: Part Three | ALLU Cinemas: Kokapet | 2D | LASER 4K ATMOS | GOLD ₹295, PLATINUM ₹350 | Wed 23 Dec, Thu 24 Dec, Fri 25 Dec, Sat 26 Dec, Sun 27 Dec |
 | Dune: Part Three | ALLU Cinemas: Kokapet | DOLBY CINEMA 2D | DOLBY CINEMA | DIRECTOR CHOICE ₹350, GOLD ₹295, GOLD. ₹295, PLATINUM ₹350 | Wed 23 Dec, Thu 24 Dec, Fri 25 Dec, Sat 26 Dec, Sun 27 Dec |
 | Dune: Part Three | AMB Cinemas: Gachibowli | 2D | BARCO FLAGSHIP  DOLBY ATMOS | GOLD ₹295, LOUNGERS ₹295, PLATINUM ₹350 | Wed 23 Dec, Thu 24 Dec, Fri 25 Dec |
 | Dune: Part Three | AMB Cinemas: Gachibowli | HDR By Barco | HDR BY BARCO | GOLD ₹295, LOUNGERS ₹295, PLATINUM ₹350 | Wed 23 Dec, Thu 24 Dec |
 | Dune: Part Three | ART CINEMAS: Vanasthalipuram | 2D | 4K  | GOLD ₹200, GOLD ₹295, RECLINERS ₹250, RECLINERS ₹350 | Wed 23 Dec, Thu 24 Dec, Fri 25 Dec, Sat 26 Dec, Sun 27 Dec |
 | Dune: Part Three | ART CINEMAS: Vanasthalipuram | EPIQ | EPIQ | GOLD ₹295, LOUNGERS ₹295, RECLINERS ₹350 | Thu 24 Dec |
 | Dune: Part Three | Aparna Cinemas: Nallagandla | 2D | 4K DOLBY ATMOS | EXECUTIVE ₹295, GOLD ₹350 | Wed 23 Dec, Thu 24 Dec |
-| Dune: Part Three | Aparna Cinemas: Nallagandla | 2D | VIP SCREEN | GOLD ₹350 | Fri 25 Dec, Sun 27 Dec |
+| Dune: Part Three | Aparna Cinemas: Nallagandla | 2D | VIP SCREEN | GOLD ₹350 | Fri 25 Dec, Sat 26 Dec, Sun 27 Dec |
 | Dune: Part Three | Aparna Cinemas: Shamshabad | 2D | Barco Dolby 7.1 | CLASSIC ₹295, GOLD ₹350 | Wed 23 Dec, Thu 24 Dec |
 | Dune: Part Three | Aparna Cinemas: Shamshabad | 2D | Largescreen Atms | CLASSIC ₹295, GOLD ₹350, LOUNGES ₹295 | Wed 23 Dec, Thu 24 Dec |
 | Dune: Part Three | Aparna Cinemas: Shamshabad | 2D | VIP SCREEN | GOLD ₹350 | Thu 24 Dec |

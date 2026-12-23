@@ -60,7 +60,8 @@
   "Avengers: Doomsday | ALLU Cinemas: Kokapet | MS INFVSN 3D | LASER 4K ATMOS": {
    "dates": [
     "2026-12-23",
-    "2026-12-24"
+    "2026-12-24",
+    "2026-12-25"
    ],
    "seats": [
     "3D GOLD ₹335",
@@ -502,6 +503,15 @@
     "3D LOWER BALCONY ₹280",
     "3D SECOND CLASS ₹130",
     "3D UPPER BALCONY ₹280"
+   ]
+  },
+  "Avengers: Doomsday | GPR Multiplex: Nizampet, Hyderabad | 3D | (no label)": {
+   "dates": [
+    "2026-12-24"
+   ],
+   "seats": [
+    "3D GOLD ₹325",
+    "3D RECLINER ₹380"
    ]
   },
   "Avengers: Doomsday | GPR Multiplex: Nizampet, Hyderabad | 3D | Dolby Atmos": {
@@ -1465,7 +1475,10 @@
   "Dune: Part Three | ALLU Cinemas: Kokapet | 2D | LASER 4K ATMOS": {
    "dates": [
     "2026-12-23",
-    "2026-12-24"
+    "2026-12-24",
+    "2026-12-25",
+    "2026-12-26",
+    "2026-12-27"
    ],
    "seats": [
     "GOLD ₹295",
@@ -1548,6 +1561,7 @@
   "Dune: Part Three | Aparna Cinemas: Nallagandla | 2D | VIP SCREEN": {
    "dates": [
     "2026-12-25",
+    "2026-12-26",
     "2026-12-27"
    ],
    "seats": [
@@ -2712,6 +2726,18 @@
    "open": true,
    "what": "[Allu Cinemas] Dune: Part Three · ALLU Cinemas: Kokapet · Thu 24 Dec 11:25 PM · 2D · LASER 4K ATMOS"
   },
+  "ET00491771|ALUC|20261225|8188": {
+   "open": true,
+   "what": "[Allu Cinemas] Dune: Part Three · ALLU Cinemas: Kokapet · Fri 25 Dec 11:20 PM · 2D · LASER 4K ATMOS"
+  },
+  "ET00491771|ALUC|20261226|8219": {
+   "open": true,
+   "what": "[Allu Cinemas] Dune: Part Three · ALLU Cinemas: Kokapet · Sat 26 Dec 11:20 PM · 2D · LASER 4K ATMOS"
+  },
+  "ET00491771|ALUC|20261227|8234": {
+   "open": true,
+   "what": "[Allu Cinemas] Dune: Part Three · ALLU Cinemas: Kokapet · Sun 27 Dec 11:20 PM · 2D · LASER 4K ATMOS"
+  },
   "ET00491771|AMBH|20261219|122911": {
    "open": true,
    "what": "[AMB Gachibowli] Dune: Part Three · AMB Cinemas: Gachibowli · Sat 19 Dec 10:20 AM · 2D · BARCO FLAGSHIP  DOLBY ATMOS"
@@ -3307,6 +3333,10 @@
   "ET00526306|ALUC|20261224|8154": {
    "open": true,
    "what": "[Allu Cinemas] Avengers: Doomsday · ALLU Cinemas: Kokapet · Thu 24 Dec 10:55 PM · MS INFVSN 3D · LASER 4K ATMOS"
+  },
+  "ET00526306|ALUC|20261225|8199": {
+   "open": true,
+   "what": "[Allu Cinemas] Avengers: Doomsday · ALLU Cinemas: Kokapet · Fri 25 Dec 04:55 PM · MS INFVSN 3D · LASER 4K ATMOS"
   },
   "ET00526306|PRHN|20261219|259424": {
    "open": false,
