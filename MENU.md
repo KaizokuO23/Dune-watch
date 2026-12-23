@@ -38,7 +38,7 @@ Wed 23 Dec, Thu 24 Dec, Fri 25 Dec, Sat 26 Dec, Sun 27 Dec, Mon 28 Dec, Tue 29 D
 | Avengers: Doomsday | ART CINEMAS: Vanasthalipuram | 2D | 4K  | GOLD ₹295, RECLINERS ₹350 | Thu 24 Dec |
 | Avengers: Doomsday | ART CINEMAS: Vanasthalipuram | 3D | 4K  | 3D GOLD ₹325, 3D RECLINERS ₹380 | Thu 24 Dec |
 | Avengers: Doomsday | ART CINEMAS: Vanasthalipuram | MS INFVSN 3D | EPIQ | 3D GOLD ₹345, 3D LOUNGERS ₹345, 3D RECLINERS ₹400 | Wed 23 Dec, Thu 24 Dec |
-| Avengers: Doomsday | Aparna Cinemas: Nallagandla | 2D | 4K DOLBY ATMOS | EXECUTIVE ₹295, GOLD ₹350 | Wed 23 Dec, Fri 25 Dec |
+| Avengers: Doomsday | Aparna Cinemas: Nallagandla | 2D | 4K DOLBY ATMOS | EXECUTIVE ₹295, GOLD ₹350 | Wed 23 Dec, Fri 25 Dec, Sat 26 Dec, Sun 27 Dec |
 | Avengers: Doomsday | Aparna Cinemas: Nallagandla | 2D | INFINITY VISION DOLBY ATMOS | EXECUTIVE ₹295, GOLD ₹350, LOUNGES ₹295 | Wed 23 Dec, Thu 24 Dec |
 | Avengers: Doomsday | Aparna Cinemas: Nallagandla | 2D | VIP SCREEN | GOLD ₹350 | Wed 23 Dec, Thu 24 Dec |
 | Avengers: Doomsday | Aparna Cinemas: Shamshabad | 2D | Barco Dolby 7.1 | CLASSIC ₹295, GOLD ₹350 | Thu 24 Dec |
@@ -185,7 +185,7 @@ Wed 23 Dec, Thu 24 Dec, Fri 25 Dec, Sat 26 Dec, Sun 27 Dec, Mon 28 Dec, Tue 29 D
 | Dune: Part Three | Asian Cineplanet Multiplex: Kompally | 2D | SCREEN 2 | GOLD ₹200, GOLD ₹250 | Wed 23 Dec |
 | Dune: Part Three | Asian Cineplanet Multiplex: Kompally | 2D | SCREEN 3 | GOLD ₹200, GOLD ₹250 | Wed 23 Dec |
 | Dune: Part Three | Asian Cineplanet Multiplex: Kompally | 2D | SCREEN 4 | GOLD ₹250 | Wed 23 Dec, Thu 24 Dec, Fri 25 Dec, Sat 26 Dec, Sun 27 Dec |
-| Dune: Part Three | Asian M Cube Mall: Attapur | 2D | DOLBY 7.1 | GOLD ₹250 | Wed 23 Dec |
+| Dune: Part Three | Asian M Cube Mall: Attapur | 2D | DOLBY 7.1 | GOLD ₹250, RECLINERS ₹300 | Wed 23 Dec, Thu 24 Dec |
 | Dune: Part Three | Cinepolis: CCPL Mall Malkajgiri, Hyderabad | 2D | (no label) | EXECUTIVE ₹225, PREMIUM ₹225 | Wed 23 Dec, Thu 24 Dec |
 | Dune: Part Three | Cinepolis: DSL Virtue Mall Uppal, Hyderabad | 2D | (no label) | EXECUTIVE ₹295, NORMAL ₹295, VIP ₹354 | Wed 23 Dec, Thu 24 Dec |
 | Dune: Part Three | Cinepolis: Lulu Mall, Hyderabad | 2D | 2K LASER DOLBY 7.1 | NORMAL ₹295, VIP ₹354 | Wed 23 Dec, Thu 24 Dec |

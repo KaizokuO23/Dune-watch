@@ -177,7 +177,9 @@
   "Avengers: Doomsday | Aparna Cinemas: Nallagandla | 2D | 4K DOLBY ATMOS": {
    "dates": [
     "2026-12-23",
-    "2026-12-25"
+    "2026-12-25",
+    "2026-12-26",
+    "2026-12-27"
    ],
    "seats": [
     "EXECUTIVE ₹295",
@@ -1620,10 +1622,12 @@
   },
   "Dune: Part Three | Asian M Cube Mall: Attapur | 2D | DOLBY 7.1": {
    "dates": [
-    "2026-12-23"
+    "2026-12-23",
+    "2026-12-24"
    ],
    "seats": [
-    "GOLD ₹250"
+    "GOLD ₹250",
+    "RECLINERS ₹300"
    ]
   },
   "Dune: Part Three | Cinepolis: CCPL Mall Malkajgiri, Hyderabad | 2D | (no label)": {
