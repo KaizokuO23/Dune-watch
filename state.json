@@ -789,6 +789,16 @@
     "EXECUTIVE ₹295"
    ]
   },
+  "Avengers: Doomsday | Miraj Cinemas: A2A Central Mall, Balanagar | 3D | (no label)": {
+   "dates": [
+    "2026-12-25",
+    "2026-12-26",
+    "2026-12-27"
+   ],
+   "seats": [
+    "3D EXECUTIVE ₹345"
+   ]
+  },
   "Avengers: Doomsday | Miraj Cinemas: A2A Central Mall, Balanagar | MS INFVSN 3D | (no label)": {
    "dates": [
     "2026-12-23",
@@ -1806,7 +1816,10 @@
   "Dune: Part Three | Cinepolis: DSL Virtue Mall Uppal, Hyderabad | 2D | (no label)": {
    "dates": [
     "2026-12-23",
-    "2026-12-24"
+    "2026-12-24",
+    "2026-12-25",
+    "2026-12-26",
+    "2026-12-27"
    ],
    "seats": [
     "EXECUTIVE ₹295",
@@ -1817,7 +1830,10 @@
   "Dune: Part Three | Cinepolis: Lulu Mall, Hyderabad | 2D | 2K LASER DOLBY 7.1": {
    "dates": [
     "2026-12-23",
-    "2026-12-24"
+    "2026-12-24",
+    "2026-12-25",
+    "2026-12-26",
+    "2026-12-27"
    ],
    "seats": [
     "NORMAL ₹295",
@@ -1827,7 +1843,9 @@
   "Dune: Part Three | Cinepolis: Mantra Mall, Attapur | 2D | (no label)": {
    "dates": [
     "2026-12-23",
-    "2026-12-24"
+    "2026-12-24",
+    "2026-12-25",
+    "2026-12-26"
    ],
    "seats": [
     "NORMAL ₹295",
