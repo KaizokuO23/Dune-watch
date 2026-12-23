@@ -2652,6 +2652,12 @@
    "type": "MS INFVSN 4DX 3D",
    "web_name": "avengers-doomsday-ms-infinity-vision4dx-3d"
   },
+  "ET00526336|20261223": {
+   "language": "English",
+   "movie": "Avengers: Doomsday",
+   "type": "DOLBY CINEMA 3D",
+   "web_name": "avengers-doomsday-dolby-cinema-3d"
+  },
   "ET00526336|20261224": {
    "language": "English",
    "movie": "Avengers: Doomsday",
@@ -2795,6 +2801,12 @@
    "movie": "Dune: Part Three",
    "type": "DOLBY CINEMA 2D",
    "web_name": "dune-part-three-dolby-cinema-2d"
+  },
+  "ET00526402|20261223": {
+   "language": "English",
+   "movie": "Dune: Part Three",
+   "type": "EPIQ",
+   "web_name": "dune-part-three-epiq"
   },
   "ET00526402|20261224": {
    "language": "English",
