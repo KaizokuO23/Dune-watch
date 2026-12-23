@@ -1655,7 +1655,8 @@
     "2026-12-23",
     "2026-12-24",
     "2026-12-25",
-    "2026-12-26"
+    "2026-12-26",
+    "2026-12-27"
    ],
    "seats": [
     "GOLD ₹295",
@@ -1857,7 +1858,8 @@
     "2026-12-23",
     "2026-12-24",
     "2026-12-25",
-    "2026-12-26"
+    "2026-12-26",
+    "2026-12-27"
    ],
    "seats": [
     "NORMAL ₹295",
@@ -3204,6 +3206,22 @@
   "ET00491771|AMBH|20261226|124521": {
    "open": true,
    "what": "[AMB Gachibowli] Dune: Part Three · AMB Cinemas: Gachibowli · Sat 26 Dec 12:50 PM · 2D · BARCO FLAGSHIP  DOLBY ATMOS"
+  },
+  "ET00491771|AMBH|20261227|124562": {
+   "open": true,
+   "what": "[AMB Gachibowli] Dune: Part Three · AMB Cinemas: Gachibowli · Sun 27 Dec 07:25 PM · 2D · BARCO FLAGSHIP  DOLBY ATMOS"
+  },
+  "ET00491771|AMBH|20261227|124568": {
+   "open": true,
+   "what": "[AMB Gachibowli] Dune: Part Three · AMB Cinemas: Gachibowli · Sun 27 Dec 11:10 PM · 2D · BARCO FLAGSHIP  DOLBY ATMOS"
+  },
+  "ET00491771|AMBH|20261227|124574": {
+   "open": true,
+   "what": "[AMB Gachibowli] Dune: Part Three · AMB Cinemas: Gachibowli · Sun 27 Dec 09:45 AM · 2D · BARCO FLAGSHIP  DOLBY ATMOS"
+  },
+  "ET00491771|AMBH|20261227|124575": {
+   "open": true,
+   "what": "[AMB Gachibowli] Dune: Part Three · AMB Cinemas: Gachibowli · Sun 27 Dec 12:50 PM · 2D · BARCO FLAGSHIP  DOLBY ATMOS"
   },
   "ET00491771|PRHN|20261219|259425": {
    "open": true,
