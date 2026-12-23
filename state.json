@@ -2131,7 +2131,10 @@
   "Dune: Part Three | PVR: Irrum Manzil, Hyderabad | 4DX | 4DX": {
    "dates": [
     "2026-12-23",
-    "2026-12-24"
+    "2026-12-24",
+    "2026-12-25",
+    "2026-12-26",
+    "2026-12-27"
    ],
    "seats": [
     "4DX ₹413"
@@ -2179,10 +2182,12 @@
   "Dune: Part Three | PVR: Nexus Mall Kukatpally, Hyderabad | 4DX | 4DX": {
    "dates": [
     "2026-12-23",
-    "2026-12-24"
+    "2026-12-24",
+    "2026-12-25"
    ],
    "seats": [
-    "4DX ₹413"
+    "4DX ₹413",
+    "4DX ₹508"
    ]
   },
   "Dune: Part Three | PVR: Preston, Gachibowli Hyderabad | 2D | ATMOS": {
@@ -2584,6 +2589,24 @@
    "web_name": "dune-part-three-4dx"
   },
   "ET00526391|20261224": {
+   "language": "English",
+   "movie": "Dune: Part Three",
+   "type": "4DX",
+   "web_name": "dune-part-three-4dx"
+  },
+  "ET00526391|20261225": {
+   "language": "English",
+   "movie": "Dune: Part Three",
+   "type": "4DX",
+   "web_name": "dune-part-three-4dx"
+  },
+  "ET00526391|20261226": {
+   "language": "English",
+   "movie": "Dune: Part Three",
+   "type": "4DX",
+   "web_name": "dune-part-three-4dx"
+  },
+  "ET00526391|20261227": {
    "language": "English",
    "movie": "Dune: Part Three",
    "type": "4DX",
