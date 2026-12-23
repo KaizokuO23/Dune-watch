@@ -166,7 +166,7 @@ Wed 23 Dec, Thu 24 Dec, Fri 25 Dec, Sat 26 Dec, Sun 27 Dec, Mon 28 Dec, Tue 29 D
 | Avengers: Doomsday | ROONGTA CINEMAS: NOVUM, NAMPALLY | 3D | DOLBY ATMOS | EXECUTIVE ₹205, ROYAL EXECUTIVE ₹205, SOFA (Non-Reclining) ₹255 | Wed 23 Dec |
 | Avengers: Doomsday | Sudarshan 35MM 4k Laser & Dolby Atmos: RTC X Roads | 2D | 4K DOLBY ATMOS | FIRST CLASS ₹150, LOWER BALCONY ₹250, SECOND CLASS ₹100, UPPER BALCONY ₹250 | Wed 23 Dec, Thu 24 Dec |
 | Avengers: Doomsday | Tivoli Cinemas: Secunderabad | 2D | DOLBY 7.1 EXTREME  | GOLD LOWER ₹295, GOLD UPPER ₹295 | Wed 23 Dec |
-| Avengers: Doomsday | Tivoli Cinemas: Secunderabad | 3D | LASER DOLBY 7.1 | 3D GOLD ₹325, 3D LOUNGERS ₹325, 3D RECLINER ₹380 | Wed 23 Dec |
+| Avengers: Doomsday | Tivoli Cinemas: Secunderabad | 3D | LASER DOLBY 7.1 | 3D GOLD ₹325, 3D LOUNGERS ₹325, 3D RECLINER ₹380 | Wed 23 Dec, Thu 24 Dec |
 | Avengers: Doomsday | UK Cineplex: Nacharam, Hyderabad | 2D | (no label) | Gold ₹295, Recliner ₹350, Silver ₹295 | Wed 23 Dec |
 | Avengers: Doomsday | UK Cineplex: Nacharam, Hyderabad | 3D | (no label) | Gold ₹325, Silver ₹325 | Wed 23 Dec, Thu 24 Dec |
 | Dune: Part Three | AAA Cinemas: Ameerpet | 2D | LASER DOLBY ATMOS | GOLD ₹250, LOUNGERS ₹250, RECLINER ₹350 | Wed 23 Dec |
