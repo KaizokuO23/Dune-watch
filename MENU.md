@@ -174,7 +174,7 @@ Wed 23 Dec, Thu 24 Dec, Fri 25 Dec, Sat 26 Dec, Sun 27 Dec, Mon 28 Dec, Tue 29 D
 | Dune: Part Three | AAA Cinemas: Ameerpet | 2D | LED SCREEN DOLBY ATMOS | GOLD ₹200, GOLD ₹250, SEMI RECLINERS ₹250, SEMI RECLINERS ₹300 | Wed 23 Dec, Thu 24 Dec, Fri 25 Dec, Sat 26 Dec, Sun 27 Dec |
 | Dune: Part Three | ALLU Cinemas: Kokapet | 2D | LASER 4K ATMOS | GOLD ₹295, PLATINUM ₹350 | Wed 23 Dec, Thu 24 Dec, Fri 25 Dec, Sat 26 Dec, Sun 27 Dec |
 | Dune: Part Three | ALLU Cinemas: Kokapet | DOLBY CINEMA 2D | DOLBY CINEMA | DIRECTOR CHOICE ₹350, GOLD ₹295, GOLD. ₹295, PLATINUM ₹350 | Wed 23 Dec, Thu 24 Dec, Fri 25 Dec, Sat 26 Dec, Sun 27 Dec |
-| Dune: Part Three | AMB Cinemas: Gachibowli | 2D | BARCO FLAGSHIP  DOLBY ATMOS | GOLD ₹295, LOUNGERS ₹295, PLATINUM ₹350 | Wed 23 Dec, Thu 24 Dec, Fri 25 Dec |
+| Dune: Part Three | AMB Cinemas: Gachibowli | 2D | BARCO FLAGSHIP  DOLBY ATMOS | GOLD ₹295, LOUNGERS ₹295, PLATINUM ₹350 | Wed 23 Dec, Thu 24 Dec, Fri 25 Dec, Sat 26 Dec |
 | Dune: Part Three | AMB Cinemas: Gachibowli | HDR By Barco | HDR BY BARCO | GOLD ₹295, LOUNGERS ₹295, PLATINUM ₹350 | Wed 23 Dec, Thu 24 Dec |
 | Dune: Part Three | ART CINEMAS: Vanasthalipuram | 2D | 4K  | GOLD ₹200, GOLD ₹295, RECLINERS ₹250, RECLINERS ₹350 | Wed 23 Dec, Thu 24 Dec, Fri 25 Dec, Sat 26 Dec, Sun 27 Dec |
 | Dune: Part Three | ART CINEMAS: Vanasthalipuram | EPIQ | EPIQ | GOLD ₹295, LOUNGERS ₹295, RECLINERS ₹350 | Thu 24 Dec |
@@ -206,7 +206,7 @@ Wed 23 Dec, Thu 24 Dec, Fri 25 Dec, Sat 26 Dec, Sun 27 Dec, Mon 28 Dec, Tue 29 D
 | Dune: Part Three | INOX: Prism Mall, Hyderabad | 2D | (no label) | CLASSIC ₹295, RECLINER ₹354 | Wed 23 Dec, Thu 24 Dec |
 | Dune: Part Three | INOX: SMR Vinay Metro Mall, Dolby ATMOS: Miyapur | 2D | (no label) | CLASSIC ROWS ₹295, PRIME PLUS ROWS ₹295, PRIME ROWS ₹295, RECLINER ROWS ₹354 | Wed 23 Dec, Thu 24 Dec |
 | Dune: Part Three | INOX: Sattva Necklace Mall, Kavadiguda | 2D | Atmos | Executive ₹295, Royal ₹354 | Wed 23 Dec, Thu 24 Dec |
-| Dune: Part Three | JP Cinemas: Chandanagar | 2D | DOLBY 7.1 | GOLD ₹250 | Thu 24 Dec |
+| Dune: Part Three | JP Cinemas: Chandanagar | 2D | DOLBY 7.1 | GOLD ₹250 | Thu 24 Dec, Fri 25 Dec, Sat 26 Dec |
 | Dune: Part Three | JP Cinemas: Chandanagar | 2D | DOLBY ATMOS RGB LASER | GOLD ₹250, RECLINER ₹300 | Wed 23 Dec |
 | Dune: Part Three | Miraj Cinemas: A2A Central Mall, Balanagar | 2D | (no label) | EXECUTIVE ₹295 | Thu 24 Dec |
 | Dune: Part Three | Miraj Cinemas: A2A Central Mall, Balanagar | 2D | Atmos | EXECUTIVE ₹295, GOLD ₹354 | Wed 23 Dec |
