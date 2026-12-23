@@ -210,7 +210,9 @@
   "Avengers: Doomsday | Aparna Cinemas: Shamshabad | 2D | Barco Dolby 7.1": {
    "dates": [
     "2026-12-24",
-    "2026-12-25"
+    "2026-12-25",
+    "2026-12-26",
+    "2026-12-27"
    ],
    "seats": [
     "CLASSIC ₹295",
@@ -2136,7 +2138,8 @@
   },
   "Dune: Part Three | Tivoli Cinemas: Secunderabad | 2D | SCREEN 3": {
    "dates": [
-    "2026-12-23"
+    "2026-12-23",
+    "2026-12-24"
    ],
    "seats": [
     "GOLD ₹250"
