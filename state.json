@@ -2040,9 +2040,11 @@
   "Dune: Part Three | PVR ICON: Hitech, Madhapur, Hyderabad | 2D | (no label)": {
    "dates": [
     "2026-12-23",
-    "2026-12-24"
+    "2026-12-24",
+    "2026-12-25"
    ],
    "seats": [
+    "CLASSIC ₹199",
     "CLASSIC ₹295",
     "RECLINER ₹354"
    ]
@@ -2066,6 +2068,14 @@
    ],
    "seats": [
     "CLASSIC ₹295"
+   ]
+  },
+  "Dune: Part Three | PVR Superplex Inorbit: LUXE, PXL, 4DX: Cyberabad | 2D | LUXE": {
+   "dates": [
+    "2026-12-25"
+   ],
+   "seats": [
+    "ROYAL ROWS ₹500"
    ]
   },
   "Dune: Part Three | PVR Superplex Inorbit: LUXE, PXL, 4DX: Cyberabad | 4DX | 4DX": {
@@ -2143,9 +2153,11 @@
   "Dune: Part Three | PVR: Musarambagh, Hyderabad | 2D | (no label)": {
    "dates": [
     "2026-12-23",
-    "2026-12-24"
+    "2026-12-24",
+    "2026-12-25"
    ],
    "seats": [
+    "CLASSIC ₹199",
     "CLASSIC ₹295",
     "RECLINER ₹354"
    ]
