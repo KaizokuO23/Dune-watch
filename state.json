@@ -1014,11 +1014,17 @@
   "Avengers: Doomsday | Movietime Cinemas: SKY Mall, Erragadda X Road | 3D | DOLBY 7.1": {
    "dates": [
     "2026-12-23",
-    "2026-12-24"
+    "2026-12-24",
+    "2026-12-25",
+    "2026-12-26",
+    "2026-12-27"
    ],
    "seats": [
+    "3D GOLD ₹325",
     "3D GOLD ₹345",
+    "3D RECLINER ₹380",
     "3D RECLINER ₹400",
+    "3D SILVER ₹325",
     "3D SILVER ₹345"
    ]
   },
@@ -1431,7 +1437,8 @@
   "Avengers: Doomsday | Platinum Movietime Cinema: Gachibowli SLN Terminus | 3D | RECLINER": {
    "dates": [
     "2026-12-23",
-    "2026-12-24"
+    "2026-12-24",
+    "2026-12-25"
    ],
    "seats": [
     "3D RECLINER ₹400"
