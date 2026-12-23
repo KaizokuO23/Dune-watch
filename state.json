@@ -668,6 +668,19 @@
     "RECLINER ₹404"
    ]
   },
+  "Avengers: Doomsday | INOX: SMR Vinay Metro Mall, Dolby ATMOS: Miyapur | 2D | (no label)": {
+   "dates": [
+    "2026-12-25",
+    "2026-12-26",
+    "2026-12-27"
+   ],
+   "seats": [
+    "CLASSIC ROWS ₹295",
+    "PRIME PLUS ROWS ₹295",
+    "PRIME ROWS ₹295",
+    "RECLINER ROWS ₹354"
+   ]
+  },
   "Avengers: Doomsday | INOX: SMR Vinay Metro Mall, Dolby ATMOS: Miyapur | 3D | (no label)": {
    "dates": [
     "2026-12-23",
@@ -1832,9 +1845,12 @@
   "Dune: Part Three | INOX: Prism Mall, Hyderabad | 2D | (no label)": {
    "dates": [
     "2026-12-23",
-    "2026-12-24"
+    "2026-12-24",
+    "2026-12-25",
+    "2026-12-26"
    ],
    "seats": [
+    "CLASSIC ₹199",
     "CLASSIC ₹295",
     "RECLINER ₹354"
    ]
@@ -2498,6 +2514,12 @@
    "movie": "Dune: Part Three",
    "type": "DOLBY CINEMA 2D",
    "web_name": "dune-part-three-dolby-cinema-2d"
+  },
+  "ET00526402|20261223": {
+   "language": "English",
+   "movie": "Dune: Part Three",
+   "type": "EPIQ",
+   "web_name": "dune-part-three-epiq"
   },
   "ET00526402|20261224": {
    "language": "English",

@@ -88,6 +88,7 @@ Wed 23 Dec, Thu 24 Dec, Fri 25 Dec, Sat 26 Dec, Sun 27 Dec, Mon 28 Dec, Tue 29 D
 | Avengers: Doomsday | INOX: Odeon 4K, LASER, ATMOS, DTS-X: RTC X Roads | 3D | (no label) | CLASSIC ROWS ₹345, PRIME ROWS ₹345, RECLINER ROWS ₹404 | Wed 23 Dec, Thu 24 Dec |
 | Avengers: Doomsday | INOX: Odeon 4K, LASER, ATMOS, DTS-X: RTC X Roads | 3D | ATMOS | CLASSIC ROWS ₹345, PRIME ROWS ₹345, RECLINER ROWS ₹404 | Wed 23 Dec |
 | Avengers: Doomsday | INOX: Prism Mall, Hyderabad | 3D | (no label) | CLASSIC ₹345, RECLINER ₹404 | Wed 23 Dec, Thu 24 Dec |
+| Avengers: Doomsday | INOX: SMR Vinay Metro Mall, Dolby ATMOS: Miyapur | 2D | (no label) | CLASSIC ROWS ₹295, PRIME PLUS ROWS ₹295, PRIME ROWS ₹295, RECLINER ROWS ₹354 | Fri 25 Dec, Sat 26 Dec, Sun 27 Dec |
 | Avengers: Doomsday | INOX: SMR Vinay Metro Mall, Dolby ATMOS: Miyapur | 3D | (no label) | CLASSIC ROWS ₹345, PRIME PLUS ROWS ₹345, PRIME ROWS ₹345, RECLINER ROWS ₹404 | Wed 23 Dec, Thu 24 Dec |
 | Avengers: Doomsday | INOX: Sattva Necklace Mall, Kavadiguda | 2D | Atmos | Executive ₹295, Royal ₹354 | Wed 23 Dec |
 | Avengers: Doomsday | INOX: Sattva Necklace Mall, Kavadiguda | 3D | (no label) | Executive ₹345, Royal ₹400 | Wed 23 Dec |
@@ -203,7 +204,7 @@ Wed 23 Dec, Thu 24 Dec, Fri 25 Dec, Sat 26 Dec, Sun 27 Dec, Mon 28 Dec, Tue 29 D
 | Dune: Part Three | INOX: GSM Mall, Hyderabad | 2D | ATMOS | EXECUTIVE ₹295, ROYAL ₹354 | Wed 23 Dec |
 | Dune: Part Three | INOX: Maheshwari Parmeshwari Mall, Kachiguda | 2D | (no label) | Executive ₹225, Executive ₹295 | Wed 23 Dec, Thu 24 Dec |
 | Dune: Part Three | INOX: Odeon 4K, LASER, ATMOS, DTS-X: RTC X Roads | 2D | ATMOS | CLASSIC ROWS ₹295, PRIME ROWS ₹295, RECLINER ROWS ₹354 | Wed 23 Dec, Thu 24 Dec |
-| Dune: Part Three | INOX: Prism Mall, Hyderabad | 2D | (no label) | CLASSIC ₹295, RECLINER ₹354 | Wed 23 Dec, Thu 24 Dec |
+| Dune: Part Three | INOX: Prism Mall, Hyderabad | 2D | (no label) | CLASSIC ₹199, CLASSIC ₹295, RECLINER ₹354 | Wed 23 Dec, Thu 24 Dec, Fri 25 Dec, Sat 26 Dec |
 | Dune: Part Three | INOX: SMR Vinay Metro Mall, Dolby ATMOS: Miyapur | 2D | (no label) | CLASSIC ROWS ₹295, PRIME PLUS ROWS ₹295, PRIME ROWS ₹295, RECLINER ROWS ₹354 | Wed 23 Dec, Thu 24 Dec |
 | Dune: Part Three | INOX: Sattva Necklace Mall, Kavadiguda | 2D | Atmos | Executive ₹295, Royal ₹354 | Wed 23 Dec, Thu 24 Dec |
 | Dune: Part Three | JP Cinemas: Chandanagar | 2D | DOLBY 7.1 | GOLD ₹250 | Thu 24 Dec, Fri 25 Dec, Sat 26 Dec, Sun 27 Dec |
