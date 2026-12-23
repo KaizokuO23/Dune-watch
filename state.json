@@ -176,7 +176,8 @@
   },
   "Avengers: Doomsday | Aparna Cinemas: Nallagandla | 2D | 4K DOLBY ATMOS": {
    "dates": [
-    "2026-12-23"
+    "2026-12-23",
+    "2026-12-25"
    ],
    "seats": [
     "EXECUTIVE ₹295",
@@ -1536,6 +1537,14 @@
    ],
    "seats": [
     "EXECUTIVE ₹295",
+    "GOLD ₹350"
+   ]
+  },
+  "Dune: Part Three | Aparna Cinemas: Nallagandla | 2D | VIP SCREEN": {
+   "dates": [
+    "2026-12-25"
+   ],
+   "seats": [
     "GOLD ₹350"
    ]
   },
