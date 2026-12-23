@@ -30,6 +30,7 @@ Wed 23 Dec, Thu 24 Dec, Fri 25 Dec, Sat 26 Dec, Sun 27 Dec, Mon 28 Dec, Tue 29 D
 | Avengers: Doomsday | ALLU Cinemas: Kokapet | MS-Infinity Vsn 3d | LASER 4K ATMOS | 3D GOLD ₹335, 3D PLATINUM ₹390 | Wed 23 Dec |
 | Avengers: Doomsday | AMB Cinemas: Gachibowli | 2D | BARCO FLAGSHIP  DOLBY ATMOS | GOLD ₹295, LOUNGERS ₹295, PLATINUM ₹350 | Wed 23 Dec, Thu 24 Dec |
 | Avengers: Doomsday | AMB Cinemas: Gachibowli | 2D | M B LUXE | SEMI RECLINER ₹350 | Wed 23 Dec |
+| Avengers: Doomsday | AMB Cinemas: Gachibowli | 2D | VIP SCREEN | PLATINUM ₹350 | Wed 23 Dec |
 | Avengers: Doomsday | AMB Cinemas: Gachibowli | 3D | BARCO FLAGSHIP  DOLBY ATMOS | 3D GOLD ₹325, 3D LOUNGERS ₹325, 3D PLATINUM ₹380 | Wed 23 Dec |
 | Avengers: Doomsday | AMB Cinemas: Gachibowli | MS INFVSN 2D | (no label) | GOLD ₹295, LOUNGERS ₹295, PLATINUM ₹350 | Wed 23 Dec |
 | Avengers: Doomsday | AMB Cinemas: Gachibowli | MS INFVSN 2D | BARCO FLAGSHIP  DOLBY ATMOS | GOLD ₹295, LOUNGERS ₹295, PLATINUM ₹350 | Wed 23 Dec, Thu 24 Dec |
