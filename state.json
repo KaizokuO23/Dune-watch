@@ -542,7 +542,8 @@
   },
   "Avengers: Doomsday | INOX GVK One, Banjara Hills: Hyderabad | 3D | (no label)": {
    "dates": [
-    "2026-12-23"
+    "2026-12-23",
+    "2026-12-25"
    ],
    "seats": [
     "Executive ₹345",
@@ -1081,7 +1082,10 @@
   "Avengers: Doomsday | PVR: Atrium Gachibowli, Hyderabad | MS INFVSN 3D | ATMOS": {
    "dates": [
     "2026-12-23",
-    "2026-12-24"
+    "2026-12-24",
+    "2026-12-25",
+    "2026-12-26",
+    "2026-12-27"
    ],
    "seats": [
     "CLASSIC ₹345",
@@ -1246,7 +1250,8 @@
   "Avengers: Doomsday | PVR: Preston, Gachibowli Hyderabad | 3D | ATMOS": {
    "dates": [
     "2026-12-23",
-    "2026-12-24"
+    "2026-12-24",
+    "2026-12-25"
    ],
    "seats": [
     "CLASSIC ₹345"
@@ -1765,10 +1770,13 @@
   "Dune: Part Three | INOX GVK One, Banjara Hills: Hyderabad | 2D | (no label)": {
    "dates": [
     "2026-12-23",
-    "2026-12-24"
+    "2026-12-24",
+    "2026-12-25"
    ],
    "seats": [
+    "Executive ₹199",
     "Executive ₹295",
+    "Royal ₹299",
     "Royal ₹354"
    ]
   },
@@ -1995,7 +2003,10 @@
   "Dune: Part Three | PVR: Atrium Gachibowli, Hyderabad | 2D | ATMOS": {
    "dates": [
     "2026-12-23",
-    "2026-12-24"
+    "2026-12-24",
+    "2026-12-25",
+    "2026-12-26",
+    "2026-12-27"
    ],
    "seats": [
     "CLASSIC ₹295",
@@ -2297,6 +2308,12 @@
    "web_name": "avengers-doomsday-3d"
   },
   "ET00526289|20261224": {
+   "language": "English",
+   "movie": "Avengers: Doomsday",
+   "type": "3D",
+   "web_name": "avengers-doomsday-3d"
+  },
+  "ET00526289|20261225": {
    "language": "English",
    "movie": "Avengers: Doomsday",
    "type": "3D",
