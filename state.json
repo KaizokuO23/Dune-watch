@@ -209,7 +209,8 @@
   },
   "Avengers: Doomsday | Aparna Cinemas: Shamshabad | 2D | Barco Dolby 7.1": {
    "dates": [
-    "2026-12-24"
+    "2026-12-24",
+    "2026-12-25"
    ],
    "seats": [
     "CLASSIC ₹295",
@@ -1417,6 +1418,16 @@
     "GOLD UPPER ₹295"
    ]
   },
+  "Avengers: Doomsday | Tivoli Cinemas: Secunderabad | 2D | LASER DOLBY 7.1": {
+   "dates": [
+    "2026-12-24"
+   ],
+   "seats": [
+    "GOLD ₹295",
+    "LOUNGERS ₹295",
+    "RECLINER ₹350"
+   ]
+  },
   "Avengers: Doomsday | Tivoli Cinemas: Secunderabad | 3D | LASER DOLBY 7.1": {
    "dates": [
     "2026-12-23",
@@ -2436,12 +2447,6 @@
    "movie": "Dune: Part Three",
    "type": "DOLBY CINEMA 2D",
    "web_name": "dune-part-three-dolby-cinema-2d"
-  },
-  "ET00526402|20261223": {
-   "language": "English",
-   "movie": "Dune: Part Three",
-   "type": "EPIQ",
-   "web_name": "dune-part-three-epiq"
   },
   "ET00526402|20261224": {
    "language": "English",
