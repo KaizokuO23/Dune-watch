@@ -375,7 +375,9 @@
   "Avengers: Doomsday | Cinepolis: DSL Virtue Mall Uppal, Hyderabad | MS INFVSN 3D | (no label)": {
    "dates": [
     "2026-12-23",
-    "2026-12-24"
+    "2026-12-24",
+    "2026-12-25",
+    "2026-12-26"
    ],
    "seats": [
     "EXECUTIVE ₹345",
@@ -404,7 +406,9 @@
   "Avengers: Doomsday | Cinepolis: Lulu Mall, Hyderabad | MS INFVSN 3D | 2K LASER DOLBY 7.1": {
    "dates": [
     "2026-12-23",
-    "2026-12-24"
+    "2026-12-24",
+    "2026-12-25",
+    "2026-12-26"
    ],
    "seats": [
     "NORMAL ₹345",
@@ -835,7 +839,8 @@
   "Avengers: Doomsday | Miraj Cinemas: CineTown, Miyapur | MS INFVSN 3D | (no label)": {
    "dates": [
     "2026-12-23",
-    "2026-12-24"
+    "2026-12-24",
+    "2026-12-25"
    ],
    "seats": [
     "3D EXECUTIVE ₹225",
@@ -903,7 +908,8 @@
   "Avengers: Doomsday | Miraj Cinemas: Shalini Shivani, Kothapet | MS INFVSN 3D | (no label)": {
    "dates": [
     "2026-12-23",
-    "2026-12-24"
+    "2026-12-24",
+    "2026-12-25"
    ],
    "seats": [
     "3D EXECUTIVE ₹345",
@@ -2741,6 +2747,12 @@
    "movie": "Dune: Part Three",
    "type": "DOLBY CINEMA 2D",
    "web_name": "dune-part-three-dolby-cinema-2d"
+  },
+  "ET00526402|20261223": {
+   "language": "English",
+   "movie": "Dune: Part Three",
+   "type": "EPIQ",
+   "web_name": "dune-part-three-epiq"
   },
   "ET00526402|20261224": {
    "language": "English",
