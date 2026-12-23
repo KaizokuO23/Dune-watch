@@ -1124,7 +1124,10 @@
   "Avengers: Doomsday | PVR: Central Mall, Panjagutta | MS INFVSN 2D | (no label)": {
    "dates": [
     "2026-12-23",
-    "2026-12-24"
+    "2026-12-24",
+    "2026-12-25",
+    "2026-12-26",
+    "2026-12-27"
    ],
    "seats": [
     "CLASSIC ₹295"
@@ -1157,7 +1160,10 @@
   "Avengers: Doomsday | PVR: Irrum Manzil, Hyderabad | 2D | (no label)": {
    "dates": [
     "2026-12-23",
-    "2026-12-24"
+    "2026-12-24",
+    "2026-12-25",
+    "2026-12-26",
+    "2026-12-27"
    ],
    "seats": [
     "CLASSIC ₹295",
@@ -1180,7 +1186,10 @@
   "Avengers: Doomsday | PVR: Irrum Manzil, Hyderabad | MS INFVSN 2D | (no label)": {
    "dates": [
     "2026-12-23",
-    "2026-12-24"
+    "2026-12-24",
+    "2026-12-25",
+    "2026-12-26",
+    "2026-12-27"
    ],
    "seats": [
     "CLASSIC ₹295",
@@ -1800,7 +1809,8 @@
    "dates": [
     "2026-12-23",
     "2026-12-24",
-    "2026-12-25"
+    "2026-12-25",
+    "2026-12-26"
    ],
    "seats": [
     "Executive ₹199",
@@ -1821,10 +1831,14 @@
   },
   "Dune: Part Three | INOX: GSM Mall, Hyderabad | 2D | (no label)": {
    "dates": [
-    "2026-12-24"
+    "2026-12-24",
+    "2026-12-25",
+    "2026-12-26"
    ],
    "seats": [
+    "EXECUTIVE ₹199",
     "EXECUTIVE ₹295",
+    "ROYAL ₹299",
     "ROYAL ₹354"
    ]
   },
@@ -2071,10 +2085,15 @@
   "Dune: Part Three | PVR: Irrum Manzil, Hyderabad | 2D | (no label)": {
    "dates": [
     "2026-12-23",
-    "2026-12-24"
+    "2026-12-24",
+    "2026-12-25",
+    "2026-12-26",
+    "2026-12-27"
    ],
    "seats": [
+    "CLASSIC ₹199",
     "CLASSIC ₹295",
+    "RECLINER ₹299",
     "RECLINER ₹354"
    ]
   },
@@ -2328,6 +2347,24 @@
    "web_name": "avengers-doomsday-ms-infinity-vision-2d"
   },
   "ET00526287|20261224": {
+   "language": "English",
+   "movie": "Avengers: Doomsday",
+   "type": "MS INFVSN 2D",
+   "web_name": "avengers-doomsday-ms-infinity-vision-2d"
+  },
+  "ET00526287|20261225": {
+   "language": "English",
+   "movie": "Avengers: Doomsday",
+   "type": "MS INFVSN 2D",
+   "web_name": "avengers-doomsday-ms-infinity-vision-2d"
+  },
+  "ET00526287|20261226": {
+   "language": "English",
+   "movie": "Avengers: Doomsday",
+   "type": "MS INFVSN 2D",
+   "web_name": "avengers-doomsday-ms-infinity-vision-2d"
+  },
+  "ET00526287|20261227": {
    "language": "English",
    "movie": "Avengers: Doomsday",
    "type": "MS INFVSN 2D",
