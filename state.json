@@ -543,7 +543,8 @@
   "Avengers: Doomsday | INOX GVK One, Banjara Hills: Hyderabad | 3D | (no label)": {
    "dates": [
     "2026-12-23",
-    "2026-12-25"
+    "2026-12-25",
+    "2026-12-26"
    ],
    "seats": [
     "Executive ₹345",
@@ -593,7 +594,8 @@
   },
   "Avengers: Doomsday | INOX: GSM Mall, Hyderabad | 3D | (no label)": {
    "dates": [
-    "2026-12-23"
+    "2026-12-23",
+    "2026-12-25"
    ],
    "seats": [
     "EXECUTIVE ₹345",
@@ -661,7 +663,9 @@
   "Avengers: Doomsday | INOX: Prism Mall, Hyderabad | 3D | (no label)": {
    "dates": [
     "2026-12-23",
-    "2026-12-24"
+    "2026-12-24",
+    "2026-12-25",
+    "2026-12-26"
    ],
    "seats": [
     "CLASSIC ₹345",
@@ -1010,7 +1014,10 @@
   "Avengers: Doomsday | PVR Lakeshore PXL 4K Laser ATMOS DTS-X Y Junction | MS INFVSN 3D | PXL": {
    "dates": [
     "2026-12-23",
-    "2026-12-24"
+    "2026-12-24",
+    "2026-12-25",
+    "2026-12-26",
+    "2026-12-27"
    ],
    "seats": [
     "CLASSIC ROWS ₹359",
@@ -1160,7 +1167,10 @@
   "Avengers: Doomsday | PVR: Irrum Manzil, Hyderabad | 3D | (no label)": {
    "dates": [
     "2026-12-23",
-    "2026-12-24"
+    "2026-12-24",
+    "2026-12-25",
+    "2026-12-26",
+    "2026-12-27"
    ],
    "seats": [
     "CLASSIC ₹345",
@@ -1180,7 +1190,10 @@
   "Avengers: Doomsday | PVR: Irrum Manzil, Hyderabad | MS INFVSN 4DX 3D | 4DX": {
    "dates": [
     "2026-12-23",
-    "2026-12-24"
+    "2026-12-24",
+    "2026-12-25",
+    "2026-12-26",
+    "2026-12-27"
    ],
    "seats": [
     "4DX ₹479"
@@ -1264,7 +1277,9 @@
    "dates": [
     "2026-12-23",
     "2026-12-24",
-    "2026-12-25"
+    "2026-12-25",
+    "2026-12-26",
+    "2026-12-27"
    ],
    "seats": [
     "CLASSIC ₹345"
@@ -1292,7 +1307,8 @@
   "Avengers: Doomsday | PVR: RK Cineplex, Hyderabad | MS INFVSN 3D | ATMOS": {
    "dates": [
     "2026-12-23",
-    "2026-12-24"
+    "2026-12-24",
+    "2026-12-25"
    ],
    "seats": [
     "CLASSIC ₹345",
@@ -2335,6 +2351,18 @@
    "type": "3D",
    "web_name": "avengers-doomsday-3d"
   },
+  "ET00526289|20261226": {
+   "language": "English",
+   "movie": "Avengers: Doomsday",
+   "type": "3D",
+   "web_name": "avengers-doomsday-3d"
+  },
+  "ET00526289|20261227": {
+   "language": "English",
+   "movie": "Avengers: Doomsday",
+   "type": "3D",
+   "web_name": "avengers-doomsday-3d"
+  },
   "ET00526306|20261223": {
    "language": "English",
    "movie": "Avengers: Doomsday",
@@ -2396,6 +2424,24 @@
    "web_name": "avengers-doomsday-ms-infinity-vision4dx-3d"
   },
   "ET00526320|20261224": {
+   "language": "English",
+   "movie": "Avengers: Doomsday",
+   "type": "MS INFVSN 4DX 3D",
+   "web_name": "avengers-doomsday-ms-infinity-vision4dx-3d"
+  },
+  "ET00526320|20261225": {
+   "language": "English",
+   "movie": "Avengers: Doomsday",
+   "type": "MS INFVSN 4DX 3D",
+   "web_name": "avengers-doomsday-ms-infinity-vision4dx-3d"
+  },
+  "ET00526320|20261226": {
+   "language": "English",
+   "movie": "Avengers: Doomsday",
+   "type": "MS INFVSN 4DX 3D",
+   "web_name": "avengers-doomsday-ms-infinity-vision4dx-3d"
+  },
+  "ET00526320|20261227": {
    "language": "English",
    "movie": "Avengers: Doomsday",
    "type": "MS INFVSN 4DX 3D",
