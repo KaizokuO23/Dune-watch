@@ -544,7 +544,8 @@
    "dates": [
     "2026-12-23",
     "2026-12-25",
-    "2026-12-26"
+    "2026-12-26",
+    "2026-12-27"
    ],
    "seats": [
     "Executive ₹345",
@@ -990,7 +991,8 @@
   "Avengers: Doomsday | PVR ICON: Hitech, Madhapur, Hyderabad | 3D | ATMOS": {
    "dates": [
     "2026-12-23",
-    "2026-12-24"
+    "2026-12-24",
+    "2026-12-25"
    ],
    "seats": [
     "CLASSIC ₹345",
@@ -1819,7 +1821,8 @@
     "2026-12-23",
     "2026-12-24",
     "2026-12-25",
-    "2026-12-26"
+    "2026-12-26",
+    "2026-12-27"
    ],
    "seats": [
     "Executive ₹199",
@@ -1911,10 +1914,15 @@
   "Dune: Part Three | INOX: Sattva Necklace Mall, Kavadiguda | 2D | Atmos": {
    "dates": [
     "2026-12-23",
-    "2026-12-24"
+    "2026-12-24",
+    "2026-12-25",
+    "2026-12-26",
+    "2026-12-27"
    ],
    "seats": [
+    "Executive ₹199",
     "Executive ₹295",
+    "Royal ₹299",
     "Royal ₹354"
    ]
   },
@@ -2147,9 +2155,11 @@
   "Dune: Part Three | PVR: Nexus Mall Kukatpally, Hyderabad | 2D | (no label)": {
    "dates": [
     "2026-12-23",
-    "2026-12-24"
+    "2026-12-24",
+    "2026-12-25"
    ],
    "seats": [
+    "CLASSIC ₹199",
     "CLASSIC ₹295",
     "RECLINER ₹354"
    ]
