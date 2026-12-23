@@ -50,7 +50,7 @@ Wed 23 Dec, Thu 24 Dec, Fri 25 Dec, Sat 26 Dec, Sun 27 Dec, Mon 28 Dec, Tue 29 D
 | Avengers: Doomsday | Asian Cineplanet Multiplex: Kompally | 2D | SCREEN 4 | GOLD ₹295 | Fri 25 Dec, Sat 26 Dec, Sun 27 Dec |
 | Avengers: Doomsday | Asian Cineplanet Multiplex: Kompally | 3D | SCREEN 1 | 3D GOLD ₹325 | Wed 23 Dec |
 | Avengers: Doomsday | Asian Cineplanet Multiplex: Kompally | 3D | SCREEN 3 | 3D GOLD ₹325 | Wed 23 Dec |
-| Avengers: Doomsday | Asian M Cube Mall: Attapur | 3D | 4K DOLBY ATMOS | 3D GOLD ₹325, 3D RECLINERS ₹380 | Wed 23 Dec |
+| Avengers: Doomsday | Asian M Cube Mall: Attapur | 3D | 4K DOLBY ATMOS | 3D GOLD ₹325, 3D RECLINERS ₹380 | Wed 23 Dec, Thu 24 Dec |
 | Avengers: Doomsday | Asian Mukta A2 Sensation Cinema: Kairathabad | 3D | (no label) | PREMIUM BALCONY ₹170, PREMIUM SOFA ₹195, RECLINER ₹255, SILVER ₹70 | Wed 23 Dec |
 | Avengers: Doomsday | Asian Radhika Multiplex: ECIL | 2D | 2K | 3D GOLD ₹325, GOLD ₹295 | Wed 23 Dec, Thu 24 Dec |
 | Avengers: Doomsday | CONNPLEX Luxuriance Cinemas: Mpm Mall, Banjara Hil | 3D | DOLBY 7.1 | 3D LOUNGER ₹325, 3D MILLER ₹325 | Wed 23 Dec, Thu 24 Dec |
