@@ -1302,7 +1302,9 @@
    "dates": [
     "2026-12-23",
     "2026-12-24",
-    "2026-12-25"
+    "2026-12-25",
+    "2026-12-26",
+    "2026-12-27"
    ],
    "seats": [
     "EXECUTIVE ₹295"
@@ -2078,7 +2080,9 @@
    "dates": [
     "2026-12-23",
     "2026-12-24",
-    "2026-12-25"
+    "2026-12-25",
+    "2026-12-26",
+    "2026-12-27"
    ],
    "seats": [
     "EXECUTIVE ₹295"
@@ -2328,6 +2332,24 @@
    "type": "HDR By Barco",
    "web_name": "dune-part-three-hdr-by-barco"
   },
+  "ET00526390|20261225": {
+   "language": "English",
+   "movie": "Dune: Part Three",
+   "type": "HDR By Barco",
+   "web_name": "dune-part-three-hdr-by-barco"
+  },
+  "ET00526390|20261226": {
+   "language": "English",
+   "movie": "Dune: Part Three",
+   "type": "HDR By Barco",
+   "web_name": "dune-part-three-hdr-by-barco"
+  },
+  "ET00526390|20261227": {
+   "language": "English",
+   "movie": "Dune: Part Three",
+   "type": "HDR By Barco",
+   "web_name": "dune-part-three-hdr-by-barco"
+  },
   "ET00526391|20261223": {
    "language": "English",
    "movie": "Dune: Part Three",
@@ -2347,6 +2369,24 @@
    "web_name": "avengers-doomsday-hdr-by-barco"
   },
   "ET00526396|20261224": {
+   "language": "English",
+   "movie": "Avengers: Doomsday",
+   "type": "HDR By Barco",
+   "web_name": "avengers-doomsday-hdr-by-barco"
+  },
+  "ET00526396|20261225": {
+   "language": "English",
+   "movie": "Avengers: Doomsday",
+   "type": "HDR By Barco",
+   "web_name": "avengers-doomsday-hdr-by-barco"
+  },
+  "ET00526396|20261226": {
+   "language": "English",
+   "movie": "Avengers: Doomsday",
+   "type": "HDR By Barco",
+   "web_name": "avengers-doomsday-hdr-by-barco"
+  },
+  "ET00526396|20261227": {
    "language": "English",
    "movie": "Avengers: Doomsday",
    "type": "HDR By Barco",
@@ -3864,6 +3904,18 @@
    "open": true,
    "what": "[Prasads] Dune: Part Three · Prasads Multiplex: Hyderabad · Fri 25 Dec 08:20 PM · HDR By Barco · PCX HDR by BARCO"
   },
+  "ET00526390|PRHN|20261225|260520": {
+   "open": true,
+   "what": "[Prasads] Dune: Part Three · Prasads Multiplex: Hyderabad · Fri 25 Dec 08:35 PM · HDR By Barco · PCX HDR by BARCO"
+  },
+  "ET00526390|PRHN|20261226|260522": {
+   "open": true,
+   "what": "[Prasads] Dune: Part Three · Prasads Multiplex: Hyderabad · Sat 26 Dec 08:30 PM · HDR By Barco · PCX HDR by BARCO"
+  },
+  "ET00526390|PRHN|20261227|260528": {
+   "open": true,
+   "what": "[Prasads] Dune: Part Three · Prasads Multiplex: Hyderabad · Sun 27 Dec 08:30 PM · HDR By Barco · PCX HDR by BARCO"
+  },
   "ET00526396|PRHN|20261219|259413": {
    "open": false,
    "what": "[Prasads] Avengers: Doomsday · Prasads Multiplex: Hyderabad · Sat 19 Dec 11:30 AM · HDR By Barco · PCX HDR by BARCO"
@@ -3939,6 +3991,18 @@
   "ET00526396|PRHN|20261225|260204": {
    "open": true,
    "what": "[Prasads] Avengers: Doomsday · Prasads Multiplex: Hyderabad · Fri 25 Dec 11:20 PM · HDR By Barco · PCX HDR by BARCO"
+  },
+  "ET00526396|PRHN|20261225|260521": {
+   "open": true,
+   "what": "[Prasads] Avengers: Doomsday · Prasads Multiplex: Hyderabad · Fri 25 Dec 11:40 PM · HDR By Barco · PCX HDR by BARCO"
+  },
+  "ET00526396|PRHN|20261226|260523": {
+   "open": true,
+   "what": "[Prasads] Avengers: Doomsday · Prasads Multiplex: Hyderabad · Sat 26 Dec 11:30 PM · HDR By Barco · PCX HDR by BARCO"
+  },
+  "ET00526396|PRHN|20261227|260529": {
+   "open": true,
+   "what": "[Prasads] Avengers: Doomsday · Prasads Multiplex: Hyderabad · Sun 27 Dec 11:30 PM · HDR By Barco · PCX HDR by BARCO"
   },
   "ET00526401|ALUC|20261219|8025": {
    "open": true,

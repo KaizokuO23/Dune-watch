@@ -154,7 +154,7 @@ Wed 23 Dec, Thu 24 Dec, Fri 25 Dec, Sat 26 Dec, Sun 27 Dec, Mon 28 Dec, Tue 29 D
 | Avengers: Doomsday | Platinum Movietime Cinema: Gachibowli SLN Terminus | 3D | RECLINER | 3D RECLINER ₹400 | Wed 23 Dec, Thu 24 Dec |
 | Avengers: Doomsday | Prasads Multiplex: Hyderabad | 2D | (no label) | EXECUTIVE ₹295 | Wed 23 Dec |
 | Avengers: Doomsday | Prasads Multiplex: Hyderabad | HDR By Barco | (no label) | EXECUTIVE ₹295 | Wed 23 Dec |
-| Avengers: Doomsday | Prasads Multiplex: Hyderabad | HDR By Barco | PCX HDR by BARCO | EXECUTIVE ₹295 | Wed 23 Dec, Thu 24 Dec, Fri 25 Dec |
+| Avengers: Doomsday | Prasads Multiplex: Hyderabad | HDR By Barco | PCX HDR by BARCO | EXECUTIVE ₹295 | Wed 23 Dec, Thu 24 Dec, Fri 25 Dec, Sat 26 Dec, Sun 27 Dec |
 | Avengers: Doomsday | Prasads Multiplex: Hyderabad | MS INFVSN 3D | Infinity Vision 3D |  EXECUTIVE + 3D Glass ₹325 | Wed 23 Dec |
 | Avengers: Doomsday | Prasads Multiplex: Hyderabad | MS INFVSN 3D | Infinity Vision 3D/BARCO 4K LASER |  EXECUTIVE + 3D Glass ₹325 | Wed 23 Dec |
 | Avengers: Doomsday | Prasads Multiplex: Hyderabad | MS INFVSN 3D | PCX Screen | GOLD + 3D GlassL ₹400 | Wed 23 Dec, Thu 24 Dec, Fri 25 Dec, Sat 26 Dec, Sun 27 Dec, Mon 28 Dec, Tue 29 Dec, Wed 30 Dec |
@@ -231,7 +231,7 @@ Wed 23 Dec, Thu 24 Dec, Fri 25 Dec, Sat 26 Dec, Sun 27 Dec, Mon 28 Dec, Tue 29 D
 | Dune: Part Three | Platinum Movietime Cinema: Gachibowli SLN Terminus | 2D | RECLINER | RECLINER ₹350 | Wed 23 Dec, Thu 24 Dec |
 | Dune: Part Three | Prasads Multiplex: Hyderabad | 2D | PCX Screen | GOLD ₹295 | Wed 23 Dec, Thu 24 Dec, Fri 25 Dec, Sat 26 Dec, Sun 27 Dec, Mon 28 Dec, Tue 29 Dec, Wed 30 Dec |
 | Dune: Part Three | Prasads Multiplex: Hyderabad | HDR By Barco | (no label) | EXECUTIVE ₹295 | Wed 23 Dec |
-| Dune: Part Three | Prasads Multiplex: Hyderabad | HDR By Barco | PCX HDR by BARCO | EXECUTIVE ₹295 | Wed 23 Dec, Thu 24 Dec, Fri 25 Dec |
+| Dune: Part Three | Prasads Multiplex: Hyderabad | HDR By Barco | PCX HDR by BARCO | EXECUTIVE ₹295 | Wed 23 Dec, Thu 24 Dec, Fri 25 Dec, Sat 26 Dec, Sun 27 Dec |
 | Dune: Part Three | Sudarshan 35MM 4k Laser & Dolby Atmos: RTC X Roads | 2D | 4K DOLBY ATMOS | FIRST CLASS ₹150, LOWER BALCONY ₹250, SECOND CLASS ₹100, UPPER BALCONY ₹250 | Wed 23 Dec |
 | Dune: Part Three | Tivoli Cinemas: Secunderabad | 2D | LASER DOLBY 7.1 | GOLD LOWER ₹250, GOLD UPPER ₹250 | Wed 23 Dec |
 | Dune: Part Three | Tivoli Cinemas: Secunderabad | 2D | SCREEN 3 | GOLD ₹250 | Wed 23 Dec |
