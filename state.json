@@ -572,6 +572,17 @@
     "ROYALE ₹354"
    ]
   },
+  "Avengers: Doomsday | INOX: Ashoka One, 4K LASER Dolby ATMOS: Kukatpally | 3D | (no label)": {
+   "dates": [
+    "2026-12-25",
+    "2026-12-26",
+    "2026-12-27"
+   ],
+   "seats": [
+    "EXECUTIVE ₹345",
+    "ROYALE ₹400"
+   ]
+  },
   "Avengers: Doomsday | INOX: Ashoka One, 4K LASER Dolby ATMOS: Kukatpally | MS INFVSN 3D | (no label)": {
    "dates": [
     "2026-12-23",
@@ -629,9 +640,13 @@
   "Avengers: Doomsday | INOX: Maheshwari Parmeshwari Mall, Kachiguda | 3D | (no label)": {
    "dates": [
     "2026-12-23",
-    "2026-12-24"
+    "2026-12-24",
+    "2026-12-25",
+    "2026-12-26",
+    "2026-12-27"
    ],
    "seats": [
+    "Executive ₹330",
     "Executive ₹345"
    ]
   },
@@ -998,7 +1013,9 @@
    "dates": [
     "2026-12-23",
     "2026-12-24",
-    "2026-12-25"
+    "2026-12-25",
+    "2026-12-26",
+    "2026-12-27"
    ],
    "seats": [
     "CLASSIC ₹345",
@@ -1239,7 +1256,9 @@
   "Avengers: Doomsday | PVR: Musarambagh, Hyderabad | 3D | (no label)": {
    "dates": [
     "2026-12-23",
-    "2026-12-24"
+    "2026-12-24",
+    "2026-12-25",
+    "2026-12-26"
    ],
    "seats": [
     "CLASSIC ₹345",
@@ -1286,7 +1305,8 @@
   "Avengers: Doomsday | PVR: Nexus Mall Kukatpally, Hyderabad | 3D | (no label)": {
    "dates": [
     "2026-12-23",
-    "2026-12-24"
+    "2026-12-24",
+    "2026-12-25"
    ],
    "seats": [
     "CLASSIC ₹345",
@@ -2041,7 +2061,9 @@
    "dates": [
     "2026-12-23",
     "2026-12-24",
-    "2026-12-25"
+    "2026-12-25",
+    "2026-12-26",
+    "2026-12-27"
    ],
    "seats": [
     "CLASSIC ₹199",
@@ -2052,11 +2074,16 @@
   "Dune: Part Three | PVR Lakeshore PXL 4K Laser ATMOS DTS-X Y Junction | 2D | (no label)": {
    "dates": [
     "2026-12-23",
-    "2026-12-24"
+    "2026-12-24",
+    "2026-12-25",
+    "2026-12-26",
+    "2026-12-27"
    ],
    "seats": [
+    "CLASSIC ROWS ₹199",
     "CLASSIC ROWS ₹295",
     "LOUNGER ROWS ₹354",
+    "PRIME ROWS ₹199",
     "PRIME ROWS ₹295",
     "RECLINER ROWS ₹354"
    ]
@@ -2072,7 +2099,9 @@
   },
   "Dune: Part Three | PVR Superplex Inorbit: LUXE, PXL, 4DX: Cyberabad | 2D | LUXE": {
    "dates": [
-    "2026-12-25"
+    "2026-12-25",
+    "2026-12-26",
+    "2026-12-27"
    ],
    "seats": [
     "ROYAL ROWS ₹500"
@@ -2154,7 +2183,8 @@
    "dates": [
     "2026-12-23",
     "2026-12-24",
-    "2026-12-25"
+    "2026-12-25",
+    "2026-12-26"
    ],
    "seats": [
     "CLASSIC ₹199",
@@ -2183,7 +2213,8 @@
    "dates": [
     "2026-12-23",
     "2026-12-24",
-    "2026-12-25"
+    "2026-12-25",
+    "2026-12-26"
    ],
    "seats": [
     "CLASSIC ₹199",
