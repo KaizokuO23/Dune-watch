@@ -164,5 +164,5 @@ Thu 24 Dec, Fri 25 Dec, Sat 26 Dec, Sun 27 Dec, Mon 28 Dec, Tue 29 Dec, Wed 30 D
 | Dune: Part Three | PVR: Preston, Gachibowli Hyderabad | 2D | ATMOS | CLASSIC ₹295 | Thu 24 Dec |
 | Dune: Part Three | Platinum Movietime Cinema: Gachibowli SLN Terminus | 2D | RECLINER | RECLINER ₹350 | Thu 24 Dec, Fri 25 Dec, Sat 26 Dec, Sun 27 Dec |
 | Dune: Part Three | Prasads Multiplex: Hyderabad | 2D | PCX Screen | GOLD ₹295 | Thu 24 Dec, Fri 25 Dec, Sat 26 Dec, Sun 27 Dec, Mon 28 Dec, Tue 29 Dec, Wed 30 Dec, Thu 31 Dec |
-| Dune: Part Three | Prasads Multiplex: Hyderabad | HDR By Barco | PCX HDR by BARCO | EXECUTIVE ₹295 | Thu 24 Dec, Fri 25 Dec, Sat 26 Dec, Sun 27 Dec |
+| Dune: Part Three | Prasads Multiplex: Hyderabad | HDR By Barco | PCX HDR by BARCO | EXECUTIVE ₹295 | Thu 24 Dec, Fri 25 Dec, Sat 26 Dec, Sun 27 Dec, Mon 28 Dec, Tue 29 Dec |
 | Dune: Part Three | Tivoli Cinemas: Secunderabad | 2D | SCREEN 3 | GOLD ₹250 | Thu 24 Dec |
