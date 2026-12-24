@@ -974,6 +974,14 @@
     "RECLINER ₹350"
    ]
   },
+  "Avengers: Doomsday | Tivoli Cinemas: Secunderabad | 2D | SCREEN 3": {
+   "dates": [
+    "2026-12-25"
+   ],
+   "seats": [
+    "GOLD ₹200"
+   ]
+  },
   "Avengers: Doomsday | Tivoli Cinemas: Secunderabad | 3D | LASER DOLBY 7.1": {
    "dates": [
     "2026-12-24"
@@ -1385,7 +1393,8 @@
   "Dune: Part Three | MovieMax: AMR, ECIL Secunderabad | 2D | DOLBY 7.1  ": {
    "dates": [
     "2026-12-25",
-    "2026-12-26"
+    "2026-12-26",
+    "2026-12-27"
    ],
    "seats": [
     "CLASSIC ₹250",
