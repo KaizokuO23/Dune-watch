@@ -95,7 +95,10 @@
   },
   "Avengers: Doomsday | ART CINEMAS: Vanasthalipuram | 2D | 4K ": {
    "dates": [
-    "2026-12-24"
+    "2026-12-24",
+    "2026-12-25",
+    "2026-12-26",
+    "2026-12-27"
    ],
    "seats": [
     "GOLD ₹295",
@@ -209,6 +212,15 @@
    ],
    "seats": [
     "GOLD ₹295"
+   ]
+  },
+  "Avengers: Doomsday | Asian M Cube Mall: Attapur | 2D | 4K DOLBY ATMOS": {
+   "dates": [
+    "2026-12-25"
+   ],
+   "seats": [
+    "3D GOLD ₹325",
+    "3D RECLINERS ₹380"
    ]
   },
   "Avengers: Doomsday | Asian M Cube Mall: Attapur | 3D | 4K DOLBY ATMOS": {
@@ -720,6 +732,14 @@
     "LOUNGER ROWS ₹418",
     "PRIME ROWS ₹359",
     "RECLINER ROWS ₹418"
+   ]
+  },
+  "Avengers: Doomsday | PVR Superplex Inorbit: LUXE, PXL, 4DX: Cyberabad | 2D | LUXE": {
+   "dates": [
+    "2026-12-26"
+   ],
+   "seats": [
+    "ROYAL ROWS ₹600"
    ]
   },
   "Avengers: Doomsday | PVR Superplex Inorbit: LUXE, PXL, 4DX: Cyberabad | MS INFVSN 3D | PXL": {
