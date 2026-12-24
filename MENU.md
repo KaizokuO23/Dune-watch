@@ -147,6 +147,7 @@ Thu 24 Dec, Fri 25 Dec, Sat 26 Dec, Sun 27 Dec, Mon 28 Dec, Tue 29 Dec, Wed 30 D
 | Dune: Part Three | Miraj Cinemas: CineTown, Miyapur | 2D | (no label) | EXECUTIVE ₹175, EXECUTIVEP ₹175, GOLD ₹235 | Thu 24 Dec |
 | Dune: Part Three | Miraj Cinemas: Geeta, Chandanagar | 2D | (no label) | 3D EXECUTIVE ₹345, 3D GOLD ₹400, EXECUTIVE ₹295, GOLD ₹350 | Thu 24 Dec |
 | Dune: Part Three | Miraj Cinemas: Shalini Shivani, Kothapet | 2D | (no label) | EXECUTIVE ₹295 | Thu 24 Dec |
+| Dune: Part Three | MovieMax: AMR, ECIL Secunderabad | 2D | DOLBY 7.1   | CLASSIC ₹250, PRIME ₹295, RECLINER ₹354 | Fri 25 Dec, Sat 26 Dec |
 | Dune: Part Three | MovieMax: AMR, ECIL Secunderabad | 2D | LASER & 7.1 | CLASSIC ₹250, PRIME ₹295, RECLINER ₹354 | Thu 24 Dec |
 | Dune: Part Three | PVR ICON: Hitech, Madhapur, Hyderabad | 2D | (no label) | CLASSIC ₹199, CLASSIC ₹295, RECLINER ₹354 | Thu 24 Dec, Fri 25 Dec, Sat 26 Dec, Sun 27 Dec |
 | Dune: Part Three | PVR Lakeshore PXL 4K Laser ATMOS DTS-X Y Junction | 2D | (no label) | CLASSIC ROWS ₹199, CLASSIC ROWS ₹295, LOUNGER ROWS ₹354, PRIME ROWS ₹199, PRIME ROWS ₹295, RECLINER ROWS ₹354 | Thu 24 Dec, Fri 25 Dec, Sat 26 Dec, Sun 27 Dec |
