@@ -1559,7 +1559,8 @@
    ],
    "seats": [
     "ROYAL ROWS ₹500",
-    "ROYAL ROWS ₹550"
+    "ROYAL ROWS ₹550",
+    "ROYAL ROWS ₹600"
    ]
   },
   "Dune: Part Three | PVR Superplex Inorbit: LUXE, PXL, 4DX: Cyberabad | 4DX | 4DX": {
@@ -2057,6 +2058,12 @@
    "movie": "Avengers: Doomsday",
    "type": "HDR By Barco",
    "web_name": "avengers-doomsday-hdr-by-barco"
+  },
+  "ET00526401|20261224": {
+   "language": "English",
+   "movie": "Dune: Part Three",
+   "type": "DOLBY CINEMA 2D",
+   "web_name": "dune-part-three-dolby-cinema-2d"
   },
   "ET00526401|20261225": {
    "language": "English",
