@@ -545,7 +545,10 @@
   },
   "Avengers: Doomsday | JP Cinemas: Chandanagar | 2D | DOLBY 7.1": {
    "dates": [
-    "2026-12-24"
+    "2026-12-24",
+    "2026-12-25",
+    "2026-12-26",
+    "2026-12-27"
    ],
    "seats": [
     "GOLD ₹295",
@@ -1350,6 +1353,14 @@
    "seats": [
     "Executive ₹225",
     "Executive ₹295"
+   ]
+  },
+  "Dune: Part Three | INOX: Odeon 4K, LASER, ATMOS, DTS-X: RTC X Roads | 2D | (no label)": {
+   "dates": [
+    "2026-12-25"
+   ],
+   "seats": [
+    "PRIME ROWS ₹199"
    ]
   },
   "Dune: Part Three | INOX: Odeon 4K, LASER, ATMOS, DTS-X: RTC X Roads | 2D | ATMOS": {
