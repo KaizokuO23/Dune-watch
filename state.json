@@ -1061,11 +1061,15 @@
   },
   "Avengers: Doomsday | Tivoli Cinemas: Secunderabad | 3D | LASER DOLBY 7.1": {
    "dates": [
-    "2026-12-24"
+    "2026-12-24",
+    "2026-12-25"
    ],
    "seats": [
+    "3D GOLD ₹230",
     "3D GOLD ₹325",
+    "3D LOUNGERS ₹230",
     "3D LOUNGERS ₹325",
+    "3D RECLINER ₹350",
     "3D RECLINER ₹380"
    ]
   },
