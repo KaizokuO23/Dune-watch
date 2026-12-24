@@ -907,7 +907,9 @@
     "2026-12-24",
     "2026-12-25",
     "2026-12-26",
-    "2026-12-27"
+    "2026-12-27",
+    "2026-12-28",
+    "2026-12-29"
    ],
    "seats": [
     "EXECUTIVE ₹295"
@@ -1890,6 +1892,18 @@
    "web_name": "avengers-doomsday-hdr-by-barco"
   },
   "ET00526396|20261227": {
+   "language": "English",
+   "movie": "Avengers: Doomsday",
+   "type": "HDR By Barco",
+   "web_name": "avengers-doomsday-hdr-by-barco"
+  },
+  "ET00526396|20261228": {
+   "language": "English",
+   "movie": "Avengers: Doomsday",
+   "type": "HDR By Barco",
+   "web_name": "avengers-doomsday-hdr-by-barco"
+  },
+  "ET00526396|20261229": {
    "language": "English",
    "movie": "Avengers: Doomsday",
    "type": "HDR By Barco",
@@ -3598,6 +3612,14 @@
   "ET00526396|PRHN|20261227|260529": {
    "open": true,
    "what": "[Prasads] Avengers: Doomsday · Prasads Multiplex: Hyderabad · Sun 27 Dec 11:30 PM · HDR By Barco · PCX HDR by BARCO"
+  },
+  "ET00526396|PRHN|20261228|260539": {
+   "open": true,
+   "what": "[Prasads] Avengers: Doomsday · Prasads Multiplex: Hyderabad · Mon 28 Dec 11:20 PM · HDR By Barco · PCX HDR by BARCO"
+  },
+  "ET00526396|PRHN|20261229|260629": {
+   "open": true,
+   "what": "[Prasads] Avengers: Doomsday · Prasads Multiplex: Hyderabad · Tue 29 Dec 11:20 PM · HDR By Barco · PCX HDR by BARCO"
   },
   "ET00526401|ALUC|20261219|8025": {
    "open": true,
