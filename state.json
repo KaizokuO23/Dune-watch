@@ -230,7 +230,9 @@
    "dates": [
     "2026-12-24",
     "2026-12-25",
-    "2026-12-26"
+    "2026-12-26",
+    "2026-12-28",
+    "2026-12-29"
    ],
    "seats": [
     "3D LOUNGER ₹325",
@@ -1771,6 +1773,18 @@
    "web_name": "avengers-doomsday-3d"
   },
   "ET00526289|20261227": {
+   "language": "English",
+   "movie": "Avengers: Doomsday",
+   "type": "3D",
+   "web_name": "avengers-doomsday-3d"
+  },
+  "ET00526289|20261228": {
+   "language": "English",
+   "movie": "Avengers: Doomsday",
+   "type": "3D",
+   "web_name": "avengers-doomsday-3d"
+  },
+  "ET00526289|20261229": {
    "language": "English",
    "movie": "Avengers: Doomsday",
    "type": "3D",
