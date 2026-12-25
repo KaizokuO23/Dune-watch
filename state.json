@@ -281,7 +281,10 @@
    "dates": [
     "2026-12-25",
     "2026-12-26",
-    "2026-12-27"
+    "2026-12-27",
+    "2026-12-28",
+    "2026-12-29",
+    "2026-12-30"
    ],
    "seats": [
     "EXECUTIVE ₹295",
@@ -992,7 +995,9 @@
    "dates": [
     "2026-12-25",
     "2026-12-26",
-    "2026-12-27"
+    "2026-12-27",
+    "2026-12-29",
+    "2026-12-30"
    ],
    "seats": [
     "EXECUTIVE ₹295",
@@ -1347,6 +1352,24 @@
    "web_name": "avengers-doomsday-ms-infinity-vision-2d"
   },
   "ET00526287|20261227": {
+   "language": "English",
+   "movie": "Avengers: Doomsday",
+   "type": "MS INFVSN 2D",
+   "web_name": "avengers-doomsday-ms-infinity-vision-2d"
+  },
+  "ET00526287|20261228": {
+   "language": "English",
+   "movie": "Avengers: Doomsday",
+   "type": "MS INFVSN 2D",
+   "web_name": "avengers-doomsday-ms-infinity-vision-2d"
+  },
+  "ET00526287|20261229": {
+   "language": "English",
+   "movie": "Avengers: Doomsday",
+   "type": "MS INFVSN 2D",
+   "web_name": "avengers-doomsday-ms-infinity-vision-2d"
+  },
+  "ET00526287|20261230": {
    "language": "English",
    "movie": "Avengers: Doomsday",
    "type": "MS INFVSN 2D",
