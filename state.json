@@ -299,7 +299,8 @@
     "2026-12-27",
     "2026-12-28",
     "2026-12-29",
-    "2026-12-30"
+    "2026-12-30",
+    "2026-12-31"
    ],
    "seats": [
     "EXECUTIVE ₹345",
@@ -310,7 +311,11 @@
    "dates": [
     "2026-12-25",
     "2026-12-26",
-    "2026-12-27"
+    "2026-12-27",
+    "2026-12-28",
+    "2026-12-29",
+    "2026-12-30",
+    "2026-12-31"
    ],
    "seats": [
     "EXECUTIVE ₹345"
@@ -1457,6 +1462,12 @@
    "web_name": "avengers-doomsday-ms-infinity-vsn-3d"
   },
   "ET00526306|20261230": {
+   "language": "English",
+   "movie": "Avengers: Doomsday",
+   "type": "MS INFVSN 3D",
+   "web_name": "avengers-doomsday-ms-infinity-vsn-3d"
+  },
+  "ET00526306|20261231": {
    "language": "English",
    "movie": "Avengers: Doomsday",
    "type": "MS INFVSN 3D",
