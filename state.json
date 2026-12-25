@@ -284,7 +284,8 @@
     "2026-12-27",
     "2026-12-28",
     "2026-12-29",
-    "2026-12-30"
+    "2026-12-30",
+    "2026-12-31"
    ],
    "seats": [
     "EXECUTIVE ₹295",
@@ -996,8 +997,10 @@
     "2026-12-25",
     "2026-12-26",
     "2026-12-27",
+    "2026-12-28",
     "2026-12-29",
-    "2026-12-30"
+    "2026-12-30",
+    "2026-12-31"
    ],
    "seats": [
     "EXECUTIVE ₹295",
@@ -1339,6 +1342,12 @@
    "type": "2D",
    "web_name": "dune-part-three"
   },
+  "ET00491771|20261231": {
+   "language": "English",
+   "movie": "Dune: Part Three",
+   "type": "2D",
+   "web_name": "dune-part-three"
+  },
   "ET00526287|20261225": {
    "language": "English",
    "movie": "Avengers: Doomsday",
@@ -1370,6 +1379,12 @@
    "web_name": "avengers-doomsday-ms-infinity-vision-2d"
   },
   "ET00526287|20261230": {
+   "language": "English",
+   "movie": "Avengers: Doomsday",
+   "type": "MS INFVSN 2D",
+   "web_name": "avengers-doomsday-ms-infinity-vision-2d"
+  },
+  "ET00526287|20261231": {
    "language": "English",
    "movie": "Avengers: Doomsday",
    "type": "MS INFVSN 2D",
