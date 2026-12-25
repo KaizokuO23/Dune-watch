@@ -34,7 +34,7 @@ Fri 25 Dec, Sat 26 Dec, Sun 27 Dec, Mon 28 Dec, Tue 29 Dec, Wed 30 Dec, Thu 31 D
 | Avengers: Doomsday | Aparna Cinemas: Nallagandla | 2D | 4K DOLBY 7.1 | EXECUTIVE ₹295, GOLD ₹350 | Fri 25 Dec, Sat 26 Dec, Sun 27 Dec |
 | Avengers: Doomsday | Aparna Cinemas: Nallagandla | 2D | 4K DOLBY ATMOS | EXECUTIVE ₹295, GOLD ₹350 | Fri 25 Dec, Sat 26 Dec, Sun 27 Dec |
 | Avengers: Doomsday | Aparna Cinemas: Shamshabad | 2D | Barco Dolby 7.1 | CLASSIC ₹295, GOLD ₹350 | Fri 25 Dec, Sat 26 Dec, Sun 27 Dec |
-| Avengers: Doomsday | Asian Cinemart: RC Puram | 2D | 4K DOLBY 7.1 | PLATINUM ₹295, SOFA ₹330 | Fri 25 Dec, Sat 26 Dec, Sun 27 Dec |
+| Avengers: Doomsday | Asian Cinemart: RC Puram | 2D | 4K DOLBY 7.1 | PLATINUM ₹295, SOFA ₹330 | Fri 25 Dec, Sat 26 Dec, Sun 27 Dec, Mon 28 Dec, Tue 29 Dec, Wed 30 Dec |
 | Avengers: Doomsday | Asian Cineplanet Multiplex: Kompally | 2D | SCREEN 4 | GOLD ₹295 | Fri 25 Dec, Sat 26 Dec, Sun 27 Dec |
 | Avengers: Doomsday | Asian M Cube Mall: Attapur | 2D | 4K DOLBY ATMOS | 3D GOLD ₹325, 3D RECLINERS ₹380 | Fri 25 Dec |
 | Avengers: Doomsday | Asian M Cube Mall: Attapur | 3D | 4K DOLBY ATMOS | 3D GOLD ₹325, 3D RECLINERS ₹380 | Fri 25 Dec, Sat 26 Dec, Sun 27 Dec |
