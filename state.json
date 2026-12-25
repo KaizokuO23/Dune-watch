@@ -28,7 +28,8 @@
     "2026-12-26",
     "2026-12-27",
     "2026-12-28",
-    "2026-12-29"
+    "2026-12-29",
+    "2026-12-30"
    ],
    "seats": [
     "3D DIRECTOR CHOICE ₹450",
@@ -3217,6 +3218,14 @@
   "ET00526336|ALUC|20261229|8322": {
    "open": true,
    "what": "[Allu Cinemas] Avengers: Doomsday · ALLU Cinemas: Kokapet · Tue 29 Dec 07:50 PM · DOLBY CINEMA 3D · DOLBY CINEMA"
+  },
+  "ET00526336|ALUC|20261230|8324": {
+   "open": true,
+   "what": "[Allu Cinemas] Avengers: Doomsday · ALLU Cinemas: Kokapet · Wed 30 Dec 10:00 AM · DOLBY CINEMA 3D · DOLBY CINEMA"
+  },
+  "ET00526336|ALUC|20261230|8325": {
+   "open": true,
+   "what": "[Allu Cinemas] Avengers: Doomsday · ALLU Cinemas: Kokapet · Wed 30 Dec 01:10 PM · DOLBY CINEMA 3D · DOLBY CINEMA"
   },
   "ET00526390|AMBH|20261219|122909": {
    "open": false,
