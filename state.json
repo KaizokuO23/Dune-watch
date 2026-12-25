@@ -64,7 +64,8 @@
   },
   "Avengers: Doomsday | AMB Cinemas: Gachibowli | 2D | VIP SCREEN": {
    "dates": [
-    "2026-12-25"
+    "2026-12-25",
+    "2026-12-26"
    ],
    "seats": [
     "PLATINUM ₹350"
@@ -1722,6 +1723,14 @@
   "ET00439706|AMBH|20261226|124512": {
    "open": true,
    "what": "[AMB Gachibowli] Avengers: Doomsday · AMB Cinemas: Gachibowli · Sat 26 Dec 01:30 PM · 2D · BARCO FLAGSHIP  DOLBY ATMOS"
+  },
+  "ET00439706|AMBH|20261226|124516": {
+   "open": true,
+   "what": "[AMB Gachibowli] Avengers: Doomsday · AMB Cinemas: Gachibowli · Sat 26 Dec 09:50 AM · 2D · VIP SCREEN"
+  },
+  "ET00439706|AMBH|20261226|124641": {
+   "open": true,
+   "what": "[AMB Gachibowli] Avengers: Doomsday · AMB Cinemas: Gachibowli · Sat 26 Dec 04:45 PM · 2D · BARCO FLAGSHIP  DOLBY ATMOS"
   },
   "ET00439706|AMBH|20261227|124634": {
    "open": true,
