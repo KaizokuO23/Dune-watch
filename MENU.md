@@ -105,6 +105,7 @@ Sat 26 Dec, Sun 27 Dec, Mon 28 Dec, Tue 29 Dec, Wed 30 Dec, Thu 31 Dec
 | Dune: Part Three | Aparna Cinemas: Shamshabad | 2D | Barco Dolby 7.1 | CLASSIC ₹295, GOLD ₹350 | Sat 26 Dec, Sun 27 Dec |
 | Dune: Part Three | Aparna Cinemas: Shamshabad | 2D | VIP SCREEN | GOLD ₹350 | Sat 26 Dec, Sun 27 Dec, Mon 28 Dec, Tue 29 Dec, Wed 30 Dec |
 | Dune: Part Three | Asian Cineplanet Multiplex: Kompally | 2D | SCREEN 4 | GOLD ₹250 | Sat 26 Dec, Sun 27 Dec |
+| Dune: Part Three | Asian M Cube Mall: Attapur | 2D | 4K DOLBY ATMOS | GOLD ₹250, RECLINERS ₹300 | Mon 28 Dec, Tue 29 Dec, Wed 30 Dec |
 | Dune: Part Three | Asian M Cube Mall: Attapur | 2D | DOLBY 7.1 | GOLD ₹250, RECLINERS ₹300 | Sat 26 Dec, Sun 27 Dec |
 | Dune: Part Three | Cinepolis: DSL Virtue Mall Uppal, Hyderabad | 2D | (no label) | EXECUTIVE ₹295, NORMAL ₹295, VIP ₹354 | Sat 26 Dec, Sun 27 Dec |
 | Dune: Part Three | Cinepolis: Lulu Mall, Hyderabad | 2D | 2K LASER DOLBY 7.1 | NORMAL ₹295, VIP ₹354 | Sat 26 Dec, Sun 27 Dec, Mon 28 Dec, Tue 29 Dec, Wed 30 Dec |
