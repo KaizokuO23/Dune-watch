@@ -433,7 +433,8 @@
   "Avengers: Doomsday | INOX: Prism Mall, Hyderabad | 3D | (no label)": {
    "dates": [
     "2026-12-26",
-    "2026-12-27"
+    "2026-12-27",
+    "2026-12-28"
    ],
    "seats": [
     "CLASSIC ₹345",
@@ -590,7 +591,8 @@
   "Avengers: Doomsday | PVR ICON: Hitech, Madhapur, Hyderabad | 3D | ATMOS": {
    "dates": [
     "2026-12-26",
-    "2026-12-27"
+    "2026-12-27",
+    "2026-12-28"
    ],
    "seats": [
     "CLASSIC ₹345",
@@ -698,7 +700,10 @@
   "Avengers: Doomsday | PVR: Irrum Manzil, Hyderabad | MS INFVSN 2D | (no label)": {
    "dates": [
     "2026-12-26",
-    "2026-12-27"
+    "2026-12-27",
+    "2026-12-28",
+    "2026-12-29",
+    "2026-12-30"
    ],
    "seats": [
     "CLASSIC ₹295",
@@ -720,6 +725,7 @@
    "dates": [
     "2026-12-26",
     "2026-12-27",
+    "2026-12-28",
     "2026-12-30"
    ],
    "seats": [
@@ -760,6 +766,7 @@
    "dates": [
     "2026-12-26",
     "2026-12-27",
+    "2026-12-28",
     "2026-12-30"
    ],
    "seats": [
@@ -1070,11 +1077,15 @@
    "dates": [
     "2026-12-26",
     "2026-12-27",
-    "2026-12-28"
+    "2026-12-28",
+    "2026-12-29",
+    "2026-12-30"
    ],
    "seats": [
+    "Executive ₹149",
     "Executive ₹199",
     "Executive ₹295",
+    "Royal ₹249",
     "Royal ₹299",
     "Royal ₹354"
    ]
@@ -1107,9 +1118,12 @@
   "Dune: Part Three | INOX: Prism Mall, Hyderabad | 2D | (no label)": {
    "dates": [
     "2026-12-26",
-    "2026-12-27"
+    "2026-12-27",
+    "2026-12-28",
+    "2026-12-29"
    ],
    "seats": [
+    "CLASSIC ₹149",
     "CLASSIC ₹199",
     "CLASSIC ₹295",
     "RECLINER ₹354"
@@ -1156,7 +1170,8 @@
   "Dune: Part Three | PVR ICON: Hitech, Madhapur, Hyderabad | 2D | (no label)": {
    "dates": [
     "2026-12-26",
-    "2026-12-27"
+    "2026-12-27",
+    "2026-12-28"
    ],
    "seats": [
     "CLASSIC ₹199",
@@ -1235,11 +1250,16 @@
   "Dune: Part Three | PVR: Irrum Manzil, Hyderabad | 2D | (no label)": {
    "dates": [
     "2026-12-26",
-    "2026-12-27"
+    "2026-12-27",
+    "2026-12-28",
+    "2026-12-29",
+    "2026-12-30"
    ],
    "seats": [
+    "CLASSIC ₹149",
     "CLASSIC ₹199",
     "CLASSIC ₹295",
+    "RECLINER ₹249",
     "RECLINER ₹299",
     "RECLINER ₹354"
    ]
@@ -1258,7 +1278,9 @@
   "Dune: Part Three | PVR: Musarambagh, Hyderabad | 2D | (no label)": {
    "dates": [
     "2026-12-26",
-    "2026-12-27"
+    "2026-12-27",
+    "2026-12-28",
+    "2026-12-30"
    ],
    "seats": [
     "CLASSIC ₹199",
@@ -1415,6 +1437,12 @@
    "web_name": "avengers-doomsday-ms-infinity-vision-2d"
   },
   "ET00526287|20261229": {
+   "language": "English",
+   "movie": "Avengers: Doomsday",
+   "type": "MS INFVSN 2D",
+   "web_name": "avengers-doomsday-ms-infinity-vision-2d"
+  },
+  "ET00526287|20261230": {
    "language": "English",
    "movie": "Avengers: Doomsday",
    "type": "MS INFVSN 2D",
