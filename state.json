@@ -437,7 +437,10 @@
   "Avengers: Doomsday | JP Cinemas: Chandanagar | 2D | DOLBY 7.1": {
    "dates": [
     "2026-12-26",
-    "2026-12-27"
+    "2026-12-27",
+    "2026-12-28",
+    "2026-12-29",
+    "2026-12-30"
    ],
    "seats": [
     "GOLD ₹295",
@@ -778,7 +781,8 @@
   "Avengers: Doomsday | Tivoli Cinemas: Secunderabad | 2D | SCREEN 3": {
    "dates": [
     "2026-12-26",
-    "2026-12-27"
+    "2026-12-27",
+    "2026-12-28"
    ],
    "seats": [
     "GOLD ₹200"
@@ -827,7 +831,8 @@
   "Dune: Part Three | ALLU Cinemas: Kokapet | 2D | LASER 4K ATMOS": {
    "dates": [
     "2026-12-26",
-    "2026-12-27"
+    "2026-12-27",
+    "2026-12-28"
    ],
    "seats": [
     "GOLD ₹295",
@@ -958,6 +963,7 @@
     "2026-12-26",
     "2026-12-27",
     "2026-12-28",
+    "2026-12-29",
     "2026-12-30"
    ],
    "seats": [
@@ -984,7 +990,8 @@
     "2026-12-26",
     "2026-12-27",
     "2026-12-28",
-    "2026-12-29"
+    "2026-12-29",
+    "2026-12-30"
    ],
    "seats": [
     "NORMAL ₹295",
@@ -1064,7 +1071,10 @@
   "Dune: Part Three | JP Cinemas: Chandanagar | 2D | DOLBY 7.1": {
    "dates": [
     "2026-12-26",
-    "2026-12-27"
+    "2026-12-27",
+    "2026-12-28",
+    "2026-12-29",
+    "2026-12-30"
    ],
    "seats": [
     "GOLD ₹250"
@@ -1873,6 +1883,10 @@
   "ET00491771|ALUC|20261227|8234": {
    "open": true,
    "what": "[Allu Cinemas] Dune: Part Three · ALLU Cinemas: Kokapet · Sun 27 Dec 11:20 PM · 2D · LASER 4K ATMOS"
+  },
+  "ET00491771|ALUC|20261228|8405": {
+   "open": true,
+   "what": "[Allu Cinemas] Dune: Part Three · ALLU Cinemas: Kokapet · Mon 28 Dec 11:25 PM · 2D · LASER 4K ATMOS"
   },
   "ET00491771|AMBH|20261219|122911": {
    "open": true,
