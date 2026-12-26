@@ -630,7 +630,10 @@
   "Avengers: Doomsday | PVR Superplex Inorbit: LUXE, PXL, 4DX: Cyberabad | MS INFVSN 4DX 3D | 4DX": {
    "dates": [
     "2026-12-26",
-    "2026-12-27"
+    "2026-12-27",
+    "2026-12-28",
+    "2026-12-29",
+    "2026-12-30"
    ],
    "seats": [
     "CLASSIC ROWS ₹656"
@@ -704,7 +707,9 @@
   "Avengers: Doomsday | PVR: Irrum Manzil, Hyderabad | MS INFVSN 4DX 3D | 4DX": {
    "dates": [
     "2026-12-26",
-    "2026-12-27"
+    "2026-12-27",
+    "2026-12-28",
+    "2026-12-30"
    ],
    "seats": [
     "4DX ₹479"
@@ -1197,9 +1202,13 @@
   "Dune: Part Three | PVR Superplex Inorbit: LUXE, PXL, 4DX: Cyberabad | 4DX | 4DX": {
    "dates": [
     "2026-12-26",
-    "2026-12-27"
+    "2026-12-27",
+    "2026-12-28",
+    "2026-12-29",
+    "2026-12-30"
    ],
    "seats": [
+    "CLASSIC ROWS ₹550",
     "CLASSIC ROWS ₹590"
    ]
   },
@@ -1235,7 +1244,9 @@
   "Dune: Part Three | PVR: Irrum Manzil, Hyderabad | 4DX | 4DX": {
    "dates": [
     "2026-12-26",
-    "2026-12-27"
+    "2026-12-27",
+    "2026-12-28",
+    "2026-12-30"
    ],
    "seats": [
     "4DX ₹413"
@@ -1478,6 +1489,24 @@
    "type": "MS INFVSN 4DX 3D",
    "web_name": "avengers-doomsday-ms-infinity-vision4dx-3d"
   },
+  "ET00526320|20261228": {
+   "language": "English",
+   "movie": "Avengers: Doomsday",
+   "type": "MS INFVSN 4DX 3D",
+   "web_name": "avengers-doomsday-ms-infinity-vision4dx-3d"
+  },
+  "ET00526320|20261229": {
+   "language": "English",
+   "movie": "Avengers: Doomsday",
+   "type": "MS INFVSN 4DX 3D",
+   "web_name": "avengers-doomsday-ms-infinity-vision4dx-3d"
+  },
+  "ET00526320|20261230": {
+   "language": "English",
+   "movie": "Avengers: Doomsday",
+   "type": "MS INFVSN 4DX 3D",
+   "web_name": "avengers-doomsday-ms-infinity-vision4dx-3d"
+  },
   "ET00526336|20261226": {
    "language": "English",
    "movie": "Avengers: Doomsday",
@@ -1545,6 +1574,24 @@
    "web_name": "dune-part-three-4dx"
   },
   "ET00526391|20261227": {
+   "language": "English",
+   "movie": "Dune: Part Three",
+   "type": "4DX",
+   "web_name": "dune-part-three-4dx"
+  },
+  "ET00526391|20261228": {
+   "language": "English",
+   "movie": "Dune: Part Three",
+   "type": "4DX",
+   "web_name": "dune-part-three-4dx"
+  },
+  "ET00526391|20261229": {
+   "language": "English",
+   "movie": "Dune: Part Three",
+   "type": "4DX",
+   "web_name": "dune-part-three-4dx"
+  },
+  "ET00526391|20261230": {
    "language": "English",
    "movie": "Dune: Part Three",
    "type": "4DX",
