@@ -163,6 +163,14 @@
     "GOLD ₹350"
    ]
   },
+  "Avengers: Doomsday | Aparna Cinemas: Shamshabad | 2D | VIP SCREEN": {
+   "dates": [
+    "2026-12-28"
+   ],
+   "seats": [
+    "GOLD ₹350"
+   ]
+  },
   "Avengers: Doomsday | Asian Cinemart: RC Puram | 2D | 4K DOLBY 7.1": {
    "dates": [
     "2026-12-27",
@@ -1590,6 +1598,12 @@
    "movie": "Avengers: Doomsday",
    "type": "HDR By Barco",
    "web_name": "avengers-doomsday-hdr-by-barco"
+  },
+  "ET00526401|20261227": {
+   "language": "English",
+   "movie": "Dune: Part Three",
+   "type": "DOLBY CINEMA 2D",
+   "web_name": "dune-part-three-dolby-cinema-2d"
   },
   "ET00526401|20261228": {
    "language": "English",
