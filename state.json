@@ -1125,7 +1125,8 @@
    "dates": [
     "2026-12-28",
     "2026-12-29",
-    "2026-12-30"
+    "2026-12-30",
+    "2026-12-31"
    ],
    "seats": [
     "EXECUTIVE ₹295"
@@ -1296,6 +1297,12 @@
    "web_name": "dune-part-three-hdr-by-barco"
   },
   "ET00526390|20261230": {
+   "language": "English",
+   "movie": "Dune: Part Three",
+   "type": "HDR By Barco",
+   "web_name": "dune-part-three-hdr-by-barco"
+  },
+  "ET00526390|20261231": {
    "language": "English",
    "movie": "Dune: Part Three",
    "type": "HDR By Barco",
@@ -3238,6 +3245,10 @@
   "ET00526390|PRHN|20261230|260638": {
    "open": true,
    "what": "[Prasads] Dune: Part Three · Prasads Multiplex: Hyderabad · Wed 30 Dec 08:20 PM · HDR By Barco · PCX HDR by BARCO"
+  },
+  "ET00526390|PRHN|20261231|260742": {
+   "open": true,
+   "what": "[Prasads] Dune: Part Three · Prasads Multiplex: Hyderabad · Thu 31 Dec 10:00 AM · HDR By Barco · PCX HDR by BARCO"
   },
   "ET00526396|PRHN|20261219|259413": {
    "open": false,
