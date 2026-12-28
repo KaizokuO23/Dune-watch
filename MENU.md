@@ -80,7 +80,7 @@ Mon 28 Dec, Tue 29 Dec, Wed 30 Dec, Thu 31 Dec
 | Avengers: Doomsday | PVR: Preston, Gachibowli Hyderabad | 3D | ATMOS | CLASSIC ₹345 | Mon 28 Dec, Tue 29 Dec, Wed 30 Dec |
 | Avengers: Doomsday | PVR: RK Cineplex, Hyderabad | MS INFVSN 3D | ATMOS | CLASSIC ₹345, RECLINER ₹404 | Mon 28 Dec, Tue 29 Dec, Wed 30 Dec |
 | Avengers: Doomsday | Platinum Movietime Cinema: Gachibowli SLN Terminus | 3D | RECLINER | 3D RECLINER ₹400 | Mon 28 Dec, Tue 29 Dec, Wed 30 Dec |
-| Avengers: Doomsday | Prasads Multiplex: Hyderabad | HDR By Barco | PCX HDR by BARCO | EXECUTIVE ₹295 | Mon 28 Dec, Tue 29 Dec, Wed 30 Dec |
+| Avengers: Doomsday | Prasads Multiplex: Hyderabad | HDR By Barco | PCX HDR by BARCO | EXECUTIVE ₹295 | Mon 28 Dec, Tue 29 Dec, Wed 30 Dec, Thu 31 Dec |
 | Avengers: Doomsday | Prasads Multiplex: Hyderabad | MS INFVSN 3D | PCX Screen | GOLD + 3D GlassL ₹400 | Mon 28 Dec, Tue 29 Dec, Wed 30 Dec, Thu 31 Dec |
 | Avengers: Doomsday | Tivoli Cinemas: Secunderabad | 2D | SCREEN 3 | GOLD ₹200 | Mon 28 Dec, Tue 29 Dec, Wed 30 Dec |
 | Avengers: Doomsday | Tivoli Cinemas: Secunderabad | 3D | LASER DOLBY 7.1 | 3D GOLD ₹230, 3D GOLD ₹325, 3D LOUNGERS ₹230, 3D LOUNGERS ₹325, 3D RECLINER ₹350, 3D RECLINER ₹380 | Mon 28 Dec, Tue 29 Dec, Wed 30 Dec |
