@@ -818,7 +818,8 @@
    "dates": [
     "2026-12-28",
     "2026-12-29",
-    "2026-12-30"
+    "2026-12-30",
+    "2026-12-31"
    ],
    "seats": [
     "GOLD ₹250",
@@ -1165,6 +1166,12 @@
    "web_name": "dune-part-three"
   },
   "ET00491771|20261230": {
+   "language": "English",
+   "movie": "Dune: Part Three",
+   "type": "2D",
+   "web_name": "dune-part-three"
+  },
+  "ET00491771|20261231": {
    "language": "English",
    "movie": "Dune: Part Three",
    "type": "2D",
