@@ -94,7 +94,8 @@
   "Avengers: Doomsday | Aparna Cinemas: Nallagandla | 2D | 4K DOLBY 7.1": {
    "dates": [
     "2027-01-01",
-    "2027-01-02"
+    "2027-01-02",
+    "2027-01-03"
    ],
    "seats": [
     "EXECUTIVE ₹295",
@@ -124,7 +125,8 @@
   "Avengers: Doomsday | Aparna Cinemas: Nallagandla | 2D | VIP SCREEN": {
    "dates": [
     "2027-01-01",
-    "2027-01-02"
+    "2027-01-02",
+    "2027-01-03"
    ],
    "seats": [
     "GOLD ₹350"
@@ -141,9 +143,24 @@
     "GOLD ₹350"
    ]
   },
+  "Avengers: Doomsday | Aparna Cinemas: Shamshabad | 2D | Infinity Vision Dolby Atmos": {
+   "dates": [
+    "2027-01-01",
+    "2027-01-02",
+    "2027-01-03"
+   ],
+   "seats": [
+    "CLASSIC ₹295",
+    "GOLD ₹350",
+    "LOUNGES ₹295"
+   ]
+  },
   "Avengers: Doomsday | Aparna Cinemas: Shamshabad | 2D | VIP SCREEN": {
    "dates": [
-    "2026-12-29"
+    "2026-12-29",
+    "2027-01-01",
+    "2027-01-02",
+    "2027-01-03"
    ],
    "seats": [
     "GOLD ₹350"
@@ -997,9 +1014,11 @@
   "Dune: Part Three | PVR Superplex Inorbit: LUXE, PXL, 4DX: Cyberabad | 4DX | 4DX": {
    "dates": [
     "2026-12-29",
-    "2026-12-30"
+    "2026-12-30",
+    "2026-12-31"
    ],
    "seats": [
+    "CLASSIC ROWS ₹500",
     "CLASSIC ROWS ₹550",
     "CLASSIC ROWS ₹590"
    ]
@@ -1021,7 +1040,8 @@
   "Dune: Part Three | PVR: Irrum Manzil, Hyderabad | 2D | (no label)": {
    "dates": [
     "2026-12-29",
-    "2026-12-30"
+    "2026-12-30",
+    "2026-12-31"
    ],
    "seats": [
     "CLASSIC ₹149",
@@ -1035,7 +1055,8 @@
   "Dune: Part Three | PVR: Irrum Manzil, Hyderabad | 4DX | 4DX": {
    "dates": [
     "2026-12-29",
-    "2026-12-30"
+    "2026-12-30",
+    "2026-12-31"
    ],
    "seats": [
     "4DX ₹413"
