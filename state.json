@@ -298,10 +298,13 @@
   "Avengers: Doomsday | INOX: Prism Mall, Hyderabad | 3D | (no label)": {
    "dates": [
     "2026-12-29",
-    "2026-12-30"
+    "2026-12-30",
+    "2026-12-31"
    ],
    "seats": [
+    "CLASSIC ₹330",
     "CLASSIC ₹345",
+    "RECLINER ₹385",
     "RECLINER ₹404"
    ]
   },
@@ -392,7 +395,8 @@
   "Avengers: Doomsday | Miraj Cinemas: Raghavendra, Malkajgiri | 3D | (no label)": {
    "dates": [
     "2026-12-29",
-    "2026-12-30"
+    "2026-12-30",
+    "2026-12-31"
    ],
    "seats": [
     "3D EXECUTIVEP ₹225",
@@ -446,10 +450,13 @@
   "Avengers: Doomsday | PVR ICON: Hitech, Madhapur, Hyderabad | 3D | ATMOS": {
    "dates": [
     "2026-12-29",
-    "2026-12-30"
+    "2026-12-30",
+    "2026-12-31"
    ],
    "seats": [
+    "CLASSIC ₹330",
     "CLASSIC ₹345",
+    "RECLINER ₹385",
     "RECLINER ₹404"
    ]
   },
@@ -563,10 +570,13 @@
   "Avengers: Doomsday | PVR: Nexus Mall Kukatpally, Hyderabad | 3D | (no label)": {
    "dates": [
     "2026-12-29",
-    "2026-12-30"
+    "2026-12-30",
+    "2026-12-31"
    ],
    "seats": [
+    "CLASSIC ₹330",
     "CLASSIC ₹345",
+    "RECLINER ₹385",
     "RECLINER ₹404"
    ]
   },
@@ -1005,13 +1015,15 @@
   "Dune: Part Three | PVR: Nexus Mall Kukatpally, Hyderabad | 2D | (no label)": {
    "dates": [
     "2026-12-29",
-    "2026-12-30"
+    "2026-12-30",
+    "2026-12-31"
    ],
    "seats": [
     "CLASSIC ₹149",
     "CLASSIC ₹199",
     "CLASSIC ₹295",
     "RECLINER ₹249",
+    "RECLINER ₹299",
     "RECLINER ₹354"
    ]
   },
@@ -1040,7 +1052,10 @@
    "dates": [
     "2026-12-29",
     "2026-12-30",
-    "2026-12-31"
+    "2026-12-31",
+    "2027-01-01",
+    "2027-01-02",
+    "2027-01-03"
    ],
    "seats": [
     "GOLD ₹295"
@@ -1969,6 +1984,18 @@
   "ET00491771|PRHN|20261231|260773": {
    "open": true,
    "what": "[Prasads] Dune: Part Three · Prasads Multiplex: Hyderabad · Thu 31 Dec 02:30 PM · 2D · PCX Screen"
+  },
+  "ET00491771|PRHN|20270101|260660": {
+   "open": true,
+   "what": "[Prasads] Dune: Part Three · Prasads Multiplex: Hyderabad · Fri 01 Jan 11:05 PM · 2D · PCX Screen"
+  },
+  "ET00491771|PRHN|20270102|260809": {
+   "open": true,
+   "what": "[Prasads] Dune: Part Three · Prasads Multiplex: Hyderabad · Sat 02 Jan 11:00 PM · 2D · PCX Screen"
+  },
+  "ET00491771|PRHN|20270103|260815": {
+   "open": true,
+   "what": "[Prasads] Dune: Part Three · Prasads Multiplex: Hyderabad · Sun 03 Jan 11:05 PM · 2D · PCX Screen"
   },
   "ET00526287|ALUC|20261219|8052": {
    "open": false,
