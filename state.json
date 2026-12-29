@@ -247,10 +247,13 @@
   "Avengers: Doomsday | INOX GVK One, Banjara Hills: Hyderabad | 3D | (no label)": {
    "dates": [
     "2026-12-29",
-    "2026-12-30"
+    "2026-12-30",
+    "2026-12-31"
    ],
    "seats": [
+    "Executive ₹330",
     "Executive ₹345",
+    "Royal ₹385",
     "Royal ₹404"
    ]
   },
@@ -268,10 +271,13 @@
   "Avengers: Doomsday | INOX: GSM Mall, Hyderabad | 3D | (no label)": {
    "dates": [
     "2026-12-29",
-    "2026-12-30"
+    "2026-12-30",
+    "2026-12-31"
    ],
    "seats": [
+    "EXECUTIVE ₹330",
     "EXECUTIVE ₹345",
+    "ROYAL ₹385",
     "ROYAL ₹404"
    ]
   },
@@ -534,9 +540,11 @@
   "Avengers: Doomsday | PVR: Musarambagh, Hyderabad | 3D | (no label)": {
    "dates": [
     "2026-12-29",
-    "2026-12-30"
+    "2026-12-30",
+    "2026-12-31"
    ],
    "seats": [
+    "CLASSIC ₹330",
     "CLASSIC ₹345",
     "RECLINER ₹404"
    ]
@@ -573,9 +581,11 @@
   "Avengers: Doomsday | PVR: Preston, Gachibowli Hyderabad | 3D | ATMOS": {
    "dates": [
     "2026-12-29",
-    "2026-12-30"
+    "2026-12-30",
+    "2026-12-31"
    ],
    "seats": [
+    "CLASSIC ₹330",
     "CLASSIC ₹345"
    ]
   },
@@ -748,6 +758,15 @@
     "RECLINERS ₹300"
    ]
   },
+  "Dune: Part Three | Asian M Cube Mall: Attapur | 2D | DOLBY 7.1": {
+   "dates": [
+    "2026-12-31"
+   ],
+   "seats": [
+    "GOLD ₹250",
+    "RECLINERS ₹300"
+   ]
+  },
   "Dune: Part Three | Cinepolis: DSL Virtue Mall Uppal, Hyderabad | 2D | (no label)": {
    "dates": [
     "2026-12-29",
@@ -811,7 +830,8 @@
   "Dune: Part Three | INOX: GSM Mall, Hyderabad | 2D | (no label)": {
    "dates": [
     "2026-12-29",
-    "2026-12-30"
+    "2026-12-30",
+    "2026-12-31"
    ],
    "seats": [
     "EXECUTIVE ₹149",
@@ -956,7 +976,8 @@
   "Dune: Part Three | PVR: Musarambagh, Hyderabad | 2D | (no label)": {
    "dates": [
     "2026-12-29",
-    "2026-12-30"
+    "2026-12-30",
+    "2026-12-31"
    ],
    "seats": [
     "CLASSIC ₹149",
@@ -1134,6 +1155,24 @@
    "web_name": "avengers-doomsday-ms-infinity-vsn-3d"
   },
   "ET00526306|20261231": {
+   "language": "English",
+   "movie": "Avengers: Doomsday",
+   "type": "MS INFVSN 3D",
+   "web_name": "avengers-doomsday-ms-infinity-vsn-3d"
+  },
+  "ET00526306|20270101": {
+   "language": "English",
+   "movie": "Avengers: Doomsday",
+   "type": "MS INFVSN 3D",
+   "web_name": "avengers-doomsday-ms-infinity-vsn-3d"
+  },
+  "ET00526306|20270102": {
+   "language": "English",
+   "movie": "Avengers: Doomsday",
+   "type": "MS INFVSN 3D",
+   "web_name": "avengers-doomsday-ms-infinity-vsn-3d"
+  },
+  "ET00526306|20270103": {
    "language": "English",
    "movie": "Avengers: Doomsday",
    "type": "MS INFVSN 3D",
