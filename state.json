@@ -1067,6 +1067,24 @@
    "type": "2D",
    "web_name": "dune-part-three"
   },
+  "ET00491771|20270101": {
+   "language": "English",
+   "movie": "Dune: Part Three",
+   "type": "2D",
+   "web_name": "dune-part-three"
+  },
+  "ET00491771|20270102": {
+   "language": "English",
+   "movie": "Dune: Part Three",
+   "type": "2D",
+   "web_name": "dune-part-three"
+  },
+  "ET00491771|20270103": {
+   "language": "English",
+   "movie": "Dune: Part Three",
+   "type": "2D",
+   "web_name": "dune-part-three"
+  },
   "ET00526287|20261229": {
    "language": "English",
    "movie": "Avengers: Doomsday",
@@ -1170,6 +1188,12 @@
    "web_name": "dune-part-three-4dx"
   },
   "ET00526391|20261230": {
+   "language": "English",
+   "movie": "Dune: Part Three",
+   "type": "4DX",
+   "web_name": "dune-part-three-4dx"
+  },
+  "ET00526391|20261231": {
    "language": "English",
    "movie": "Dune: Part Three",
    "type": "4DX",
