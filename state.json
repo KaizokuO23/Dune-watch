@@ -40,7 +40,8 @@
   "Avengers: Doomsday | AMB Cinemas: Gachibowli | MS INFVSN 2D | BARCO FLAGSHIP  DOLBY ATMOS": {
    "dates": [
     "2026-12-29",
-    "2026-12-30"
+    "2026-12-30",
+    "2026-12-31"
    ],
    "seats": [
     "GOLD ₹295",
@@ -174,7 +175,8 @@
   "Avengers: Doomsday | Cinepolis: CCPL Mall Malkajgiri, Hyderabad | 3D | (no label)": {
    "dates": [
     "2026-12-29",
-    "2026-12-30"
+    "2026-12-30",
+    "2026-12-31"
    ],
    "seats": [
     "EXECUTIVE ₹345",
@@ -184,7 +186,8 @@
   "Avengers: Doomsday | Cinepolis: DSL Virtue Mall Uppal, Hyderabad | MS INFVSN 3D | (no label)": {
    "dates": [
     "2026-12-29",
-    "2026-12-30"
+    "2026-12-30",
+    "2026-12-31"
    ],
    "seats": [
     "EXECUTIVE ₹345",
@@ -2348,6 +2351,10 @@
   "ET00526287|AMBH|20261230|124753": {
    "open": true,
    "what": "[AMB Gachibowli] Avengers: Doomsday · AMB Cinemas: Gachibowli · Wed 30 Dec 10:25 PM · MS INFVSN 2D · BARCO FLAGSHIP  DOLBY ATMOS"
+  },
+  "ET00526287|AMBH|20261231|124889": {
+   "open": true,
+   "what": "[AMB Gachibowli] Avengers: Doomsday · AMB Cinemas: Gachibowli · Thu 31 Dec 10:10 AM · MS INFVSN 2D · BARCO FLAGSHIP  DOLBY ATMOS"
   },
   "ET00526289|AMBH|20261219|124248": {
    "open": false,
