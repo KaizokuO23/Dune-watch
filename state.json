@@ -584,6 +584,15 @@
     "RECLINER ROWS ₹404"
    ]
   },
+  "Avengers: Doomsday | PVR: Irrum Manzil, Hyderabad | 3D | (no label)": {
+   "dates": [
+    "2026-12-31"
+   ],
+   "seats": [
+    "CLASSIC ₹330",
+    "RECLINER ₹385"
+   ]
+  },
   "Avengers: Doomsday | PVR: Irrum Manzil, Hyderabad | MS INFVSN 2D | (no label)": {
    "dates": [
     "2026-12-29",
@@ -597,7 +606,8 @@
   "Avengers: Doomsday | PVR: Irrum Manzil, Hyderabad | MS INFVSN 4DX 3D | 4DX": {
    "dates": [
     "2026-12-29",
-    "2026-12-30"
+    "2026-12-30",
+    "2026-12-31"
    ],
    "seats": [
     "4DX ₹479"
