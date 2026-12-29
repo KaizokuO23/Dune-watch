@@ -573,7 +573,8 @@
   "Avengers: Doomsday | PVR: Nexus Mall Kukatpally, Hyderabad | MS INFVSN 4DX 3D | 4DX": {
    "dates": [
     "2026-12-29",
-    "2026-12-30"
+    "2026-12-30",
+    "2026-12-31"
    ],
    "seats": [
     "4DX ₹479"
@@ -624,7 +625,9 @@
    "dates": [
     "2026-12-29",
     "2026-12-30",
-    "2026-12-31"
+    "2026-12-31",
+    "2027-01-01",
+    "2027-01-03"
    ],
    "seats": [
     "GOLD + 3D GlassL ₹400"
@@ -1015,7 +1018,8 @@
   "Dune: Part Three | PVR: Nexus Mall Kukatpally, Hyderabad | 4DX | 4DX": {
    "dates": [
     "2026-12-29",
-    "2026-12-30"
+    "2026-12-30",
+    "2026-12-31"
    ],
    "seats": [
     "4DX ₹413",
@@ -1187,6 +1191,12 @@
    "web_name": "avengers-doomsday-ms-infinity-vision4dx-3d"
   },
   "ET00526320|20261230": {
+   "language": "English",
+   "movie": "Avengers: Doomsday",
+   "type": "MS INFVSN 4DX 3D",
+   "web_name": "avengers-doomsday-ms-infinity-vision4dx-3d"
+  },
+  "ET00526320|20261231": {
    "language": "English",
    "movie": "Avengers: Doomsday",
    "type": "MS INFVSN 4DX 3D",
@@ -2863,6 +2873,14 @@
   "ET00526306|PRHN|20261231|260719": {
    "open": true,
    "what": "[Prasads] Avengers: Doomsday · Prasads Multiplex: Hyderabad · Thu 31 Dec 11:15 AM · MS INFVSN 3D · PCX Screen"
+  },
+  "ET00526306|PRHN|20270101|260569": {
+   "open": true,
+   "what": "[Prasads] Avengers: Doomsday · Prasads Multiplex: Hyderabad · Fri 01 Jan 08:45 AM · MS INFVSN 3D · PCX Screen"
+  },
+  "ET00526306|PRHN|20270103|260810": {
+   "open": true,
+   "what": "[Prasads] Avengers: Doomsday · Prasads Multiplex: Hyderabad · Sun 03 Jan 08:45 AM · MS INFVSN 3D · PCX Screen"
   },
   "ET00526336|ALUC|20261219|8024": {
    "open": false,
