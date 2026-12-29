@@ -29,7 +29,7 @@ Tue 29 Dec, Wed 30 Dec, Thu 31 Dec
 | Avengers: Doomsday | ART CINEMAS: Vanasthalipuram | 2D | 4K  | GOLD ₹295, RECLINERS ₹350 | Tue 29 Dec, Wed 30 Dec |
 | Avengers: Doomsday | ART CINEMAS: Vanasthalipuram | 2D | 4K ATMOS | GOLD ₹295, RECLINERS ₹350 | Tue 29 Dec, Wed 30 Dec |
 | Avengers: Doomsday | Aparna Cinemas: Nallagandla | 2D | 4K DOLBY ATMOS | EXECUTIVE ₹295, GOLD ₹350 | Tue 29 Dec, Wed 30 Dec |
-| Avengers: Doomsday | Aparna Cinemas: Shamshabad | 2D | Barco Dolby 7.1 | CLASSIC ₹295, GOLD ₹350 | Tue 29 Dec, Wed 30 Dec |
+| Avengers: Doomsday | Aparna Cinemas: Shamshabad | 2D | Barco Dolby 7.1 | CLASSIC ₹295, GOLD ₹350 | Tue 29 Dec, Wed 30 Dec, Thu 31 Dec |
 | Avengers: Doomsday | Aparna Cinemas: Shamshabad | 2D | VIP SCREEN | GOLD ₹350 | Tue 29 Dec |
 | Avengers: Doomsday | Asian Cinemart: RC Puram | 2D | 4K DOLBY 7.1 | PLATINUM ₹295, SOFA ₹330 | Tue 29 Dec, Wed 30 Dec, Thu 31 Dec |
 | Avengers: Doomsday | Asian Cineplanet Multiplex: Kompally | 2D | SCREEN 4 | GOLD ₹295 | Tue 29 Dec, Wed 30 Dec, Thu 31 Dec |
@@ -89,7 +89,7 @@ Tue 29 Dec, Wed 30 Dec, Thu 31 Dec
 | Dune: Part Three | AMB Cinemas: Gachibowli | 2D | VIP SCREEN | PLATINUM ₹350 | Tue 29 Dec, Wed 30 Dec |
 | Dune: Part Three | ART CINEMAS: Vanasthalipuram | 2D | 4K  | GOLD ₹200, GOLD ₹295, RECLINERS ₹250, RECLINERS ₹350 | Tue 29 Dec, Wed 30 Dec |
 | Dune: Part Three | Aparna Cinemas: Nallagandla | 2D | VIP SCREEN | GOLD ₹350 | Tue 29 Dec, Wed 30 Dec |
-| Dune: Part Three | Aparna Cinemas: Shamshabad | 2D | VIP SCREEN | GOLD ₹350 | Tue 29 Dec, Wed 30 Dec |
+| Dune: Part Three | Aparna Cinemas: Shamshabad | 2D | VIP SCREEN | GOLD ₹350 | Tue 29 Dec, Wed 30 Dec, Thu 31 Dec |
 | Dune: Part Three | Asian M Cube Mall: Attapur | 2D | 4K DOLBY ATMOS | GOLD ₹250, RECLINERS ₹300 | Tue 29 Dec, Wed 30 Dec, Thu 31 Dec |
 | Dune: Part Three | Cinepolis: DSL Virtue Mall Uppal, Hyderabad | 2D | (no label) | EXECUTIVE ₹295, NORMAL ₹295, VIP ₹354 | Tue 29 Dec, Wed 30 Dec |
 | Dune: Part Three | Cinepolis: Lulu Mall, Hyderabad | 2D | 2K LASER DOLBY 7.1 | NORMAL ₹149, NORMAL ₹199, NORMAL ₹295, VIP ₹354 | Tue 29 Dec, Wed 30 Dec |
