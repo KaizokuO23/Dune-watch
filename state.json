@@ -646,6 +646,15 @@
     "SEMI RECLINERS ₹300"
    ]
   },
+  "Dune: Part Three | ALLU Cinemas: Kokapet | 2D | LASER 4K ATMOS": {
+   "dates": [
+    "2026-12-29"
+   ],
+   "seats": [
+    "GOLD ₹295",
+    "PLATINUM ₹350"
+   ]
+  },
   "Dune: Part Three | ALLU Cinemas: Kokapet | DOLBY CINEMA 2D | DOLBY CINEMA": {
    "dates": [
     "2026-12-29",
@@ -1512,6 +1521,10 @@
   "ET00491771|ALUC|20261228|8405": {
    "open": true,
    "what": "[Allu Cinemas] Dune: Part Three · ALLU Cinemas: Kokapet · Mon 28 Dec 11:25 PM · 2D · LASER 4K ATMOS"
+  },
+  "ET00491771|ALUC|20261229|8421": {
+   "open": true,
+   "what": "[Allu Cinemas] Dune: Part Three · ALLU Cinemas: Kokapet · Tue 29 Dec 11:25 PM · 2D · LASER 4K ATMOS"
   },
   "ET00491771|AMBH|20261219|122911": {
    "open": true,
