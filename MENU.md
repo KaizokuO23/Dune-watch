@@ -67,7 +67,7 @@ Tue 29 Dec, Wed 30 Dec, Thu 31 Dec
 | Avengers: Doomsday | PVR Superplex Inorbit: LUXE, PXL, 4DX: Cyberabad | MS INFVSN 3D | PXL | LOUNGERS ROWS ₹538, PRIME ROWS ₹538, RECLINER ROWS ₹774 | Tue 29 Dec |
 | Avengers: Doomsday | PVR Superplex Inorbit: LUXE, PXL, 4DX: Cyberabad | MS INFVSN 4DX 3D | 4DX | CLASSIC ROWS ₹656 | Tue 29 Dec, Wed 30 Dec |
 | Avengers: Doomsday | PVR: Atrium Gachibowli, Hyderabad | MS INFVSN 3D | ATMOS | CLASSIC ₹345, RECLINER ₹404 | Tue 29 Dec, Wed 30 Dec, Thu 31 Dec |
-| Avengers: Doomsday | PVR: Central Mall, Panjagutta | MS INFVSN 2D | (no label) | CLASSIC ₹295 | Tue 29 Dec, Wed 30 Dec |
+| Avengers: Doomsday | PVR: Central Mall, Panjagutta | MS INFVSN 2D | (no label) | CLASSIC ₹295 | Tue 29 Dec, Wed 30 Dec, Thu 31 Dec |
 | Avengers: Doomsday | PVR: HSR ARC Hyderabad | 3D | (no label) | CLASSIC ROWS ₹345, CLASSIS PLUS ROWS ₹345, LOUNGERS ROWS ₹404, PRIME ROWS ₹345, RECLINER ROWS ₹404 | Tue 29 Dec, Wed 30 Dec |
 | Avengers: Doomsday | PVR: Irrum Manzil, Hyderabad | MS INFVSN 2D | (no label) | CLASSIC ₹295, RECLINER ₹354 | Tue 29 Dec, Wed 30 Dec |
 | Avengers: Doomsday | PVR: Irrum Manzil, Hyderabad | MS INFVSN 4DX 3D | 4DX | 4DX ₹479 | Tue 29 Dec, Wed 30 Dec |
@@ -102,7 +102,7 @@ Tue 29 Dec, Wed 30 Dec, Thu 31 Dec
 | Dune: Part Three | INOX: Prism Mall, Hyderabad | 2D | (no label) | CLASSIC ₹149, CLASSIC ₹199, CLASSIC ₹295, RECLINER ₹354 | Tue 29 Dec |
 | Dune: Part Three | INOX: Sattva Necklace Mall, Kavadiguda | 2D | Atmos | Executive ₹199, Executive ₹295, Royal ₹299, Royal ₹354 | Tue 29 Dec, Wed 30 Dec |
 | Dune: Part Three | JP Cinemas: Chandanagar | 2D | DOLBY 7.1 | GOLD ₹250 | Tue 29 Dec, Wed 30 Dec |
-| Dune: Part Three | PVR ICON: Hitech, Madhapur, Hyderabad | 2D | (no label) | CLASSIC ₹149, CLASSIC ₹199, CLASSIC ₹295, RECLINER ₹354 | Tue 29 Dec, Wed 30 Dec |
+| Dune: Part Three | PVR ICON: Hitech, Madhapur, Hyderabad | 2D | (no label) | CLASSIC ₹149, CLASSIC ₹199, CLASSIC ₹295, RECLINER ₹354 | Tue 29 Dec, Wed 30 Dec, Thu 31 Dec |
 | Dune: Part Three | PVR Lakeshore PXL 4K Laser ATMOS DTS-X Y Junction | 2D | (no label) | CLASSIC ROWS ₹149, CLASSIC ROWS ₹199, CLASSIC ROWS ₹295, LOUNGER ROWS ₹354, PRIME ROWS ₹149, PRIME ROWS ₹199, PRIME ROWS ₹295, RECLINER ROWS ₹354 | Tue 29 Dec, Wed 30 Dec |
 | Dune: Part Three | PVR Superplex Inorbit: LUXE, PXL, 4DX: Cyberabad | 2D | LUXE | ROYAL ROWS ₹500, ROYAL ROWS ₹550, ROYAL ROWS ₹600 | Tue 29 Dec, Wed 30 Dec |
 | Dune: Part Three | PVR Superplex Inorbit: LUXE, PXL, 4DX: Cyberabad | 4DX | 4DX | CLASSIC ROWS ₹550, CLASSIC ROWS ₹590 | Tue 29 Dec, Wed 30 Dec |
