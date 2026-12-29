@@ -23,7 +23,7 @@ Tue 29 Dec, Wed 30 Dec, Thu 31 Dec, Fri 01 Jan, Sat 02 Jan, Sun 03 Jan
 |---|---|---|---|---|---|
 | Avengers: Doomsday | AAA Cinemas: Ameerpet | 2D | LASER DOLBY DIGITAL 7.1 | GOLD ₹295, SEMI RECLINERS ₹350 | Tue 29 Dec, Wed 30 Dec |
 | Avengers: Doomsday | AAA Cinemas: Ameerpet | 2D | LED SCREEN DOLBY ATMOS | GOLD ₹295, SEMI RECLINERS ₹350 | Tue 29 Dec, Wed 30 Dec, Thu 31 Dec |
-| Avengers: Doomsday | ALLU Cinemas: Kokapet | DOLBY CINEMA 3D | DOLBY CINEMA | 3D DIRECTOR CHOICE ₹450, 3D GOLD ₹395, 3D GOLD. ₹395, 3D PLATINUM ₹450, DIRECTOR CHOICE ₹450, GOLD ₹395, GOLD. ₹395, PLATINUM ₹450 | Tue 29 Dec, Wed 30 Dec |
+| Avengers: Doomsday | ALLU Cinemas: Kokapet | DOLBY CINEMA 3D | DOLBY CINEMA | 3D DIRECTOR CHOICE ₹450, 3D GOLD ₹395, 3D GOLD. ₹395, 3D PLATINUM ₹450, DIRECTOR CHOICE ₹450, GOLD ₹395, GOLD. ₹395, PLATINUM ₹450 | Tue 29 Dec, Wed 30 Dec, Thu 31 Dec |
 | Avengers: Doomsday | AMB Cinemas: Gachibowli | 2D | BARCO FLAGSHIP  DOLBY ATMOS | GOLD ₹295, LOUNGERS ₹295, PLATINUM ₹350 | Thu 31 Dec |
 | Avengers: Doomsday | AMB Cinemas: Gachibowli | MS INFVSN 2D | BARCO FLAGSHIP  DOLBY ATMOS | GOLD ₹295, LOUNGERS ₹295, PLATINUM ₹350 | Tue 29 Dec, Wed 30 Dec, Thu 31 Dec |
 | Avengers: Doomsday | AMB Cinemas: Gachibowli | MS INFVSN 2D | HDR BY BARCO | GOLD ₹295, LOUNGERS ₹295, PLATINUM ₹350 | Tue 29 Dec, Wed 30 Dec |
