@@ -91,6 +91,16 @@
     "RECLINERS ₹350"
    ]
   },
+  "Avengers: Doomsday | Aparna Cinemas: Nallagandla | 2D | 4K DOLBY 7.1": {
+   "dates": [
+    "2027-01-01",
+    "2027-01-02"
+   ],
+   "seats": [
+    "EXECUTIVE ₹295",
+    "GOLD ₹350"
+   ]
+  },
   "Avengers: Doomsday | Aparna Cinemas: Nallagandla | 2D | 4K DOLBY ATMOS": {
    "dates": [
     "2026-12-29",
@@ -109,6 +119,15 @@
     "EXECUTIVE ₹295",
     "GOLD ₹350",
     "LOUNGES ₹295"
+   ]
+  },
+  "Avengers: Doomsday | Aparna Cinemas: Nallagandla | 2D | VIP SCREEN": {
+   "dates": [
+    "2027-01-01",
+    "2027-01-02"
+   ],
+   "seats": [
+    "GOLD ₹350"
    ]
   },
   "Avengers: Doomsday | Aparna Cinemas: Shamshabad | 2D | Barco Dolby 7.1": {
@@ -711,7 +730,8 @@
   },
   "Dune: Part Three | ALLU Cinemas: Kokapet | 2D | LASER 4K ATMOS": {
    "dates": [
-    "2026-12-29"
+    "2026-12-29",
+    "2026-12-30"
    ],
    "seats": [
     "GOLD ₹295",
@@ -768,7 +788,9 @@
    "dates": [
     "2026-12-29",
     "2026-12-30",
-    "2026-12-31"
+    "2026-12-31",
+    "2027-01-01",
+    "2027-01-02"
    ],
    "seats": [
     "GOLD ₹350"
@@ -831,7 +853,8 @@
   "Dune: Part Three | Cinepolis: Mantra Mall, Attapur | 2D | (no label)": {
    "dates": [
     "2026-12-29",
-    "2026-12-30"
+    "2026-12-30",
+    "2026-12-31"
    ],
    "seats": [
     "NORMAL ₹295",
@@ -906,7 +929,8 @@
   "Dune: Part Three | INOX: Sattva Necklace Mall, Kavadiguda | 2D | Atmos": {
    "dates": [
     "2026-12-29",
-    "2026-12-30"
+    "2026-12-30",
+    "2026-12-31"
    ],
    "seats": [
     "Executive ₹199",
@@ -1067,7 +1091,8 @@
   "Dune: Part Three | Platinum Movietime Cinema: Gachibowli SLN Terminus | 2D | RECLINER": {
    "dates": [
     "2026-12-29",
-    "2026-12-30"
+    "2026-12-30",
+    "2026-12-31"
    ],
    "seats": [
     "RECLINER ₹350"
@@ -1111,6 +1136,24 @@
    "web_name": "avengers-doomsday"
   },
   "ET00439706|20261231": {
+   "language": "English",
+   "movie": "Avengers: Doomsday",
+   "type": "2D",
+   "web_name": "avengers-doomsday"
+  },
+  "ET00439706|20270101": {
+   "language": "English",
+   "movie": "Avengers: Doomsday",
+   "type": "2D",
+   "web_name": "avengers-doomsday"
+  },
+  "ET00439706|20270102": {
+   "language": "English",
+   "movie": "Avengers: Doomsday",
+   "type": "2D",
+   "web_name": "avengers-doomsday"
+  },
+  "ET00439706|20270103": {
    "language": "English",
    "movie": "Avengers: Doomsday",
    "type": "2D",
@@ -1680,6 +1723,10 @@
    "open": true,
    "what": "[Allu Cinemas] Dune: Part Three · ALLU Cinemas: Kokapet · Tue 29 Dec 11:25 PM · 2D · LASER 4K ATMOS"
   },
+  "ET00491771|ALUC|20261230|8490": {
+   "open": true,
+   "what": "[Allu Cinemas] Dune: Part Three · ALLU Cinemas: Kokapet · Wed 30 Dec 11:25 PM · 2D · LASER 4K ATMOS"
+  },
   "ET00491771|AMBH|20261219|122911": {
    "open": true,
    "what": "[AMB Gachibowli] Dune: Part Three · AMB Cinemas: Gachibowli · Sat 19 Dec 10:20 AM · 2D · BARCO FLAGSHIP  DOLBY ATMOS"
@@ -1855,6 +1902,10 @@
   "ET00491771|AMBH|20261230|124748": {
    "open": true,
    "what": "[AMB Gachibowli] Dune: Part Three · AMB Cinemas: Gachibowli · Wed 30 Dec 10:50 PM · 2D · BARCO FLAGSHIP  DOLBY ATMOS"
+  },
+  "ET00491771|AMBH|20261230|124905": {
+   "open": true,
+   "what": "[AMB Gachibowli] Dune: Part Three · AMB Cinemas: Gachibowli · Wed 30 Dec 07:45 PM · 2D · BARCO FLAGSHIP  DOLBY ATMOS"
   },
   "ET00491771|AMBH|20261231|124881": {
    "open": true,
