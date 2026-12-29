@@ -37,6 +37,16 @@
     "PLATINUM ₹450"
    ]
   },
+  "Avengers: Doomsday | AMB Cinemas: Gachibowli | 2D | BARCO FLAGSHIP  DOLBY ATMOS": {
+   "dates": [
+    "2026-12-31"
+   ],
+   "seats": [
+    "GOLD ₹295",
+    "LOUNGERS ₹295",
+    "PLATINUM ₹350"
+   ]
+  },
   "Avengers: Doomsday | AMB Cinemas: Gachibowli | MS INFVSN 2D | BARCO FLAGSHIP  DOLBY ATMOS": {
    "dates": [
     "2026-12-29",
@@ -718,7 +728,8 @@
   "Dune: Part Three | AMB Cinemas: Gachibowli | 2D | BARCO FLAGSHIP  DOLBY ATMOS": {
    "dates": [
     "2026-12-29",
-    "2026-12-30"
+    "2026-12-30",
+    "2026-12-31"
    ],
    "seats": [
     "GOLD ₹295",
@@ -791,7 +802,8 @@
   "Dune: Part Three | Cinepolis: DSL Virtue Mall Uppal, Hyderabad | 2D | (no label)": {
    "dates": [
     "2026-12-29",
-    "2026-12-30"
+    "2026-12-30",
+    "2026-12-31"
    ],
    "seats": [
     "EXECUTIVE ₹295",
@@ -1508,6 +1520,10 @@
    "open": false,
    "what": "[AMB Gachibowli] Avengers: Doomsday · AMB Cinemas: Gachibowli · Mon 28 Dec 04:10 PM · 2D · VIP SCREEN"
   },
+  "ET00439706|AMBH|20261231|124901": {
+   "open": true,
+   "what": "[AMB Gachibowli] Avengers: Doomsday · AMB Cinemas: Gachibowli · Thu 31 Dec 01:15 PM · 2D · BARCO FLAGSHIP  DOLBY ATMOS"
+  },
   "ET00439706|PRHN|20261219|259350": {
    "open": true,
    "what": "[Prasads] Avengers: Doomsday · Prasads Multiplex: Hyderabad · Sat 19 Dec 08:00 AM · 2D"
@@ -1831,6 +1847,10 @@
   "ET00491771|AMBH|20261231|124881": {
    "open": true,
    "what": "[AMB Gachibowli] Dune: Part Three · AMB Cinemas: Gachibowli · Thu 31 Dec 10:05 AM · 2D · VIP SCREEN"
+  },
+  "ET00491771|AMBH|20261231|124897": {
+   "open": true,
+   "what": "[AMB Gachibowli] Dune: Part Three · AMB Cinemas: Gachibowli · Thu 31 Dec 01:05 PM · 2D · BARCO FLAGSHIP  DOLBY ATMOS"
   },
   "ET00491771|PRHN|20261219|259425": {
    "open": true,
