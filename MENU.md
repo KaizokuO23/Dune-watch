@@ -58,7 +58,7 @@ Wed 30 Dec, Thu 31 Dec, Fri 01 Jan, Sat 02 Jan, Sun 03 Jan, Mon 04 Jan, Tue 05 J
 | Avengers: Doomsday | INOX: Sattva Necklace Mall, Kavadiguda | MS INFVSN 3D | (no label) | Executive ₹345, Royal ₹404 | Wed 30 Dec, Thu 31 Dec |
 | Avengers: Doomsday | JP Cinemas: Chandanagar | 2D | DOLBY 7.1 | GOLD ₹295, SOFA ₹295 | Wed 30 Dec, Thu 31 Dec |
 | Avengers: Doomsday | Miraj Cinemas: A2A Central Mall, Balanagar | 3D | (no label) | 3D EXECUTIVE ₹345 | Wed 30 Dec |
-| Avengers: Doomsday | Miraj Cinemas: A2A Central Mall, Balanagar | MS INFVSN 3D | (no label) | 3D EXECUTIVE ₹345, 3D GOLD ₹400 | Wed 30 Dec, Thu 31 Dec |
+| Avengers: Doomsday | Miraj Cinemas: A2A Central Mall, Balanagar | MS INFVSN 3D | (no label) | 3D EXECUTIVE ₹325, 3D EXECUTIVE ₹345, 3D GOLD ₹380, 3D GOLD ₹400 | Wed 30 Dec, Thu 31 Dec, Fri 01 Jan |
 | Avengers: Doomsday | Miraj Cinemas: Anand Mall and Movies, Narsingi | 3D | (no label) | 3D EXECUTIVE ₹345, 3D SOFA ₹345 | Wed 30 Dec, Thu 31 Dec |
 | Avengers: Doomsday | Miraj Cinemas: CineTown, Miyapur | MS INFVSN 3D | (no label) | 3D EXECUTIVE ₹225, 3D EXECUTIVEP ₹225, 3D GOLD ₹285 | Wed 30 Dec, Thu 31 Dec |
 | Avengers: Doomsday | Miraj Cinemas: Geeta, Chandanagar | MS INFVSN 3D | (no label) | 3D EXECUTIVE ₹345 | Wed 30 Dec, Thu 31 Dec |
