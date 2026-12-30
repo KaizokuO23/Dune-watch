@@ -309,6 +309,7 @@
     "2026-12-30",
     "2026-12-31",
     "2027-01-01",
+    "2027-01-02",
     "2027-01-03"
    ],
    "seats": [
@@ -334,7 +335,8 @@
   "Avengers: Doomsday | INOX: Odeon 4K, LASER, ATMOS, DTS-X: RTC X Roads | 3D | (no label)": {
    "dates": [
     "2026-12-30",
-    "2026-12-31"
+    "2026-12-31",
+    "2027-01-01"
    ],
    "seats": [
     "CLASSIC ROWS ₹330",
@@ -378,6 +380,7 @@
     "2026-12-30",
     "2026-12-31",
     "2027-01-01",
+    "2027-01-02",
     "2027-01-03"
    ],
    "seats": [
@@ -545,6 +548,7 @@
     "2026-12-30",
     "2026-12-31",
     "2027-01-01",
+    "2027-01-02",
     "2027-01-03"
    ],
    "seats": [
@@ -591,7 +595,9 @@
    "dates": [
     "2026-12-30",
     "2026-12-31",
-    "2027-01-01"
+    "2027-01-01",
+    "2027-01-02",
+    "2027-01-03"
    ],
    "seats": [
     "CLASSIC ₹295"
@@ -661,6 +667,7 @@
     "2026-12-30",
     "2026-12-31",
     "2027-01-01",
+    "2027-01-02",
     "2027-01-03"
    ],
    "seats": [
@@ -1298,6 +1305,18 @@
    "web_name": "avengers-doomsday-ms-infinity-vision-2d"
   },
   "ET00526287|20270101": {
+   "language": "English",
+   "movie": "Avengers: Doomsday",
+   "type": "MS INFVSN 2D",
+   "web_name": "avengers-doomsday-ms-infinity-vision-2d"
+  },
+  "ET00526287|20270102": {
+   "language": "English",
+   "movie": "Avengers: Doomsday",
+   "type": "MS INFVSN 2D",
+   "web_name": "avengers-doomsday-ms-infinity-vision-2d"
+  },
+  "ET00526287|20270103": {
    "language": "English",
    "movie": "Avengers: Doomsday",
    "type": "MS INFVSN 2D",
