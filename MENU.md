@@ -51,7 +51,7 @@ Wed 30 Dec, Thu 31 Dec, Fri 01 Jan, Sat 02 Jan, Sun 03 Jan, Mon 04 Jan, Tue 05 J
 | Avengers: Doomsday | Cinepolis: TNR North City, Suchitra, Hyderabad | MS INFVSN 3D | MACRO XE | EXECUTIVE ₹345 | Wed 30 Dec, Thu 31 Dec |
 | Avengers: Doomsday | INOX GVK One, Banjara Hills: Hyderabad | 3D | (no label) | Executive ₹330, Executive ₹345, Royal ₹385, Royal ₹404 | Wed 30 Dec, Thu 31 Dec, Fri 01 Jan, Sat 02 Jan, Sun 03 Jan |
 | Avengers: Doomsday | INOX: Ashoka One, 4K LASER Dolby ATMOS: Kukatpally | MS INFVSN 3D | (no label) | EXECUTIVE ₹345, ROYALE ₹404 | Wed 30 Dec, Thu 31 Dec, Sun 03 Jan |
-| Avengers: Doomsday | INOX: GSM Mall, Hyderabad | 3D | (no label) | EXECUTIVE ₹330, EXECUTIVE ₹345, ROYAL ₹385, ROYAL ₹404 | Wed 30 Dec, Thu 31 Dec, Sat 02 Jan, Sun 03 Jan |
+| Avengers: Doomsday | INOX: GSM Mall, Hyderabad | 3D | (no label) | EXECUTIVE ₹330, EXECUTIVE ₹345, ROYAL ₹385, ROYAL ₹404 | Wed 30 Dec, Thu 31 Dec, Fri 01 Jan, Sat 02 Jan, Sun 03 Jan |
 | Avengers: Doomsday | INOX: Odeon 4K, LASER, ATMOS, DTS-X: RTC X Roads | 3D | (no label) | CLASSIC ROWS ₹330, CLASSIC ROWS ₹345, PRIME ROWS ₹330, PRIME ROWS ₹345, RECLINER ROWS ₹385, RECLINER ROWS ₹404 | Wed 30 Dec, Thu 31 Dec |
 | Avengers: Doomsday | INOX: Prism Mall, Hyderabad | 3D | (no label) | CLASSIC ₹330, CLASSIC ₹345, RECLINER ₹385, RECLINER ₹404 | Wed 30 Dec, Thu 31 Dec |
 | Avengers: Doomsday | INOX: SMR Vinay Metro Mall, Dolby ATMOS: Miyapur | 2D | (no label) | CLASSIC ROWS ₹295, PRIME PLUS ROWS ₹295, PRIME ROWS ₹295, RECLINER ROWS ₹354 | Wed 30 Dec, Fri 01 Jan, Sat 02 Jan, Sun 03 Jan |
@@ -59,7 +59,7 @@ Wed 30 Dec, Thu 31 Dec, Fri 01 Jan, Sat 02 Jan, Sun 03 Jan, Mon 04 Jan, Tue 05 J
 | Avengers: Doomsday | JP Cinemas: Chandanagar | 2D | DOLBY 7.1 | GOLD ₹295, SOFA ₹295 | Wed 30 Dec, Thu 31 Dec |
 | Avengers: Doomsday | Miraj Cinemas: A2A Central Mall, Balanagar | 3D | (no label) | 3D EXECUTIVE ₹345 | Wed 30 Dec |
 | Avengers: Doomsday | Miraj Cinemas: A2A Central Mall, Balanagar | MS INFVSN 3D | (no label) | 3D EXECUTIVE ₹325, 3D EXECUTIVE ₹345, 3D GOLD ₹380, 3D GOLD ₹400 | Wed 30 Dec, Thu 31 Dec, Fri 01 Jan, Sat 02 Jan, Sun 03 Jan |
-| Avengers: Doomsday | Miraj Cinemas: Anand Mall and Movies, Narsingi | 3D | (no label) | 3D EXECUTIVE ₹345, 3D SOFA ₹345 | Wed 30 Dec, Thu 31 Dec |
+| Avengers: Doomsday | Miraj Cinemas: Anand Mall and Movies, Narsingi | 3D | (no label) | 3D EXECUTIVE ₹325, 3D EXECUTIVE ₹345, 3D SOFA ₹325, 3D SOFA ₹345 | Wed 30 Dec, Thu 31 Dec, Fri 01 Jan |
 | Avengers: Doomsday | Miraj Cinemas: CineTown, Miyapur | MS INFVSN 3D | (no label) | 3D EXECUTIVE ₹225, 3D EXECUTIVEP ₹225, 3D GOLD ₹285 | Wed 30 Dec, Thu 31 Dec |
 | Avengers: Doomsday | Miraj Cinemas: Geeta, Chandanagar | MS INFVSN 3D | (no label) | 3D EXECUTIVE ₹335, 3D EXECUTIVE ₹345 | Wed 30 Dec, Thu 31 Dec, Fri 01 Jan, Sat 02 Jan, Sun 03 Jan |
 | Avengers: Doomsday | Miraj Cinemas: Raghavendra, Malkajgiri | 3D | (no label) | 3D EXECUTIVEP ₹225, 3D GOLD ₹285 | Wed 30 Dec, Thu 31 Dec |
@@ -68,18 +68,19 @@ Wed 30 Dec, Thu 31 Dec, Fri 01 Jan, Sat 02 Jan, Sun 03 Jan, Mon 04 Jan, Tue 05 J
 | Avengers: Doomsday | MovieMax: AMR, ECIL Secunderabad | MS INFVSN 3D | LASER & 7.1 | 3D CLASSIC ₹345, 3D PRIME ₹345, 3D RECLINER ₹404 | Wed 30 Dec, Thu 31 Dec |
 | Avengers: Doomsday | Movietime Cinemas: SKY Mall, Erragadda X Road | 3D | DOLBY 7.1 | 3D GOLD ₹325, 3D GOLD ₹345, 3D RECLINER ₹380, 3D RECLINER ₹400, 3D SILVER ₹325, 3D SILVER ₹345 | Wed 30 Dec, Thu 31 Dec |
 | Avengers: Doomsday | PVR ICON: Hitech, Madhapur, Hyderabad | 3D | ATMOS | CLASSIC ₹330, CLASSIC ₹345, RECLINER ₹385, RECLINER ₹404 | Wed 30 Dec, Thu 31 Dec |
+| Avengers: Doomsday | PVR Lakeshore PXL 4K Laser ATMOS DTS-X Y Junction | 3D | (no label) | CLASSIC ROWS ₹345, LOUNGER ROWS ₹404, PRIME ROWS ₹345, RECLINER ROWS ₹404 | Fri 01 Jan, Sat 02 Jan, Sun 03 Jan |
 | Avengers: Doomsday | PVR Lakeshore PXL 4K Laser ATMOS DTS-X Y Junction | MS INFVSN 3D | PXL | CLASSIC ROWS ₹359, LOUNGER ROWS ₹418, PRIME ROWS ₹359, RECLINER ROWS ₹418 | Wed 30 Dec, Thu 31 Dec |
 | Avengers: Doomsday | PVR Superplex Inorbit: LUXE, PXL, 4DX: Cyberabad | MS INFVSN 3D | PXL | LOUNGERS ROWS ₹538, PRIME ROWS ₹538, RECLINER ROWS ₹774 | Wed 30 Dec, Thu 31 Dec |
 | Avengers: Doomsday | PVR Superplex Inorbit: LUXE, PXL, 4DX: Cyberabad | MS INFVSN 4DX 3D | 4DX | CLASSIC ROWS ₹656 | Wed 30 Dec, Thu 31 Dec |
 | Avengers: Doomsday | PVR: Atrium Gachibowli, Hyderabad | MS INFVSN 3D | ATMOS | CLASSIC ₹345, RECLINER ₹404 | Wed 30 Dec, Thu 31 Dec, Fri 01 Jan, Sat 02 Jan, Sun 03 Jan |
 | Avengers: Doomsday | PVR: Central Mall, Panjagutta | MS INFVSN 2D | (no label) | CLASSIC ₹295 | Wed 30 Dec, Thu 31 Dec |
 | Avengers: Doomsday | PVR: HSR ARC Hyderabad | 3D | (no label) | CLASSIC ROWS ₹345, CLASSIS PLUS ROWS ₹345, LOUNGERS ROWS ₹404, PRIME ROWS ₹345, RECLINER ROWS ₹404 | Wed 30 Dec, Thu 31 Dec |
-| Avengers: Doomsday | PVR: Irrum Manzil, Hyderabad | 3D | (no label) | CLASSIC ₹330, CLASSIC ₹345, RECLINER ₹385, RECLINER ₹404 | Thu 31 Dec, Sat 02 Jan, Sun 03 Jan |
+| Avengers: Doomsday | PVR: Irrum Manzil, Hyderabad | 3D | (no label) | CLASSIC ₹330, CLASSIC ₹345, RECLINER ₹385, RECLINER ₹404 | Thu 31 Dec, Fri 01 Jan, Sat 02 Jan, Sun 03 Jan |
 | Avengers: Doomsday | PVR: Irrum Manzil, Hyderabad | MS INFVSN 2D | (no label) | CLASSIC ₹295, RECLINER ₹354 | Wed 30 Dec |
 | Avengers: Doomsday | PVR: Irrum Manzil, Hyderabad | MS INFVSN 4DX 3D | 4DX | 4DX ₹479 | Wed 30 Dec, Thu 31 Dec, Fri 01 Jan, Sat 02 Jan, Sun 03 Jan |
 | Avengers: Doomsday | PVR: Musarambagh, Hyderabad | 3D | (no label) | CLASSIC ₹330, CLASSIC ₹345, RECLINER ₹404 | Wed 30 Dec, Thu 31 Dec |
 | Avengers: Doomsday | PVR: Next Galleria Mall, Panjagutta | MS INFVSN 3D | ATMOS | CLASSIC ₹345, RECLINER ₹404 | Wed 30 Dec, Thu 31 Dec |
-| Avengers: Doomsday | PVR: Nexus Mall Kukatpally, Hyderabad | 3D | (no label) | CLASSIC ₹330, CLASSIC ₹345, RECLINER ₹385, RECLINER ₹404 | Wed 30 Dec, Thu 31 Dec, Sat 02 Jan, Sun 03 Jan |
+| Avengers: Doomsday | PVR: Nexus Mall Kukatpally, Hyderabad | 3D | (no label) | CLASSIC ₹330, CLASSIC ₹345, RECLINER ₹385, RECLINER ₹404 | Wed 30 Dec, Thu 31 Dec, Fri 01 Jan, Sat 02 Jan, Sun 03 Jan |
 | Avengers: Doomsday | PVR: Nexus Mall Kukatpally, Hyderabad | MS INFVSN 4DX 3D | 4DX | 4DX ₹479 | Wed 30 Dec, Thu 31 Dec |
 | Avengers: Doomsday | PVR: Preston, Gachibowli Hyderabad | 3D | ATMOS | CLASSIC ₹330, CLASSIC ₹345 | Wed 30 Dec, Thu 31 Dec |
 | Avengers: Doomsday | PVR: RK Cineplex, Hyderabad | MS INFVSN 3D | ATMOS | CLASSIC ₹345, RECLINER ₹404 | Wed 30 Dec, Thu 31 Dec |
@@ -104,21 +105,21 @@ Wed 30 Dec, Thu 31 Dec, Fri 01 Jan, Sat 02 Jan, Sun 03 Jan, Mon 04 Jan, Tue 05 J
 | Dune: Part Three | Cinepolis: Mantra Mall, Attapur | 2D | (no label) | NORMAL ₹295, VIP ₹354 | Wed 30 Dec, Thu 31 Dec |
 | Dune: Part Three | Cinepolis: TNR North City, Suchitra, Hyderabad | 2D | 2K LASER DOLBY 7.1 | EXECUTIVE ₹150, EXECUTIVE ₹295, VIP ₹350, VIP ₹354 | Wed 30 Dec, Thu 31 Dec |
 | Dune: Part Three | INOX GVK One, Banjara Hills: Hyderabad | 2D | (no label) | Executive ₹149, Executive ₹199, Executive ₹295, Royal ₹249, Royal ₹299, Royal ₹354 | Wed 30 Dec |
-| Dune: Part Three | INOX: GSM Mall, Hyderabad | 2D | (no label) | EXECUTIVE ₹149, EXECUTIVE ₹199, EXECUTIVE ₹295, ROYAL ₹249, ROYAL ₹299, ROYAL ₹354 | Wed 30 Dec, Thu 31 Dec, Fri 01 Jan |
+| Dune: Part Three | INOX: GSM Mall, Hyderabad | 2D | (no label) | EXECUTIVE ₹149, EXECUTIVE ₹199, EXECUTIVE ₹295, ROYAL ₹249, ROYAL ₹299, ROYAL ₹354 | Wed 30 Dec, Thu 31 Dec, Fri 01 Jan, Sat 02 Jan, Sun 03 Jan |
 | Dune: Part Three | INOX: Odeon 4K, LASER, ATMOS, DTS-X: RTC X Roads | 2D | (no label) | PRIME ROWS ₹149, PRIME ROWS ₹199 | Wed 30 Dec, Thu 31 Dec |
 | Dune: Part Three | INOX: Prism Mall, Hyderabad | 2D | (no label) | CLASSIC ₹149, CLASSIC ₹199, CLASSIC ₹295, RECLINER ₹354 | Wed 30 Dec |
 | Dune: Part Three | INOX: Sattva Necklace Mall, Kavadiguda | 2D | Atmos | Executive ₹199, Executive ₹295, Royal ₹299, Royal ₹354 | Wed 30 Dec, Thu 31 Dec |
 | Dune: Part Three | JP Cinemas: Chandanagar | 2D | DOLBY 7.1 | GOLD ₹250 | Wed 30 Dec, Thu 31 Dec |
 | Dune: Part Three | PVR ICON: Hitech, Madhapur, Hyderabad | 2D | (no label) | CLASSIC ₹149, CLASSIC ₹199, CLASSIC ₹295, RECLINER ₹354 | Wed 30 Dec, Thu 31 Dec |
-| Dune: Part Three | PVR Lakeshore PXL 4K Laser ATMOS DTS-X Y Junction | 2D | (no label) | CLASSIC ROWS ₹149, CLASSIC ROWS ₹199, CLASSIC ROWS ₹295, LOUNGER ROWS ₹354, PRIME ROWS ₹149, PRIME ROWS ₹199, PRIME ROWS ₹295, RECLINER ROWS ₹354 | Wed 30 Dec, Thu 31 Dec |
+| Dune: Part Three | PVR Lakeshore PXL 4K Laser ATMOS DTS-X Y Junction | 2D | (no label) | CLASSIC ROWS ₹149, CLASSIC ROWS ₹199, CLASSIC ROWS ₹295, LOUNGER ROWS ₹354, PRIME ROWS ₹149, PRIME ROWS ₹199, PRIME ROWS ₹295, RECLINER ROWS ₹354 | Wed 30 Dec, Thu 31 Dec, Fri 01 Jan, Sat 02 Jan, Sun 03 Jan |
 | Dune: Part Three | PVR Superplex Inorbit: LUXE, PXL, 4DX: Cyberabad | 2D | LUXE | ROYAL ROWS ₹500, ROYAL ROWS ₹550, ROYAL ROWS ₹600 | Wed 30 Dec, Thu 31 Dec |
 | Dune: Part Three | PVR Superplex Inorbit: LUXE, PXL, 4DX: Cyberabad | 4DX | 4DX | CLASSIC ROWS ₹500, CLASSIC ROWS ₹550, CLASSIC ROWS ₹590 | Wed 30 Dec, Thu 31 Dec |
 | Dune: Part Three | PVR: Atrium Gachibowli, Hyderabad | 2D | ATMOS | CLASSIC ₹149, CLASSIC ₹199, CLASSIC ₹295, RECLINER ₹249, RECLINER ₹299, RECLINER ₹354 | Wed 30 Dec, Fri 01 Jan, Sat 02 Jan, Sun 03 Jan |
 | Dune: Part Three | PVR: Irrum Manzil, Hyderabad | 2D | (no label) | CLASSIC ₹149, CLASSIC ₹199, CLASSIC ₹295, RECLINER ₹249, RECLINER ₹299, RECLINER ₹354 | Wed 30 Dec, Thu 31 Dec, Fri 01 Jan, Sat 02 Jan, Sun 03 Jan |
 | Dune: Part Three | PVR: Irrum Manzil, Hyderabad | 4DX | 4DX | 4DX ₹413 | Wed 30 Dec, Thu 31 Dec, Fri 01 Jan, Sat 02 Jan, Sun 03 Jan |
 | Dune: Part Three | PVR: Musarambagh, Hyderabad | 2D | (no label) | CLASSIC ₹149, CLASSIC ₹199, CLASSIC ₹295, RECLINER ₹354 | Wed 30 Dec, Thu 31 Dec |
-| Dune: Part Three | PVR: Next Galleria Mall, Panjagutta | 2D | (no label) | CLASSIC ₹149, CLASSIC ₹199, CLASSIC ₹295 | Wed 30 Dec, Thu 31 Dec |
-| Dune: Part Three | PVR: Nexus Mall Kukatpally, Hyderabad | 2D | (no label) | CLASSIC ₹149, CLASSIC ₹199, CLASSIC ₹295, RECLINER ₹249, RECLINER ₹299, RECLINER ₹354 | Wed 30 Dec, Thu 31 Dec |
+| Dune: Part Three | PVR: Next Galleria Mall, Panjagutta | 2D | (no label) | CLASSIC ₹149, CLASSIC ₹199, CLASSIC ₹295, RECLINER ₹299 | Wed 30 Dec, Thu 31 Dec, Fri 01 Jan, Sat 02 Jan, Sun 03 Jan |
+| Dune: Part Three | PVR: Nexus Mall Kukatpally, Hyderabad | 2D | (no label) | CLASSIC ₹149, CLASSIC ₹199, CLASSIC ₹295, RECLINER ₹249, RECLINER ₹299, RECLINER ₹354 | Wed 30 Dec, Thu 31 Dec, Fri 01 Jan, Sat 02 Jan, Sun 03 Jan |
 | Dune: Part Three | PVR: Nexus Mall Kukatpally, Hyderabad | 4DX | 4DX | 4DX ₹413, 4DX ₹508, 4DX ₹568 | Wed 30 Dec, Thu 31 Dec, Fri 01 Jan, Sat 02 Jan, Sun 03 Jan |
 | Dune: Part Three | Platinum Movietime Cinema: Gachibowli SLN Terminus | 2D | RECLINER | RECLINER ₹350 | Wed 30 Dec, Thu 31 Dec |
 | Dune: Part Three | Prasads Multiplex: Hyderabad | 2D | PCX Screen | GOLD ₹295 | Wed 30 Dec, Thu 31 Dec, Fri 01 Jan, Sat 02 Jan, Sun 03 Jan, Mon 04 Jan, Tue 05 Jan, Wed 06 Jan |

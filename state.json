@@ -319,6 +319,7 @@
    "dates": [
     "2026-12-30",
     "2026-12-31",
+    "2027-01-01",
     "2027-01-02",
     "2027-01-03"
    ],
@@ -415,10 +416,13 @@
   "Avengers: Doomsday | Miraj Cinemas: Anand Mall and Movies, Narsingi | 3D | (no label)": {
    "dates": [
     "2026-12-30",
-    "2026-12-31"
+    "2026-12-31",
+    "2027-01-01"
    ],
    "seats": [
+    "3D EXECUTIVE ₹325",
     "3D EXECUTIVE ₹345",
+    "3D SOFA ₹325",
     "3D SOFA ₹345"
    ]
   },
@@ -516,6 +520,19 @@
     "RECLINER ₹404"
    ]
   },
+  "Avengers: Doomsday | PVR Lakeshore PXL 4K Laser ATMOS DTS-X Y Junction | 3D | (no label)": {
+   "dates": [
+    "2027-01-01",
+    "2027-01-02",
+    "2027-01-03"
+   ],
+   "seats": [
+    "CLASSIC ROWS ₹345",
+    "LOUNGER ROWS ₹404",
+    "PRIME ROWS ₹345",
+    "RECLINER ROWS ₹404"
+   ]
+  },
   "Avengers: Doomsday | PVR Lakeshore PXL 4K Laser ATMOS DTS-X Y Junction | MS INFVSN 3D | PXL": {
    "dates": [
     "2026-12-30",
@@ -586,6 +603,7 @@
   "Avengers: Doomsday | PVR: Irrum Manzil, Hyderabad | 3D | (no label)": {
    "dates": [
     "2026-12-31",
+    "2027-01-01",
     "2027-01-02",
     "2027-01-03"
    ],
@@ -642,6 +660,7 @@
    "dates": [
     "2026-12-30",
     "2026-12-31",
+    "2027-01-01",
     "2027-01-02",
     "2027-01-03"
    ],
@@ -921,7 +940,9 @@
    "dates": [
     "2026-12-30",
     "2026-12-31",
-    "2027-01-01"
+    "2027-01-01",
+    "2027-01-02",
+    "2027-01-03"
    ],
    "seats": [
     "EXECUTIVE ₹149",
@@ -989,7 +1010,10 @@
   "Dune: Part Three | PVR Lakeshore PXL 4K Laser ATMOS DTS-X Y Junction | 2D | (no label)": {
    "dates": [
     "2026-12-30",
-    "2026-12-31"
+    "2026-12-31",
+    "2027-01-01",
+    "2027-01-02",
+    "2027-01-03"
    ],
    "seats": [
     "CLASSIC ROWS ₹149",
@@ -1084,18 +1108,25 @@
   "Dune: Part Three | PVR: Next Galleria Mall, Panjagutta | 2D | (no label)": {
    "dates": [
     "2026-12-30",
-    "2026-12-31"
+    "2026-12-31",
+    "2027-01-01",
+    "2027-01-02",
+    "2027-01-03"
    ],
    "seats": [
     "CLASSIC ₹149",
     "CLASSIC ₹199",
-    "CLASSIC ₹295"
+    "CLASSIC ₹295",
+    "RECLINER ₹299"
    ]
   },
   "Dune: Part Three | PVR: Nexus Mall Kukatpally, Hyderabad | 2D | (no label)": {
    "dates": [
     "2026-12-30",
-    "2026-12-31"
+    "2026-12-31",
+    "2027-01-01",
+    "2027-01-02",
+    "2027-01-03"
    ],
    "seats": [
     "CLASSIC ₹149",
