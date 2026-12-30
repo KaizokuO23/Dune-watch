@@ -90,7 +90,7 @@ Wed 30 Dec, Thu 31 Dec, Fri 01 Jan, Sat 02 Jan, Sun 03 Jan
 | Avengers: Doomsday | UK Cineplex: Nacharam, Hyderabad | 3D | (no label) | Gold ₹325, Silver ₹325 | Wed 30 Dec, Thu 31 Dec |
 | Dune: Part Three | AAA Cinemas: Ameerpet | 2D | LED SCREEN DOLBY ATMOS | GOLD ₹200, GOLD ₹250, SEMI RECLINERS ₹250, SEMI RECLINERS ₹300 | Wed 30 Dec, Thu 31 Dec |
 | Dune: Part Three | ALLU Cinemas: Kokapet | 2D | LASER 4K ATMOS | GOLD ₹295, PLATINUM ₹350 | Wed 30 Dec |
-| Dune: Part Three | ALLU Cinemas: Kokapet | DOLBY CINEMA 2D | DOLBY CINEMA | DIRECTOR CHOICE ₹350, GOLD ₹295, GOLD. ₹295, PLATINUM ₹350 | Wed 30 Dec |
+| Dune: Part Three | ALLU Cinemas: Kokapet | DOLBY CINEMA 2D | DOLBY CINEMA | DIRECTOR CHOICE ₹350, GOLD ₹295, GOLD. ₹295, PLATINUM ₹350 | Wed 30 Dec, Thu 31 Dec |
 | Dune: Part Three | AMB Cinemas: Gachibowli | 2D | BARCO FLAGSHIP  DOLBY ATMOS | GOLD ₹295, LOUNGERS ₹295, PLATINUM ₹350 | Wed 30 Dec, Thu 31 Dec |
 | Dune: Part Three | AMB Cinemas: Gachibowli | 2D | VIP SCREEN | PLATINUM ₹350 | Wed 30 Dec, Thu 31 Dec |
 | Dune: Part Three | ART CINEMAS: Vanasthalipuram | 2D | 4K  | GOLD ₹200, GOLD ₹295, RECLINERS ₹250, RECLINERS ₹350 | Wed 30 Dec, Thu 31 Dec |

@@ -717,7 +717,8 @@
   },
   "Dune: Part Three | ALLU Cinemas: Kokapet | DOLBY CINEMA 2D | DOLBY CINEMA": {
    "dates": [
-    "2026-12-30"
+    "2026-12-30",
+    "2026-12-31"
    ],
    "seats": [
     "DIRECTOR CHOICE ₹350",
@@ -1252,6 +1253,12 @@
    "web_name": "avengers-doomsday-hdr-by-barco"
   },
   "ET00526401|20261230": {
+   "language": "English",
+   "movie": "Dune: Part Three",
+   "type": "DOLBY CINEMA 2D",
+   "web_name": "dune-part-three-dolby-cinema-2d"
+  },
+  "ET00526401|20261231": {
    "language": "English",
    "movie": "Dune: Part Three",
    "type": "DOLBY CINEMA 2D",
@@ -3073,7 +3080,7 @@
   },
   "ET00526336|ALUC|20261231|8521": {
    "open": true,
-   "what": "[Allu Cinemas] Avengers: Doomsday · ALLU Cinemas: Kokapet · Thu 31 Dec 11:15 PM · DOLBY CINEMA 3D · DOLBY CINEMA"
+   "what": "[Allu Cinemas] Avengers: Doomsday · ALLU Cinemas: Kokapet · Thu 31 Dec 10:30 PM · DOLBY CINEMA 3D · DOLBY CINEMA"
   },
   "ET00526390|AMBH|20261219|122909": {
    "open": false,
@@ -3402,6 +3409,10 @@
   "ET00526401|ALUC|20261230|8326": {
    "open": true,
    "what": "[Allu Cinemas] Dune: Part Three · ALLU Cinemas: Kokapet · Wed 30 Dec 04:25 PM · DOLBY CINEMA 2D · DOLBY CINEMA"
+  },
+  "ET00526401|ALUC|20261231|8520": {
+   "open": true,
+   "what": "[Allu Cinemas] Dune: Part Three · ALLU Cinemas: Kokapet · Thu 31 Dec 04:10 PM · DOLBY CINEMA 2D · DOLBY CINEMA"
   }
  }
 }
