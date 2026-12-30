@@ -292,7 +292,8 @@
   "Avengers: Doomsday | INOX GVK One, Banjara Hills: Hyderabad | 3D | (no label)": {
    "dates": [
     "2026-12-30",
-    "2026-12-31"
+    "2026-12-31",
+    "2027-01-01"
    ],
    "seats": [
     "Executive ₹330",
@@ -542,7 +543,10 @@
   "Avengers: Doomsday | PVR: Atrium Gachibowli, Hyderabad | MS INFVSN 3D | ATMOS": {
    "dates": [
     "2026-12-30",
-    "2026-12-31"
+    "2026-12-31",
+    "2027-01-01",
+    "2027-01-02",
+    "2027-01-03"
    ],
    "seats": [
     "CLASSIC ₹345",
@@ -1218,6 +1222,12 @@
    "web_name": "avengers-doomsday-3d"
   },
   "ET00526289|20261231": {
+   "language": "English",
+   "movie": "Avengers: Doomsday",
+   "type": "3D",
+   "web_name": "avengers-doomsday-3d"
+  },
+  "ET00526289|20270101": {
    "language": "English",
    "movie": "Avengers: Doomsday",
    "type": "3D",
