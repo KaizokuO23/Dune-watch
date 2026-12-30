@@ -852,7 +852,8 @@
    "dates": [
     "2026-12-30",
     "2026-12-31",
-    "2027-01-01"
+    "2027-01-01",
+    "2027-01-02"
    ],
    "seats": [
     "GOLD ₹295",
@@ -927,7 +928,10 @@
   "Dune: Part Three | Cinepolis: DSL Virtue Mall Uppal, Hyderabad | 2D | (no label)": {
    "dates": [
     "2026-12-30",
-    "2026-12-31"
+    "2026-12-31",
+    "2027-01-01",
+    "2027-01-02",
+    "2027-01-03"
    ],
    "seats": [
     "EXECUTIVE ₹295",
@@ -1090,7 +1094,9 @@
   "Dune: Part Three | PVR Superplex Inorbit: LUXE, PXL, 4DX: Cyberabad | 2D | LUXE": {
    "dates": [
     "2026-12-30",
-    "2026-12-31"
+    "2026-12-31",
+    "2027-01-01",
+    "2027-01-02"
    ],
    "seats": [
     "ROYAL ROWS ₹500",
@@ -2140,6 +2146,10 @@
   "ET00491771|AMBH|20270101|124802": {
    "open": true,
    "what": "[AMB Gachibowli] Dune: Part Three · AMB Cinemas: Gachibowli · Fri 01 Jan 04:45 PM · 2D · BARCO FLAGSHIP  DOLBY ATMOS"
+  },
+  "ET00491771|AMBH|20270102|124945": {
+   "open": true,
+   "what": "[AMB Gachibowli] Dune: Part Three · AMB Cinemas: Gachibowli · Sat 02 Jan 04:45 PM · 2D · BARCO FLAGSHIP  DOLBY ATMOS"
   },
   "ET00491771|PRHN|20261219|259425": {
    "open": true,
