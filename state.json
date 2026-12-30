@@ -293,7 +293,8 @@
    "dates": [
     "2026-12-30",
     "2026-12-31",
-    "2027-01-01"
+    "2027-01-01",
+    "2027-01-02"
    ],
    "seats": [
     "Executive ₹330",
@@ -1008,7 +1009,8 @@
   },
   "Dune: Part Three | PVR: Atrium Gachibowli, Hyderabad | 2D | ATMOS": {
    "dates": [
-    "2026-12-30"
+    "2026-12-30",
+    "2027-01-01"
    ],
    "seats": [
     "CLASSIC ₹149",
@@ -1228,6 +1230,12 @@
    "web_name": "avengers-doomsday-3d"
   },
   "ET00526289|20270101": {
+   "language": "English",
+   "movie": "Avengers: Doomsday",
+   "type": "3D",
+   "web_name": "avengers-doomsday-3d"
+  },
+  "ET00526289|20270102": {
    "language": "English",
    "movie": "Avengers: Doomsday",
    "type": "3D",
