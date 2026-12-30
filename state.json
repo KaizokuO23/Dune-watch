@@ -308,6 +308,7 @@
    "dates": [
     "2026-12-30",
     "2026-12-31",
+    "2027-01-01",
     "2027-01-03"
    ],
    "seats": [
@@ -536,7 +537,9 @@
   "Avengers: Doomsday | PVR Lakeshore PXL 4K Laser ATMOS DTS-X Y Junction | MS INFVSN 3D | PXL": {
    "dates": [
     "2026-12-30",
-    "2026-12-31"
+    "2026-12-31",
+    "2027-01-01",
+    "2027-01-03"
    ],
    "seats": [
     "CLASSIC ROWS ₹359",
@@ -649,7 +652,9 @@
   "Avengers: Doomsday | PVR: Next Galleria Mall, Panjagutta | MS INFVSN 3D | ATMOS": {
    "dates": [
     "2026-12-30",
-    "2026-12-31"
+    "2026-12-31",
+    "2027-01-01",
+    "2027-01-03"
    ],
    "seats": [
     "CLASSIC ₹345",
@@ -674,7 +679,10 @@
   "Avengers: Doomsday | PVR: Nexus Mall Kukatpally, Hyderabad | MS INFVSN 4DX 3D | 4DX": {
    "dates": [
     "2026-12-30",
-    "2026-12-31"
+    "2026-12-31",
+    "2027-01-01",
+    "2027-01-02",
+    "2027-01-03"
    ],
    "seats": [
     "4DX ₹479"
