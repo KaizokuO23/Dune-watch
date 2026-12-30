@@ -52,7 +52,7 @@ Wed 30 Dec, Thu 31 Dec, Fri 01 Jan, Sat 02 Jan, Sun 03 Jan, Mon 04 Jan, Tue 05 J
 | Avengers: Doomsday | INOX GVK One, Banjara Hills: Hyderabad | 3D | (no label) | Executive ₹330, Executive ₹345, Royal ₹385, Royal ₹404 | Wed 30 Dec, Thu 31 Dec, Fri 01 Jan, Sat 02 Jan, Sun 03 Jan |
 | Avengers: Doomsday | INOX: Ashoka One, 4K LASER Dolby ATMOS: Kukatpally | MS INFVSN 3D | (no label) | EXECUTIVE ₹345, ROYALE ₹404 | Wed 30 Dec, Thu 31 Dec, Fri 01 Jan, Sat 02 Jan, Sun 03 Jan |
 | Avengers: Doomsday | INOX: GSM Mall, Hyderabad | 3D | (no label) | EXECUTIVE ₹330, EXECUTIVE ₹345, ROYAL ₹385, ROYAL ₹404 | Wed 30 Dec, Thu 31 Dec, Fri 01 Jan, Sat 02 Jan, Sun 03 Jan |
-| Avengers: Doomsday | INOX: Odeon 4K, LASER, ATMOS, DTS-X: RTC X Roads | 3D | (no label) | CLASSIC ROWS ₹330, CLASSIC ROWS ₹345, PRIME ROWS ₹330, PRIME ROWS ₹345, RECLINER ROWS ₹385, RECLINER ROWS ₹404 | Wed 30 Dec, Thu 31 Dec, Fri 01 Jan |
+| Avengers: Doomsday | INOX: Odeon 4K, LASER, ATMOS, DTS-X: RTC X Roads | 3D | (no label) | CLASSIC ROWS ₹330, CLASSIC ROWS ₹345, PRIME ROWS ₹330, PRIME ROWS ₹345, RECLINER ROWS ₹385, RECLINER ROWS ₹404 | Wed 30 Dec, Thu 31 Dec, Fri 01 Jan, Sat 02 Jan |
 | Avengers: Doomsday | INOX: Prism Mall, Hyderabad | 3D | (no label) | CLASSIC ₹330, CLASSIC ₹345, RECLINER ₹385, RECLINER ₹404 | Wed 30 Dec, Thu 31 Dec, Fri 01 Jan, Sat 02 Jan |
 | Avengers: Doomsday | INOX: SMR Vinay Metro Mall, Dolby ATMOS: Miyapur | 2D | (no label) | CLASSIC ROWS ₹295, PRIME PLUS ROWS ₹295, PRIME ROWS ₹295, RECLINER ROWS ₹354 | Wed 30 Dec, Fri 01 Jan, Sat 02 Jan, Sun 03 Jan |
 | Avengers: Doomsday | INOX: Sattva Necklace Mall, Kavadiguda | MS INFVSN 3D | (no label) | Executive ₹345, Royal ₹404 | Wed 30 Dec, Thu 31 Dec, Fri 01 Jan, Sat 02 Jan, Sun 03 Jan |
@@ -107,6 +107,7 @@ Wed 30 Dec, Thu 31 Dec, Fri 01 Jan, Sat 02 Jan, Sun 03 Jan, Mon 04 Jan, Tue 05 J
 | Dune: Part Three | INOX GVK One, Banjara Hills: Hyderabad | 2D | (no label) | Executive ₹149, Executive ₹199, Executive ₹295, Royal ₹249, Royal ₹299, Royal ₹354 | Wed 30 Dec |
 | Dune: Part Three | INOX: GSM Mall, Hyderabad | 2D | (no label) | EXECUTIVE ₹149, EXECUTIVE ₹199, EXECUTIVE ₹295, ROYAL ₹249, ROYAL ₹299, ROYAL ₹354 | Wed 30 Dec, Thu 31 Dec, Fri 01 Jan, Sat 02 Jan, Sun 03 Jan |
 | Dune: Part Three | INOX: Odeon 4K, LASER, ATMOS, DTS-X: RTC X Roads | 2D | (no label) | PRIME ROWS ₹149, PRIME ROWS ₹199 | Wed 30 Dec, Thu 31 Dec |
+| Dune: Part Three | INOX: Odeon 4K, LASER, ATMOS, DTS-X: RTC X Roads | 2D | ATMOS | CLASSIC ROWS ₹149, PRIME ROWS ₹199, RECLINER ROWS ₹299 | Fri 01 Jan, Sat 02 Jan, Sun 03 Jan |
 | Dune: Part Three | INOX: Prism Mall, Hyderabad | 2D | (no label) | CLASSIC ₹149, CLASSIC ₹199, CLASSIC ₹295, RECLINER ₹354 | Wed 30 Dec |
 | Dune: Part Three | INOX: Sattva Necklace Mall, Kavadiguda | 2D | Atmos | Executive ₹199, Executive ₹295, Royal ₹299, Royal ₹354 | Wed 30 Dec, Thu 31 Dec, Fri 01 Jan, Sat 02 Jan, Sun 03 Jan |
 | Dune: Part Three | JP Cinemas: Chandanagar | 2D | DOLBY 7.1 | GOLD ₹250 | Wed 30 Dec, Thu 31 Dec |
