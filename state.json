@@ -658,7 +658,10 @@
     "2026-12-31",
     "2027-01-01",
     "2027-01-02",
-    "2027-01-03"
+    "2027-01-03",
+    "2027-01-04",
+    "2027-01-05",
+    "2027-01-06"
    ],
    "seats": [
     "GOLD + 3D GlassL ₹400"
@@ -1190,6 +1193,24 @@
    "web_name": "avengers-doomsday-ms-infinity-vsn-3d"
   },
   "ET00526306|20270103": {
+   "language": "English",
+   "movie": "Avengers: Doomsday",
+   "type": "MS INFVSN 3D",
+   "web_name": "avengers-doomsday-ms-infinity-vsn-3d"
+  },
+  "ET00526306|20270104": {
+   "language": "English",
+   "movie": "Avengers: Doomsday",
+   "type": "MS INFVSN 3D",
+   "web_name": "avengers-doomsday-ms-infinity-vsn-3d"
+  },
+  "ET00526306|20270105": {
+   "language": "English",
+   "movie": "Avengers: Doomsday",
+   "type": "MS INFVSN 3D",
+   "web_name": "avengers-doomsday-ms-infinity-vsn-3d"
+  },
+  "ET00526306|20270106": {
    "language": "English",
    "movie": "Avengers: Doomsday",
    "type": "MS INFVSN 3D",
@@ -2950,6 +2971,30 @@
   "ET00526306|PRHN|20270103|260813": {
    "open": true,
    "what": "[Prasads] Avengers: Doomsday · Prasads Multiplex: Hyderabad · Sun 03 Jan 05:30 PM · MS INFVSN 3D · PCX Screen"
+  },
+  "ET00526306|PRHN|20270104|260816": {
+   "open": true,
+   "what": "[Prasads] Avengers: Doomsday · Prasads Multiplex: Hyderabad · Mon 04 Jan 09:00 AM · MS INFVSN 3D · PCX Screen"
+  },
+  "ET00526306|PRHN|20270104|260819": {
+   "open": true,
+   "what": "[Prasads] Avengers: Doomsday · Prasads Multiplex: Hyderabad · Mon 04 Jan 05:45 PM · MS INFVSN 3D · PCX Screen"
+  },
+  "ET00526306|PRHN|20270105|260822": {
+   "open": true,
+   "what": "[Prasads] Avengers: Doomsday · Prasads Multiplex: Hyderabad · Tue 05 Jan 09:00 AM · MS INFVSN 3D · PCX Screen"
+  },
+  "ET00526306|PRHN|20270105|260825": {
+   "open": true,
+   "what": "[Prasads] Avengers: Doomsday · Prasads Multiplex: Hyderabad · Tue 05 Jan 05:45 PM · MS INFVSN 3D · PCX Screen"
+  },
+  "ET00526306|PRHN|20270106|260828": {
+   "open": true,
+   "what": "[Prasads] Avengers: Doomsday · Prasads Multiplex: Hyderabad · Wed 06 Jan 09:00 AM · MS INFVSN 3D · PCX Screen"
+  },
+  "ET00526306|PRHN|20270106|260831": {
+   "open": true,
+   "what": "[Prasads] Avengers: Doomsday · Prasads Multiplex: Hyderabad · Wed 06 Jan 05:45 PM · MS INFVSN 3D · PCX Screen"
   },
   "ET00526336|ALUC|20261219|8024": {
    "open": false,
