@@ -38,6 +38,15 @@
     "PLATINUM ₹450"
    ]
   },
+  "Avengers: Doomsday | ALLU Cinemas: Kokapet | MS INFVSN 3D | LASER 4K ATMOS": {
+   "dates": [
+    "2026-12-31"
+   ],
+   "seats": [
+    "3D GOLD ₹335",
+    "3D PLATINUM ₹390"
+   ]
+  },
   "Avengers: Doomsday | AMB Cinemas: Gachibowli | 2D | BARCO FLAGSHIP  DOLBY ATMOS": {
    "dates": [
     "2026-12-31"
@@ -2592,6 +2601,10 @@
   "ET00526306|ALUC|20261228|8395": {
    "open": true,
    "what": "[Allu Cinemas] Avengers: Doomsday · ALLU Cinemas: Kokapet · Mon 28 Dec 11:25 PM · MS INFVSN 3D · LASER 4K ATMOS"
+  },
+  "ET00526306|ALUC|20261231|8525": {
+   "open": true,
+   "what": "[Allu Cinemas] Avengers: Doomsday · ALLU Cinemas: Kokapet · Thu 31 Dec 01:45 PM · MS INFVSN 3D · LASER 4K ATMOS"
   },
   "ET00526306|PRHN|20261219|259424": {
    "open": false,
