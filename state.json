@@ -735,7 +735,8 @@
   "Dune: Part Three | ALLU Cinemas: Kokapet | DOLBY CINEMA 2D | DOLBY CINEMA": {
    "dates": [
     "2026-12-30",
-    "2026-12-31"
+    "2026-12-31",
+    "2027-01-01"
    ],
    "seats": [
     "DIRECTOR CHOICE ₹350",
@@ -1335,6 +1336,12 @@
    "web_name": "dune-part-three-dolby-cinema-2d"
   },
   "ET00526401|20261231": {
+   "language": "English",
+   "movie": "Dune: Part Three",
+   "type": "DOLBY CINEMA 2D",
+   "web_name": "dune-part-three-dolby-cinema-2d"
+  },
+  "ET00526401|20270101": {
    "language": "English",
    "movie": "Dune: Part Three",
    "type": "DOLBY CINEMA 2D",
@@ -3577,6 +3584,10 @@
   "ET00526401|ALUC|20261231|8520": {
    "open": true,
    "what": "[Allu Cinemas] Dune: Part Three · ALLU Cinemas: Kokapet · Thu 31 Dec 04:10 PM · DOLBY CINEMA 2D · DOLBY CINEMA"
+  },
+  "ET00526401|ALUC|20270101|8573": {
+   "open": true,
+   "what": "[Allu Cinemas] Dune: Part Three · ALLU Cinemas: Kokapet · Fri 01 Jan 04:10 PM · DOLBY CINEMA 2D · DOLBY CINEMA"
   }
  }
 }
