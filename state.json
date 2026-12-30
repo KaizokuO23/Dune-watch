@@ -40,7 +40,8 @@
   },
   "Avengers: Doomsday | ALLU Cinemas: Kokapet | MS INFVSN 3D | LASER 4K ATMOS": {
    "dates": [
-    "2026-12-31"
+    "2026-12-31",
+    "2027-01-01"
    ],
    "seats": [
     "3D GOLD ₹335",
@@ -391,7 +392,9 @@
    "dates": [
     "2026-12-30",
     "2026-12-31",
-    "2027-01-01"
+    "2027-01-01",
+    "2027-01-02",
+    "2027-01-03"
    ],
    "seats": [
     "3D EXECUTIVE ₹325",
@@ -451,10 +454,13 @@
   "Avengers: Doomsday | Miraj Cinemas: Shalini Shivani, Kothapet | MS INFVSN 3D | (no label)": {
    "dates": [
     "2026-12-30",
-    "2026-12-31"
+    "2026-12-31",
+    "2027-01-01"
    ],
    "seats": [
+    "3D EXECUTIVE ₹325",
     "3D EXECUTIVE ₹345",
+    "3D GOLD ₹380",
     "3D GOLD ₹400"
    ]
   },
@@ -2660,6 +2666,10 @@
   "ET00526306|ALUC|20261231|8525": {
    "open": true,
    "what": "[Allu Cinemas] Avengers: Doomsday · ALLU Cinemas: Kokapet · Thu 31 Dec 01:45 PM · MS INFVSN 3D · LASER 4K ATMOS"
+  },
+  "ET00526306|ALUC|20270101|8559": {
+   "open": true,
+   "what": "[Allu Cinemas] Avengers: Doomsday · ALLU Cinemas: Kokapet · Fri 01 Jan 01:10 PM · MS INFVSN 3D · LASER 4K ATMOS"
   },
   "ET00526306|PRHN|20261219|259424": {
    "open": false,
