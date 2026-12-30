@@ -581,11 +581,15 @@
   },
   "Avengers: Doomsday | PVR: Irrum Manzil, Hyderabad | 3D | (no label)": {
    "dates": [
-    "2026-12-31"
+    "2026-12-31",
+    "2027-01-02",
+    "2027-01-03"
    ],
    "seats": [
     "CLASSIC ₹330",
-    "RECLINER ₹385"
+    "CLASSIC ₹345",
+    "RECLINER ₹385",
+    "RECLINER ₹404"
    ]
   },
   "Avengers: Doomsday | PVR: Irrum Manzil, Hyderabad | MS INFVSN 2D | (no label)": {
@@ -600,7 +604,10 @@
   "Avengers: Doomsday | PVR: Irrum Manzil, Hyderabad | MS INFVSN 4DX 3D | 4DX": {
    "dates": [
     "2026-12-30",
-    "2026-12-31"
+    "2026-12-31",
+    "2027-01-01",
+    "2027-01-02",
+    "2027-01-03"
    ],
    "seats": [
     "4DX ₹479"
@@ -1247,6 +1254,12 @@
    "type": "3D",
    "web_name": "avengers-doomsday-3d"
   },
+  "ET00526289|20270103": {
+   "language": "English",
+   "movie": "Avengers: Doomsday",
+   "type": "3D",
+   "web_name": "avengers-doomsday-3d"
+  },
   "ET00526306|20261230": {
    "language": "English",
    "movie": "Avengers: Doomsday",
@@ -1302,6 +1315,24 @@
    "web_name": "avengers-doomsday-ms-infinity-vision4dx-3d"
   },
   "ET00526320|20261231": {
+   "language": "English",
+   "movie": "Avengers: Doomsday",
+   "type": "MS INFVSN 4DX 3D",
+   "web_name": "avengers-doomsday-ms-infinity-vision4dx-3d"
+  },
+  "ET00526320|20270101": {
+   "language": "English",
+   "movie": "Avengers: Doomsday",
+   "type": "MS INFVSN 4DX 3D",
+   "web_name": "avengers-doomsday-ms-infinity-vision4dx-3d"
+  },
+  "ET00526320|20270102": {
+   "language": "English",
+   "movie": "Avengers: Doomsday",
+   "type": "MS INFVSN 4DX 3D",
+   "web_name": "avengers-doomsday-ms-infinity-vision4dx-3d"
+  },
+  "ET00526320|20270103": {
    "language": "English",
    "movie": "Avengers: Doomsday",
    "type": "MS INFVSN 4DX 3D",
