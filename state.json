@@ -427,9 +427,13 @@
   "Avengers: Doomsday | Miraj Cinemas: Geeta, Chandanagar | MS INFVSN 3D | (no label)": {
    "dates": [
     "2026-12-30",
-    "2026-12-31"
+    "2026-12-31",
+    "2027-01-01",
+    "2027-01-02",
+    "2027-01-03"
    ],
    "seats": [
+    "3D EXECUTIVE ₹335",
     "3D EXECUTIVE ₹345"
    ]
   },
@@ -455,7 +459,9 @@
    "dates": [
     "2026-12-30",
     "2026-12-31",
-    "2027-01-01"
+    "2027-01-01",
+    "2027-01-02",
+    "2027-01-03"
    ],
    "seats": [
     "3D EXECUTIVE ₹325",
@@ -1342,6 +1348,12 @@
    "movie": "Avengers: Doomsday",
    "type": "HDR By Barco",
    "web_name": "avengers-doomsday-hdr-by-barco"
+  },
+  "ET00526401|20261230": {
+   "language": "English",
+   "movie": "Dune: Part Three",
+   "type": "DOLBY CINEMA 2D",
+   "web_name": "dune-part-three-dolby-cinema-2d"
   },
   "ET00526401|20261231": {
    "language": "English",
