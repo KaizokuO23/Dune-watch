@@ -114,7 +114,7 @@ Wed 30 Dec, Thu 31 Dec, Fri 01 Jan, Sat 02 Jan, Sun 03 Jan, Mon 04 Jan, Tue 05 J
 | Dune: Part Three | PVR ICON: Hitech, Madhapur, Hyderabad | 2D | (no label) | CLASSIC ₹149, CLASSIC ₹199, CLASSIC ₹295, RECLINER ₹354 | Wed 30 Dec, Thu 31 Dec |
 | Dune: Part Three | PVR Lakeshore PXL 4K Laser ATMOS DTS-X Y Junction | 2D | (no label) | CLASSIC ROWS ₹149, CLASSIC ROWS ₹199, CLASSIC ROWS ₹295, LOUNGER ROWS ₹354, PRIME ROWS ₹149, PRIME ROWS ₹199, PRIME ROWS ₹295, RECLINER ROWS ₹354 | Wed 30 Dec, Thu 31 Dec, Fri 01 Jan, Sat 02 Jan, Sun 03 Jan |
 | Dune: Part Three | PVR Superplex Inorbit: LUXE, PXL, 4DX: Cyberabad | 2D | LUXE | ROYAL ROWS ₹500, ROYAL ROWS ₹550, ROYAL ROWS ₹600 | Wed 30 Dec, Thu 31 Dec |
-| Dune: Part Three | PVR Superplex Inorbit: LUXE, PXL, 4DX: Cyberabad | 4DX | 4DX | CLASSIC ROWS ₹500, CLASSIC ROWS ₹550, CLASSIC ROWS ₹590 | Wed 30 Dec, Thu 31 Dec |
+| Dune: Part Three | PVR Superplex Inorbit: LUXE, PXL, 4DX: Cyberabad | 4DX | 4DX | CLASSIC ROWS ₹500, CLASSIC ROWS ₹550, CLASSIC ROWS ₹590 | Wed 30 Dec, Thu 31 Dec, Fri 01 Jan, Sat 02 Jan, Sun 03 Jan |
 | Dune: Part Three | PVR: Atrium Gachibowli, Hyderabad | 2D | ATMOS | CLASSIC ₹149, CLASSIC ₹199, CLASSIC ₹295, RECLINER ₹249, RECLINER ₹299, RECLINER ₹354 | Wed 30 Dec, Fri 01 Jan, Sat 02 Jan, Sun 03 Jan |
 | Dune: Part Three | PVR: Irrum Manzil, Hyderabad | 2D | (no label) | CLASSIC ₹149, CLASSIC ₹199, CLASSIC ₹295, RECLINER ₹249, RECLINER ₹299, RECLINER ₹354 | Wed 30 Dec, Thu 31 Dec, Fri 01 Jan, Sat 02 Jan, Sun 03 Jan |
 | Dune: Part Three | PVR: Irrum Manzil, Hyderabad | 4DX | 4DX | 4DX ₹413 | Wed 30 Dec, Thu 31 Dec, Fri 01 Jan, Sat 02 Jan, Sun 03 Jan |
