@@ -1067,7 +1067,10 @@
     "2026-12-31",
     "2027-01-01",
     "2027-01-02",
-    "2027-01-03"
+    "2027-01-03",
+    "2027-01-04",
+    "2027-01-05",
+    "2027-01-06"
    ],
    "seats": [
     "GOLD ₹295"
@@ -1139,6 +1142,24 @@
    "web_name": "dune-part-three"
   },
   "ET00491771|20270103": {
+   "language": "English",
+   "movie": "Dune: Part Three",
+   "type": "2D",
+   "web_name": "dune-part-three"
+  },
+  "ET00491771|20270104": {
+   "language": "English",
+   "movie": "Dune: Part Three",
+   "type": "2D",
+   "web_name": "dune-part-three"
+  },
+  "ET00491771|20270105": {
+   "language": "English",
+   "movie": "Dune: Part Three",
+   "type": "2D",
+   "web_name": "dune-part-three"
+  },
+  "ET00491771|20270106": {
    "language": "English",
    "movie": "Dune: Part Three",
    "type": "2D",
@@ -2039,6 +2060,30 @@
   "ET00491771|PRHN|20270103|260815": {
    "open": true,
    "what": "[Prasads] Dune: Part Three · Prasads Multiplex: Hyderabad · Sun 03 Jan 11:05 PM · 2D · PCX Screen"
+  },
+  "ET00491771|PRHN|20270104|260818": {
+   "open": true,
+   "what": "[Prasads] Dune: Part Three · Prasads Multiplex: Hyderabad · Mon 04 Jan 02:35 PM · 2D · PCX Screen"
+  },
+  "ET00491771|PRHN|20270104|260821": {
+   "open": true,
+   "what": "[Prasads] Dune: Part Three · Prasads Multiplex: Hyderabad · Mon 04 Jan 11:20 PM · 2D · PCX Screen"
+  },
+  "ET00491771|PRHN|20270105|260824": {
+   "open": true,
+   "what": "[Prasads] Dune: Part Three · Prasads Multiplex: Hyderabad · Tue 05 Jan 02:35 PM · 2D · PCX Screen"
+  },
+  "ET00491771|PRHN|20270105|260827": {
+   "open": true,
+   "what": "[Prasads] Dune: Part Three · Prasads Multiplex: Hyderabad · Tue 05 Jan 11:20 PM · 2D · PCX Screen"
+  },
+  "ET00491771|PRHN|20270106|260830": {
+   "open": true,
+   "what": "[Prasads] Dune: Part Three · Prasads Multiplex: Hyderabad · Wed 06 Jan 02:35 PM · 2D · PCX Screen"
+  },
+  "ET00491771|PRHN|20270106|260833": {
+   "open": true,
+   "what": "[Prasads] Dune: Part Three · Prasads Multiplex: Hyderabad · Wed 06 Jan 11:20 PM · 2D · PCX Screen"
   },
   "ET00526287|ALUC|20261219|8052": {
    "open": false,
