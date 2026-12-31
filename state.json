@@ -49,7 +49,9 @@
   },
   "Avengers: Doomsday | AMB Cinemas: Gachibowli | MS INFVSN 2D | BARCO FLAGSHIP  DOLBY ATMOS": {
    "dates": [
-    "2026-12-31"
+    "2026-12-31",
+    "2027-01-01",
+    "2027-01-02"
    ],
    "seats": [
     "GOLD ₹295",
@@ -59,7 +61,9 @@
   },
   "Avengers: Doomsday | AMB Cinemas: Gachibowli | MS INFVSN 2D | HDR BY BARCO": {
    "dates": [
-    "2026-12-31"
+    "2026-12-31",
+    "2027-01-01",
+    "2027-01-02"
    ],
    "seats": [
     "GOLD ₹295",
@@ -2512,6 +2516,30 @@
   "ET00526287|AMBH|20261231|124895": {
    "open": true,
    "what": "[AMB Gachibowli] Avengers: Doomsday · AMB Cinemas: Gachibowli · Thu 31 Dec 10:55 PM · MS INFVSN 2D · BARCO FLAGSHIP  DOLBY ATMOS"
+  },
+  "ET00526287|AMBH|20270101|124841": {
+   "open": true,
+   "what": "[AMB Gachibowli] Avengers: Doomsday · AMB Cinemas: Gachibowli · Fri 01 Jan 04:20 PM · MS INFVSN 2D · HDR BY BARCO"
+  },
+  "ET00526287|AMBH|20270101|124907": {
+   "open": true,
+   "what": "[AMB Gachibowli] Avengers: Doomsday · AMB Cinemas: Gachibowli · Fri 01 Jan 10:10 AM · MS INFVSN 2D · BARCO FLAGSHIP  DOLBY ATMOS"
+  },
+  "ET00526287|AMBH|20270101|124912": {
+   "open": true,
+   "what": "[AMB Gachibowli] Avengers: Doomsday · AMB Cinemas: Gachibowli · Fri 01 Jan 11:00 PM · MS INFVSN 2D · BARCO FLAGSHIP  DOLBY ATMOS"
+  },
+  "ET00526287|AMBH|20270102|124915": {
+   "open": true,
+   "what": "[AMB Gachibowli] Avengers: Doomsday · AMB Cinemas: Gachibowli · Sat 02 Jan 04:20 PM · MS INFVSN 2D · HDR BY BARCO"
+  },
+  "ET00526287|AMBH|20270102|124943": {
+   "open": true,
+   "what": "[AMB Gachibowli] Avengers: Doomsday · AMB Cinemas: Gachibowli · Sat 02 Jan 10:10 AM · MS INFVSN 2D · BARCO FLAGSHIP  DOLBY ATMOS"
+  },
+  "ET00526287|AMBH|20270102|124947": {
+   "open": true,
+   "what": "[AMB Gachibowli] Avengers: Doomsday · AMB Cinemas: Gachibowli · Sat 02 Jan 11:00 PM · MS INFVSN 2D · BARCO FLAGSHIP  DOLBY ATMOS"
   },
   "ET00526289|AMBH|20261219|124248": {
    "open": false,
