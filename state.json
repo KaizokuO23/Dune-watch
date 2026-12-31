@@ -1,5 +1,15 @@
 {
  "menu": {
+  "Avengers: Doomsday | AAA Cinemas: Ameerpet | 2D | LASER DOLBY DIGITAL 7.1": {
+   "dates": [
+    "2027-01-02",
+    "2027-01-03"
+   ],
+   "seats": [
+    "GOLD ₹295",
+    "SEMI RECLINERS ₹350"
+   ]
+  },
   "Avengers: Doomsday | AAA Cinemas: Ameerpet | 2D | LED SCREEN DOLBY ATMOS": {
    "dates": [
     "2026-12-31"
@@ -60,7 +70,8 @@
    "dates": [
     "2026-12-31",
     "2027-01-01",
-    "2027-01-02"
+    "2027-01-02",
+    "2027-01-03"
    ],
    "seats": [
     "GOLD ₹295",
@@ -72,7 +83,8 @@
    "dates": [
     "2026-12-31",
     "2027-01-01",
-    "2027-01-02"
+    "2027-01-02",
+    "2027-01-05"
    ],
    "seats": [
     "GOLD ₹295",
@@ -82,7 +94,9 @@
   },
   "Avengers: Doomsday | ART CINEMAS: Vanasthalipuram | 2D | 4K ": {
    "dates": [
-    "2026-12-31"
+    "2026-12-31",
+    "2027-01-02",
+    "2027-01-03"
    ],
    "seats": [
     "GOLD ₹295",
@@ -682,7 +696,10 @@
   },
   "Avengers: Doomsday | Platinum Movietime Cinema: Gachibowli SLN Terminus | 3D | RECLINER": {
    "dates": [
-    "2026-12-31"
+    "2026-12-31",
+    "2027-01-01",
+    "2027-01-02",
+    "2027-01-03"
    ],
    "seats": [
     "3D RECLINER ₹400"
@@ -712,7 +729,9 @@
   },
   "Avengers: Doomsday | Tivoli Cinemas: Secunderabad | 2D | LASER DOLBY 7.1": {
    "dates": [
-    "2026-12-31"
+    "2026-12-31",
+    "2027-01-02",
+    "2027-01-03"
    ],
    "seats": [
     "GOLD ₹200",
@@ -993,7 +1012,8 @@
    "dates": [
     "2026-12-31",
     "2027-01-01",
-    "2027-01-02"
+    "2027-01-02",
+    "2027-01-03"
    ],
    "seats": [
     "ROYAL ROWS ₹500",
@@ -1230,6 +1250,12 @@
    "web_name": "avengers-doomsday-ms-infinity-vision-2d"
   },
   "ET00526287|20270103": {
+   "language": "English",
+   "movie": "Avengers: Doomsday",
+   "type": "MS INFVSN 2D",
+   "web_name": "avengers-doomsday-ms-infinity-vision-2d"
+  },
+  "ET00526287|20270105": {
    "language": "English",
    "movie": "Avengers: Doomsday",
    "type": "MS INFVSN 2D",
@@ -2573,7 +2599,15 @@
   },
   "ET00526287|AMBH|20270102|124947": {
    "open": true,
-   "what": "[AMB Gachibowli] Avengers: Doomsday · AMB Cinemas: Gachibowli · Sat 02 Jan 11:00 PM · MS INFVSN 2D · BARCO FLAGSHIP  DOLBY ATMOS"
+   "what": "[AMB Gachibowli] Avengers: Doomsday · AMB Cinemas: Gachibowli · Sat 02 Jan 10:55 PM · MS INFVSN 2D · BARCO FLAGSHIP  DOLBY ATMOS"
+  },
+  "ET00526287|AMBH|20270103|124994": {
+   "open": true,
+   "what": "[AMB Gachibowli] Avengers: Doomsday · AMB Cinemas: Gachibowli · Sun 03 Jan 10:10 AM · MS INFVSN 2D · BARCO FLAGSHIP  DOLBY ATMOS"
+  },
+  "ET00526287|AMBH|20270105|124479": {
+   "open": true,
+   "what": "[AMB Gachibowli] Avengers: Doomsday · AMB Cinemas: Gachibowli · Tue 05 Jan 09:45 AM · MS INFVSN 2D · HDR BY BARCO"
   },
   "ET00526289|AMBH|20261219|124248": {
    "open": false,
