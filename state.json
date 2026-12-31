@@ -474,7 +474,8 @@
    "dates": [
     "2026-12-31",
     "2027-01-01",
-    "2027-01-02"
+    "2027-01-02",
+    "2027-01-03"
    ],
    "seats": [
     "CLASSIC ₹330",
@@ -729,7 +730,8 @@
   },
   "Avengers: Doomsday | Tivoli Cinemas: Secunderabad | 3D | LASER DOLBY 7.1": {
    "dates": [
-    "2026-12-31"
+    "2026-12-31",
+    "2027-01-01"
    ],
    "seats": [
     "3D GOLD ₹230",
@@ -737,7 +739,10 @@
     "3D LOUNGERS ₹230",
     "3D LOUNGERS ₹325",
     "3D RECLINER ₹350",
-    "3D RECLINER ₹380"
+    "3D RECLINER ₹380",
+    "GOLD ₹200",
+    "LOUNGERS ₹200",
+    "RECLINER ₹300"
    ]
   },
   "Avengers: Doomsday | UK Cineplex: Nacharam, Hyderabad | 3D | (no label)": {
