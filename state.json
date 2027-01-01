@@ -2,7 +2,6 @@
  "menu": {
   "Avengers: Doomsday | AAA Cinemas: Ameerpet | 2D | LASER DOLBY DIGITAL 7.1": {
    "dates": [
-    "2027-01-01",
     "2027-01-02",
     "2027-01-03"
    ],
@@ -13,7 +12,6 @@
   },
   "Avengers: Doomsday | ALLU Cinemas: Kokapet | DOLBY CINEMA 3D | DOLBY CINEMA": {
    "dates": [
-    "2027-01-01",
     "2027-01-02",
     "2027-01-03"
    ],
@@ -30,7 +28,6 @@
   },
   "Avengers: Doomsday | ALLU Cinemas: Kokapet | MS INFVSN 3D | LASER 4K ATMOS": {
    "dates": [
-    "2027-01-01",
     "2027-01-02",
     "2027-01-03"
    ],
@@ -41,7 +38,6 @@
   },
   "Avengers: Doomsday | AMB Cinemas: Gachibowli | 2D | VIP SCREEN": {
    "dates": [
-    "2027-01-01",
     "2027-01-02"
    ],
    "seats": [
@@ -50,7 +46,6 @@
   },
   "Avengers: Doomsday | AMB Cinemas: Gachibowli | MS INFVSN 2D | BARCO FLAGSHIP  DOLBY ATMOS": {
    "dates": [
-    "2027-01-01",
     "2027-01-02",
     "2027-01-03"
    ],
@@ -62,7 +57,6 @@
   },
   "Avengers: Doomsday | AMB Cinemas: Gachibowli | MS INFVSN 2D | HDR BY BARCO": {
    "dates": [
-    "2027-01-01",
     "2027-01-02",
     "2027-01-03",
     "2027-01-05"
@@ -75,7 +69,6 @@
   },
   "Avengers: Doomsday | ART CINEMAS: Vanasthalipuram | 2D | 4K ": {
    "dates": [
-    "2027-01-01",
     "2027-01-02",
     "2027-01-03"
    ],
@@ -86,7 +79,6 @@
   },
   "Avengers: Doomsday | Aparna Cinemas: Nallagandla | 2D | 4K DOLBY 7.1": {
    "dates": [
-    "2027-01-01",
     "2027-01-02",
     "2027-01-03"
    ],
@@ -97,7 +89,6 @@
   },
   "Avengers: Doomsday | Aparna Cinemas: Nallagandla | 2D | VIP SCREEN": {
    "dates": [
-    "2027-01-01",
     "2027-01-02",
     "2027-01-03"
    ],
@@ -107,7 +98,6 @@
   },
   "Avengers: Doomsday | Aparna Cinemas: Shamshabad | 2D | Infinity Vision Dolby Atmos": {
    "dates": [
-    "2027-01-01",
     "2027-01-02",
     "2027-01-03"
    ],
@@ -119,7 +109,6 @@
   },
   "Avengers: Doomsday | Aparna Cinemas: Shamshabad | 2D | VIP SCREEN": {
    "dates": [
-    "2027-01-01",
     "2027-01-02",
     "2027-01-03"
    ],
@@ -129,7 +118,6 @@
   },
   "Avengers: Doomsday | Cinepolis: CCPL Mall Malkajgiri, Hyderabad | 3D | (no label)": {
    "dates": [
-    "2027-01-01",
     "2027-01-02",
     "2027-01-03"
    ],
@@ -140,7 +128,6 @@
   },
   "Avengers: Doomsday | Cinepolis: DSL Virtue Mall Uppal, Hyderabad | 3D | (no label)": {
    "dates": [
-    "2027-01-01",
     "2027-01-02",
     "2027-01-03"
    ],
@@ -152,7 +139,6 @@
   },
   "Avengers: Doomsday | Cinepolis: DSL Virtue Mall Uppal, Hyderabad | MS INFVSN 3D | (no label)": {
    "dates": [
-    "2027-01-01",
     "2027-01-02",
     "2027-01-03"
    ],
@@ -164,7 +150,6 @@
   },
   "Avengers: Doomsday | Cinepolis: Lulu Mall, Hyderabad | MS INFVSN 3D | 2K LASER DOLBY 7.1": {
    "dates": [
-    "2027-01-01",
     "2027-01-02",
     "2027-01-03"
    ],
@@ -175,7 +160,6 @@
   },
   "Avengers: Doomsday | Cinepolis: TNR North City, Suchitra, Hyderabad | MS INFVSN 3D | 2K LASER DOLBY 7.1": {
    "dates": [
-    "2027-01-01",
     "2027-01-02",
     "2027-01-03"
    ],
@@ -186,7 +170,6 @@
   },
   "Avengers: Doomsday | INOX GVK One, Banjara Hills: Hyderabad | 3D | (no label)": {
    "dates": [
-    "2027-01-01",
     "2027-01-02",
     "2027-01-03"
    ],
@@ -199,7 +182,6 @@
   },
   "Avengers: Doomsday | INOX: Ashoka One, 4K LASER Dolby ATMOS: Kukatpally | MS INFVSN 3D | (no label)": {
    "dates": [
-    "2027-01-01",
     "2027-01-02",
     "2027-01-03"
    ],
@@ -210,7 +192,6 @@
   },
   "Avengers: Doomsday | INOX: GSM Mall, Hyderabad | 3D | (no label)": {
    "dates": [
-    "2027-01-01",
     "2027-01-02",
     "2027-01-03"
    ],
@@ -223,7 +204,6 @@
   },
   "Avengers: Doomsday | INOX: Odeon 4K, LASER, ATMOS, DTS-X: RTC X Roads | 3D | (no label)": {
    "dates": [
-    "2027-01-01",
     "2027-01-02",
     "2027-01-03"
    ],
@@ -238,7 +218,6 @@
   },
   "Avengers: Doomsday | INOX: Prism Mall, Hyderabad | 3D | (no label)": {
    "dates": [
-    "2027-01-01",
     "2027-01-02",
     "2027-01-03"
    ],
@@ -251,7 +230,6 @@
   },
   "Avengers: Doomsday | INOX: SMR Vinay Metro Mall, Dolby ATMOS: Miyapur | 2D | (no label)": {
    "dates": [
-    "2027-01-01",
     "2027-01-02",
     "2027-01-03"
    ],
@@ -264,7 +242,6 @@
   },
   "Avengers: Doomsday | INOX: Sattva Necklace Mall, Kavadiguda | MS INFVSN 3D | (no label)": {
    "dates": [
-    "2027-01-01",
     "2027-01-02",
     "2027-01-03"
    ],
@@ -275,7 +252,6 @@
   },
   "Avengers: Doomsday | Miraj Cinemas: A2A Central Mall, Balanagar | MS INFVSN 3D | (no label)": {
    "dates": [
-    "2027-01-01",
     "2027-01-02",
     "2027-01-03"
    ],
@@ -288,7 +264,6 @@
   },
   "Avengers: Doomsday | Miraj Cinemas: Anand Mall and Movies, Narsingi | 3D | (no label)": {
    "dates": [
-    "2027-01-01",
     "2027-01-02",
     "2027-01-03"
    ],
@@ -301,7 +276,6 @@
   },
   "Avengers: Doomsday | Miraj Cinemas: Geeta, Chandanagar | MS INFVSN 3D | (no label)": {
    "dates": [
-    "2027-01-01",
     "2027-01-02",
     "2027-01-03"
    ],
@@ -312,7 +286,6 @@
   },
   "Avengers: Doomsday | Miraj Cinemas: Shalini Shivani, Kothapet | MS INFVSN 3D | (no label)": {
    "dates": [
-    "2027-01-01",
     "2027-01-02",
     "2027-01-03"
    ],
@@ -325,7 +298,6 @@
   },
   "Avengers: Doomsday | MovieMax: AMR, ECIL Secunderabad | MS INFVSN 3D | LASER & 7.1": {
    "dates": [
-    "2027-01-01",
     "2027-01-02",
     "2027-01-03",
     "2027-01-04"
@@ -338,7 +310,6 @@
   },
   "Avengers: Doomsday | PVR ICON: Hitech, Madhapur, Hyderabad | 3D | ATMOS": {
    "dates": [
-    "2027-01-01",
     "2027-01-02",
     "2027-01-03"
    ],
@@ -351,7 +322,6 @@
   },
   "Avengers: Doomsday | PVR Lakeshore PXL 4K Laser ATMOS DTS-X Y Junction | 3D | (no label)": {
    "dates": [
-    "2027-01-01",
     "2027-01-02",
     "2027-01-03"
    ],
@@ -364,7 +334,6 @@
   },
   "Avengers: Doomsday | PVR Lakeshore PXL 4K Laser ATMOS DTS-X Y Junction | MS INFVSN 3D | PXL": {
    "dates": [
-    "2027-01-01",
     "2027-01-02",
     "2027-01-03"
    ],
@@ -377,7 +346,6 @@
   },
   "Avengers: Doomsday | PVR Superplex Inorbit: LUXE, PXL, 4DX: Cyberabad | 3D | LUXE": {
    "dates": [
-    "2027-01-01",
     "2027-01-02",
     "2027-01-03"
    ],
@@ -388,7 +356,6 @@
   },
   "Avengers: Doomsday | PVR Superplex Inorbit: LUXE, PXL, 4DX: Cyberabad | MS INFVSN 3D | PXL": {
    "dates": [
-    "2027-01-01",
     "2027-01-02",
     "2027-01-03"
    ],
@@ -400,7 +367,6 @@
   },
   "Avengers: Doomsday | PVR Superplex Inorbit: LUXE, PXL, 4DX: Cyberabad | MS INFVSN 4DX 3D | 4DX": {
    "dates": [
-    "2027-01-01",
     "2027-01-02",
     "2027-01-03"
    ],
@@ -410,7 +376,6 @@
   },
   "Avengers: Doomsday | PVR: Atrium Gachibowli, Hyderabad | MS INFVSN 3D | ATMOS": {
    "dates": [
-    "2027-01-01",
     "2027-01-02",
     "2027-01-03"
    ],
@@ -421,7 +386,6 @@
   },
   "Avengers: Doomsday | PVR: Central Mall, Panjagutta | MS INFVSN 2D | (no label)": {
    "dates": [
-    "2027-01-01",
     "2027-01-02",
     "2027-01-03"
    ],
@@ -431,7 +395,6 @@
   },
   "Avengers: Doomsday | PVR: HSR ARC Hyderabad | 3D | (no label)": {
    "dates": [
-    "2027-01-01",
     "2027-01-02",
     "2027-01-03"
    ],
@@ -445,7 +408,6 @@
   },
   "Avengers: Doomsday | PVR: Irrum Manzil, Hyderabad | 3D | (no label)": {
    "dates": [
-    "2027-01-01",
     "2027-01-02",
     "2027-01-03"
    ],
@@ -458,7 +420,6 @@
   },
   "Avengers: Doomsday | PVR: Irrum Manzil, Hyderabad | MS INFVSN 4DX 3D | 4DX": {
    "dates": [
-    "2027-01-01",
     "2027-01-02",
     "2027-01-03"
    ],
@@ -468,7 +429,6 @@
   },
   "Avengers: Doomsday | PVR: Musarambagh, Hyderabad | 3D | (no label)": {
    "dates": [
-    "2027-01-01",
     "2027-01-02",
     "2027-01-03"
    ],
@@ -480,7 +440,6 @@
   },
   "Avengers: Doomsday | PVR: Next Galleria Mall, Panjagutta | MS INFVSN 3D | ATMOS": {
    "dates": [
-    "2027-01-01",
     "2027-01-02",
     "2027-01-03"
    ],
@@ -491,7 +450,6 @@
   },
   "Avengers: Doomsday | PVR: Nexus Mall Kukatpally, Hyderabad | 3D | (no label)": {
    "dates": [
-    "2027-01-01",
     "2027-01-02",
     "2027-01-03"
    ],
@@ -504,7 +462,6 @@
   },
   "Avengers: Doomsday | PVR: Nexus Mall Kukatpally, Hyderabad | MS INFVSN 4DX 3D | 4DX": {
    "dates": [
-    "2027-01-01",
     "2027-01-02",
     "2027-01-03"
    ],
@@ -514,7 +471,6 @@
   },
   "Avengers: Doomsday | PVR: Preston, Gachibowli Hyderabad | 3D | ATMOS": {
    "dates": [
-    "2027-01-01",
     "2027-01-02",
     "2027-01-03"
    ],
@@ -525,7 +481,6 @@
   },
   "Avengers: Doomsday | Platinum Movietime Cinema: Gachibowli SLN Terminus | 3D | RECLINER": {
    "dates": [
-    "2027-01-01",
     "2027-01-02",
     "2027-01-03"
    ],
@@ -535,7 +490,8 @@
   },
   "Avengers: Doomsday | Prasads Multiplex: Hyderabad | HDR By Barco | PCX HDR by BARCO": {
    "dates": [
-    "2027-01-04"
+    "2027-01-04",
+    "2027-01-06"
    ],
    "seats": [
     "EXECUTIVE ₹295"
@@ -543,7 +499,6 @@
   },
   "Avengers: Doomsday | Prasads Multiplex: Hyderabad | MS INFVSN 3D | PCX Screen": {
    "dates": [
-    "2027-01-01",
     "2027-01-02",
     "2027-01-03",
     "2027-01-04",
@@ -556,7 +511,6 @@
   },
   "Avengers: Doomsday | Tivoli Cinemas: Secunderabad | 2D | LASER DOLBY 7.1": {
    "dates": [
-    "2027-01-01",
     "2027-01-02",
     "2027-01-03"
    ],
@@ -566,25 +520,8 @@
     "RECLINER ₹300"
    ]
   },
-  "Avengers: Doomsday | Tivoli Cinemas: Secunderabad | 3D | LASER DOLBY 7.1": {
-   "dates": [
-    "2027-01-01"
-   ],
-   "seats": [
-    "3D GOLD ₹230",
-    "3D GOLD ₹325",
-    "3D LOUNGERS ₹230",
-    "3D LOUNGERS ₹325",
-    "3D RECLINER ₹350",
-    "3D RECLINER ₹380",
-    "GOLD ₹200",
-    "LOUNGERS ₹200",
-    "RECLINER ₹300"
-   ]
-  },
   "Dune: Part Three | ALLU Cinemas: Kokapet | DOLBY CINEMA 2D | DOLBY CINEMA": {
    "dates": [
-    "2027-01-01",
     "2027-01-02",
     "2027-01-03"
    ],
@@ -597,7 +534,6 @@
   },
   "Dune: Part Three | AMB Cinemas: Gachibowli | 2D | BARCO FLAGSHIP  DOLBY ATMOS": {
    "dates": [
-    "2027-01-01",
     "2027-01-02",
     "2027-01-03"
    ],
@@ -609,7 +545,6 @@
   },
   "Dune: Part Three | ART CINEMAS: Vanasthalipuram | 2D | 4K ": {
    "dates": [
-    "2027-01-01",
     "2027-01-02",
     "2027-01-03"
    ],
@@ -622,7 +557,6 @@
   },
   "Dune: Part Three | Aparna Cinemas: Nallagandla | 2D | VIP SCREEN": {
    "dates": [
-    "2027-01-01",
     "2027-01-02",
     "2027-01-03"
    ],
@@ -632,7 +566,6 @@
   },
   "Dune: Part Three | Cinepolis: DSL Virtue Mall Uppal, Hyderabad | 2D | (no label)": {
    "dates": [
-    "2027-01-01",
     "2027-01-02",
     "2027-01-03"
    ],
@@ -644,7 +577,6 @@
   },
   "Dune: Part Three | Cinepolis: TNR North City, Suchitra, Hyderabad | 2D | 2K LASER DOLBY 7.1": {
    "dates": [
-    "2027-01-01",
     "2027-01-02",
     "2027-01-03"
    ],
@@ -657,7 +589,6 @@
   },
   "Dune: Part Three | INOX: GSM Mall, Hyderabad | 2D | (no label)": {
    "dates": [
-    "2027-01-01",
     "2027-01-02",
     "2027-01-03"
    ],
@@ -672,7 +603,6 @@
   },
   "Dune: Part Three | INOX: Odeon 4K, LASER, ATMOS, DTS-X: RTC X Roads | 2D | ATMOS": {
    "dates": [
-    "2027-01-01",
     "2027-01-02",
     "2027-01-03"
    ],
@@ -684,7 +614,6 @@
   },
   "Dune: Part Three | INOX: Sattva Necklace Mall, Kavadiguda | 2D | Atmos": {
    "dates": [
-    "2027-01-01",
     "2027-01-02",
     "2027-01-03"
    ],
@@ -697,7 +626,6 @@
   },
   "Dune: Part Three | PVR ICON: Hitech, Madhapur, Hyderabad | 2D | (no label)": {
    "dates": [
-    "2027-01-01",
     "2027-01-02",
     "2027-01-03"
    ],
@@ -711,7 +639,6 @@
   },
   "Dune: Part Three | PVR Lakeshore PXL 4K Laser ATMOS DTS-X Y Junction | 2D | (no label)": {
    "dates": [
-    "2027-01-01",
     "2027-01-02",
     "2027-01-03"
    ],
@@ -728,7 +655,6 @@
   },
   "Dune: Part Three | PVR Superplex Inorbit: LUXE, PXL, 4DX: Cyberabad | 2D | LUXE": {
    "dates": [
-    "2027-01-01",
     "2027-01-02",
     "2027-01-03"
    ],
@@ -740,7 +666,6 @@
   },
   "Dune: Part Three | PVR Superplex Inorbit: LUXE, PXL, 4DX: Cyberabad | 4DX | 4DX": {
    "dates": [
-    "2027-01-01",
     "2027-01-02",
     "2027-01-03"
    ],
@@ -752,7 +677,6 @@
   },
   "Dune: Part Three | PVR: Atrium Gachibowli, Hyderabad | 2D | ATMOS": {
    "dates": [
-    "2027-01-01",
     "2027-01-02",
     "2027-01-03"
    ],
@@ -767,7 +691,6 @@
   },
   "Dune: Part Three | PVR: Irrum Manzil, Hyderabad | 2D | (no label)": {
    "dates": [
-    "2027-01-01",
     "2027-01-02",
     "2027-01-03"
    ],
@@ -782,7 +705,6 @@
   },
   "Dune: Part Three | PVR: Irrum Manzil, Hyderabad | 4DX | 4DX": {
    "dates": [
-    "2027-01-01",
     "2027-01-02",
     "2027-01-03"
    ],
@@ -792,7 +714,6 @@
   },
   "Dune: Part Three | PVR: Musarambagh, Hyderabad | 2D | (no label)": {
    "dates": [
-    "2027-01-01",
     "2027-01-02",
     "2027-01-03"
    ],
@@ -805,7 +726,6 @@
   },
   "Dune: Part Three | PVR: Next Galleria Mall, Panjagutta | 2D | (no label)": {
    "dates": [
-    "2027-01-01",
     "2027-01-02",
     "2027-01-03"
    ],
@@ -818,7 +738,6 @@
   },
   "Dune: Part Three | PVR: Nexus Mall Kukatpally, Hyderabad | 2D | (no label)": {
    "dates": [
-    "2027-01-01",
     "2027-01-02",
     "2027-01-03"
    ],
@@ -833,7 +752,6 @@
   },
   "Dune: Part Three | PVR: Nexus Mall Kukatpally, Hyderabad | 4DX | 4DX": {
    "dates": [
-    "2027-01-01",
     "2027-01-02",
     "2027-01-03"
    ],
@@ -845,7 +763,6 @@
   },
   "Dune: Part Three | Prasads Multiplex: Hyderabad | 2D | PCX Screen": {
    "dates": [
-    "2027-01-01",
     "2027-01-02",
     "2027-01-03",
     "2027-01-04",
@@ -858,7 +775,8 @@
   },
   "Dune: Part Three | Prasads Multiplex: Hyderabad | HDR By Barco | PCX HDR by BARCO": {
    "dates": [
-    "2027-01-04"
+    "2027-01-04",
+    "2027-01-05"
    ],
    "seats": [
     "EXECUTIVE ₹295"
@@ -866,12 +784,6 @@
   }
  },
  "questions": {
-  "ET00439706|20270101": {
-   "language": "English",
-   "movie": "Avengers: Doomsday",
-   "type": "2D",
-   "web_name": "avengers-doomsday"
-  },
   "ET00439706|20270102": {
    "language": "English",
    "movie": "Avengers: Doomsday",
@@ -883,12 +795,6 @@
    "movie": "Avengers: Doomsday",
    "type": "2D",
    "web_name": "avengers-doomsday"
-  },
-  "ET00491771|20270101": {
-   "language": "English",
-   "movie": "Dune: Part Three",
-   "type": "2D",
-   "web_name": "dune-part-three"
   },
   "ET00491771|20270102": {
    "language": "English",
@@ -920,12 +826,6 @@
    "type": "2D",
    "web_name": "dune-part-three"
   },
-  "ET00526287|20270101": {
-   "language": "English",
-   "movie": "Avengers: Doomsday",
-   "type": "MS INFVSN 2D",
-   "web_name": "avengers-doomsday-ms-infinity-vision-2d"
-  },
   "ET00526287|20270102": {
    "language": "English",
    "movie": "Avengers: Doomsday",
@@ -944,12 +844,6 @@
    "type": "MS INFVSN 2D",
    "web_name": "avengers-doomsday-ms-infinity-vision-2d"
   },
-  "ET00526289|20270101": {
-   "language": "English",
-   "movie": "Avengers: Doomsday",
-   "type": "3D",
-   "web_name": "avengers-doomsday-3d"
-  },
   "ET00526289|20270102": {
    "language": "English",
    "movie": "Avengers: Doomsday",
@@ -961,12 +855,6 @@
    "movie": "Avengers: Doomsday",
    "type": "3D",
    "web_name": "avengers-doomsday-3d"
-  },
-  "ET00526306|20270101": {
-   "language": "English",
-   "movie": "Avengers: Doomsday",
-   "type": "MS INFVSN 3D",
-   "web_name": "avengers-doomsday-ms-infinity-vsn-3d"
   },
   "ET00526306|20270102": {
    "language": "English",
@@ -998,12 +886,6 @@
    "type": "MS INFVSN 3D",
    "web_name": "avengers-doomsday-ms-infinity-vsn-3d"
   },
-  "ET00526320|20270101": {
-   "language": "English",
-   "movie": "Avengers: Doomsday",
-   "type": "MS INFVSN 4DX 3D",
-   "web_name": "avengers-doomsday-ms-infinity-vision4dx-3d"
-  },
   "ET00526320|20270102": {
    "language": "English",
    "movie": "Avengers: Doomsday",
@@ -1015,12 +897,6 @@
    "movie": "Avengers: Doomsday",
    "type": "MS INFVSN 4DX 3D",
    "web_name": "avengers-doomsday-ms-infinity-vision4dx-3d"
-  },
-  "ET00526336|20270101": {
-   "language": "English",
-   "movie": "Avengers: Doomsday",
-   "type": "DOLBY CINEMA 3D",
-   "web_name": "avengers-doomsday-dolby-cinema-3d"
   },
   "ET00526336|20270102": {
    "language": "English",
@@ -1034,7 +910,7 @@
    "type": "DOLBY CINEMA 3D",
    "web_name": "avengers-doomsday-dolby-cinema-3d"
   },
-  "ET00526390|20270101": {
+  "ET00526390|20270102": {
    "language": "English",
    "movie": "Dune: Part Three",
    "type": "HDR By Barco",
@@ -1046,11 +922,17 @@
    "type": "HDR By Barco",
    "web_name": "dune-part-three-hdr-by-barco"
   },
-  "ET00526391|20270101": {
+  "ET00526390|20270105": {
    "language": "English",
    "movie": "Dune: Part Three",
-   "type": "4DX",
-   "web_name": "dune-part-three-4dx"
+   "type": "HDR By Barco",
+   "web_name": "dune-part-three-hdr-by-barco"
+  },
+  "ET00526390|20270106": {
+   "language": "English",
+   "movie": "Dune: Part Three",
+   "type": "HDR By Barco",
+   "web_name": "dune-part-three-hdr-by-barco"
   },
   "ET00526391|20270102": {
    "language": "English",
@@ -1064,7 +946,7 @@
    "type": "4DX",
    "web_name": "dune-part-three-4dx"
   },
-  "ET00526396|20270101": {
+  "ET00526396|20270102": {
    "language": "English",
    "movie": "Avengers: Doomsday",
    "type": "HDR By Barco",
@@ -1076,11 +958,17 @@
    "type": "HDR By Barco",
    "web_name": "avengers-doomsday-hdr-by-barco"
   },
-  "ET00526401|20270101": {
+  "ET00526396|20270105": {
    "language": "English",
-   "movie": "Dune: Part Three",
-   "type": "DOLBY CINEMA 2D",
-   "web_name": "dune-part-three-dolby-cinema-2d"
+   "movie": "Avengers: Doomsday",
+   "type": "HDR By Barco",
+   "web_name": "avengers-doomsday-hdr-by-barco"
+  },
+  "ET00526396|20270106": {
+   "language": "English",
+   "movie": "Avengers: Doomsday",
+   "type": "HDR By Barco",
+   "web_name": "avengers-doomsday-hdr-by-barco"
   },
   "ET00526401|20270102": {
    "language": "English",
@@ -3230,7 +3118,11 @@
   },
   "ET00526390|PRHN|20270104|260948": {
    "open": true,
-   "what": "[Prasads] Dune: Part Three · Prasads Multiplex: Hyderabad · Mon 04 Jan 07:45 PM · HDR By Barco · PCX HDR by BARCO"
+   "what": "[Prasads] Dune: Part Three · Prasads Multiplex: Hyderabad · Mon 04 Jan 07:50 PM · HDR By Barco · PCX HDR by BARCO"
+  },
+  "ET00526390|PRHN|20270105|260979": {
+   "open": true,
+   "what": "[Prasads] Dune: Part Three · Prasads Multiplex: Hyderabad · Tue 05 Jan 07:50 PM · HDR By Barco · PCX HDR by BARCO"
   },
   "ET00526396|PRHN|20261219|259413": {
    "open": false,
@@ -3342,11 +3234,19 @@
   },
   "ET00526396|PRHN|20270104|260945": {
    "open": true,
-   "what": "[Prasads] Avengers: Doomsday · Prasads Multiplex: Hyderabad · Mon 04 Jan 02:30 PM · HDR By Barco · PCX HDR by BARCO"
+   "what": "[Prasads] Avengers: Doomsday · Prasads Multiplex: Hyderabad · Mon 04 Jan 02:35 PM · HDR By Barco · PCX HDR by BARCO"
   },
   "ET00526396|PRHN|20270104|260946": {
    "open": true,
-   "what": "[Prasads] Avengers: Doomsday · Prasads Multiplex: Hyderabad · Mon 04 Jan 10:45 PM · HDR By Barco · PCX HDR by BARCO"
+   "what": "[Prasads] Avengers: Doomsday · Prasads Multiplex: Hyderabad · Mon 04 Jan 10:50 PM · HDR By Barco · PCX HDR by BARCO"
+  },
+  "ET00526396|PRHN|20270106|260997": {
+   "open": true,
+   "what": "[Prasads] Avengers: Doomsday · Prasads Multiplex: Hyderabad · Wed 06 Jan 02:35 PM · HDR By Barco · PCX HDR by BARCO"
+  },
+  "ET00526396|PRHN|20270106|261000": {
+   "open": true,
+   "what": "[Prasads] Avengers: Doomsday · Prasads Multiplex: Hyderabad · Wed 06 Jan 10:50 PM · HDR By Barco · PCX HDR by BARCO"
   },
   "ET00526401|ALUC|20261219|8025": {
    "open": true,
