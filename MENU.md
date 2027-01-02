@@ -24,9 +24,10 @@ Sat 02 Jan, Sun 03 Jan, Mon 04 Jan, Tue 05 Jan, Wed 06 Jan
 | Avengers: Doomsday | AAA Cinemas: Ameerpet | 2D | LASER DOLBY DIGITAL 7.1 | GOLD ₹295, SEMI RECLINERS ₹350 | Sat 02 Jan, Sun 03 Jan |
 | Avengers: Doomsday | ALLU Cinemas: Kokapet | DOLBY CINEMA 3D | DOLBY CINEMA | 3D DIRECTOR CHOICE ₹450, 3D GOLD ₹395, 3D GOLD. ₹395, 3D PLATINUM ₹450, DIRECTOR CHOICE ₹450, GOLD ₹395, GOLD. ₹395, PLATINUM ₹450 | Sat 02 Jan, Sun 03 Jan |
 | Avengers: Doomsday | ALLU Cinemas: Kokapet | MS INFVSN 3D | LASER 4K ATMOS | 3D GOLD ₹335, 3D PLATINUM ₹390 | Sat 02 Jan, Sun 03 Jan |
-| Avengers: Doomsday | AMB Cinemas: Gachibowli | 2D | VIP SCREEN | PLATINUM ₹350 | Sat 02 Jan, Sun 03 Jan |
-| Avengers: Doomsday | AMB Cinemas: Gachibowli | MS INFVSN 2D | BARCO FLAGSHIP  DOLBY ATMOS | GOLD ₹295, LOUNGERS ₹295, PLATINUM ₹350 | Sat 02 Jan, Sun 03 Jan |
+| Avengers: Doomsday | AMB Cinemas: Gachibowli | 2D | VIP SCREEN | PLATINUM ₹350 | Sat 02 Jan, Sun 03 Jan, Mon 04 Jan |
+| Avengers: Doomsday | AMB Cinemas: Gachibowli | MS INFVSN 2D | BARCO FLAGSHIP  DOLBY ATMOS | GOLD ₹295, LOUNGERS ₹295, PLATINUM ₹350 | Sat 02 Jan, Sun 03 Jan, Mon 04 Jan |
 | Avengers: Doomsday | AMB Cinemas: Gachibowli | MS INFVSN 2D | HDR BY BARCO | GOLD ₹295, LOUNGERS ₹295, PLATINUM ₹350 | Sat 02 Jan, Sun 03 Jan, Tue 05 Jan |
+| Avengers: Doomsday | AMB Cinemas: Gachibowli | MS INFVSN 2D | M B LUXE | SEMI RECLINER ₹350 | Mon 04 Jan |
 | Avengers: Doomsday | ART CINEMAS: Vanasthalipuram | 2D | 4K  | GOLD ₹295, RECLINERS ₹350 | Sat 02 Jan, Sun 03 Jan |
 | Avengers: Doomsday | Aparna Cinemas: Nallagandla | 2D | 4K DOLBY 7.1 | EXECUTIVE ₹295, GOLD ₹350 | Sat 02 Jan, Sun 03 Jan |
 | Avengers: Doomsday | Aparna Cinemas: Nallagandla | 2D | VIP SCREEN | GOLD ₹350 | Sat 02 Jan, Sun 03 Jan |
@@ -36,7 +37,7 @@ Sat 02 Jan, Sun 03 Jan, Mon 04 Jan, Tue 05 Jan, Wed 06 Jan
 | Avengers: Doomsday | Cinepolis: DSL Virtue Mall Uppal, Hyderabad | 3D | (no label) | EXECUTIVE ₹345, NORMAL ₹345, VIP ₹400 | Sat 02 Jan, Sun 03 Jan |
 | Avengers: Doomsday | Cinepolis: DSL Virtue Mall Uppal, Hyderabad | MS INFVSN 3D | (no label) | EXECUTIVE ₹345, NORMAL ₹345, VIP ₹400 | Sat 02 Jan, Sun 03 Jan |
 | Avengers: Doomsday | Cinepolis: Lulu Mall, Hyderabad | MS INFVSN 3D | 2K LASER DOLBY 7.1 | NORMAL ₹345, VIP ₹400 | Sat 02 Jan, Sun 03 Jan |
-| Avengers: Doomsday | Cinepolis: TNR North City, Suchitra, Hyderabad | MS INFVSN 3D | 2K LASER DOLBY 7.1 | EXECUTIVE ₹345, VIP ₹400 | Sat 02 Jan, Sun 03 Jan, Tue 05 Jan, Wed 06 Jan |
+| Avengers: Doomsday | Cinepolis: TNR North City, Suchitra, Hyderabad | MS INFVSN 3D | 2K LASER DOLBY 7.1 | EXECUTIVE ₹345, VIP ₹400 | Sat 02 Jan, Sun 03 Jan, Mon 04 Jan, Tue 05 Jan, Wed 06 Jan |
 | Avengers: Doomsday | INOX GVK One, Banjara Hills: Hyderabad | 3D | (no label) | Executive ₹330, Executive ₹345, Royal ₹385, Royal ₹404 | Sat 02 Jan, Sun 03 Jan |
 | Avengers: Doomsday | INOX: Ashoka One, 4K LASER Dolby ATMOS: Kukatpally | MS INFVSN 3D | (no label) | EXECUTIVE ₹345, ROYALE ₹404 | Sat 02 Jan, Sun 03 Jan |
 | Avengers: Doomsday | INOX: GSM Mall, Hyderabad | 3D | (no label) | EXECUTIVE ₹330, EXECUTIVE ₹345, ROYAL ₹385, ROYAL ₹404 | Sat 02 Jan, Sun 03 Jan |
@@ -70,11 +71,11 @@ Sat 02 Jan, Sun 03 Jan, Mon 04 Jan, Tue 05 Jan, Wed 06 Jan
 | Avengers: Doomsday | Prasads Multiplex: Hyderabad | MS INFVSN 3D | PCX Screen | GOLD + 3D GlassL ₹400 | Sat 02 Jan, Sun 03 Jan, Mon 04 Jan, Tue 05 Jan, Wed 06 Jan |
 | Avengers: Doomsday | Tivoli Cinemas: Secunderabad | 2D | LASER DOLBY 7.1 | GOLD ₹200, LOUNGERS ₹200, RECLINER ₹300 | Sat 02 Jan, Sun 03 Jan |
 | Dune: Part Three | ALLU Cinemas: Kokapet | DOLBY CINEMA 2D | DOLBY CINEMA | DIRECTOR CHOICE ₹350, GOLD ₹295, GOLD. ₹295, PLATINUM ₹350 | Sat 02 Jan, Sun 03 Jan |
-| Dune: Part Three | AMB Cinemas: Gachibowli | 2D | BARCO FLAGSHIP  DOLBY ATMOS | GOLD ₹295, LOUNGERS ₹295, PLATINUM ₹350 | Sat 02 Jan, Sun 03 Jan |
+| Dune: Part Three | AMB Cinemas: Gachibowli | 2D | BARCO FLAGSHIP  DOLBY ATMOS | GOLD ₹295, LOUNGERS ₹295, PLATINUM ₹350 | Sat 02 Jan, Sun 03 Jan, Mon 04 Jan |
 | Dune: Part Three | ART CINEMAS: Vanasthalipuram | 2D | 4K  | GOLD ₹200, GOLD ₹295, RECLINERS ₹250, RECLINERS ₹350 | Sat 02 Jan, Sun 03 Jan |
 | Dune: Part Three | Aparna Cinemas: Nallagandla | 2D | VIP SCREEN | GOLD ₹350 | Sat 02 Jan, Sun 03 Jan |
 | Dune: Part Three | Cinepolis: DSL Virtue Mall Uppal, Hyderabad | 2D | (no label) | EXECUTIVE ₹295, NORMAL ₹295, VIP ₹354 | Sat 02 Jan, Sun 03 Jan |
-| Dune: Part Three | Cinepolis: TNR North City, Suchitra, Hyderabad | 2D | 2K LASER DOLBY 7.1 | EXECUTIVE ₹150, EXECUTIVE ₹295, VIP ₹350, VIP ₹354 | Sat 02 Jan, Sun 03 Jan |
+| Dune: Part Three | Cinepolis: TNR North City, Suchitra, Hyderabad | 2D | 2K LASER DOLBY 7.1 | EXECUTIVE ₹150, EXECUTIVE ₹295, VIP ₹350, VIP ₹354 | Sat 02 Jan, Sun 03 Jan, Mon 04 Jan, Tue 05 Jan, Wed 06 Jan |
 | Dune: Part Three | INOX: GSM Mall, Hyderabad | 2D | (no label) | EXECUTIVE ₹149, EXECUTIVE ₹199, EXECUTIVE ₹295, ROYAL ₹249, ROYAL ₹299, ROYAL ₹354 | Sat 02 Jan, Sun 03 Jan |
 | Dune: Part Three | INOX: Odeon 4K, LASER, ATMOS, DTS-X: RTC X Roads | 2D | ATMOS | CLASSIC ROWS ₹149, PRIME ROWS ₹199, RECLINER ROWS ₹299 | Sat 02 Jan, Sun 03 Jan |
 | Dune: Part Three | INOX: Sattva Necklace Mall, Kavadiguda | 2D | Atmos | Executive ₹199, Executive ₹295, Royal ₹299, Royal ₹354 | Sat 02 Jan, Sun 03 Jan |
