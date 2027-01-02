@@ -38,7 +38,8 @@
   },
   "Avengers: Doomsday | AMB Cinemas: Gachibowli | 2D | VIP SCREEN": {
    "dates": [
-    "2027-01-02"
+    "2027-01-02",
+    "2027-01-03"
    ],
    "seats": [
     "PLATINUM ₹350"
@@ -161,7 +162,9 @@
   "Avengers: Doomsday | Cinepolis: TNR North City, Suchitra, Hyderabad | MS INFVSN 3D | 2K LASER DOLBY 7.1": {
    "dates": [
     "2027-01-02",
-    "2027-01-03"
+    "2027-01-03",
+    "2027-01-05",
+    "2027-01-06"
    ],
    "seats": [
     "EXECUTIVE ₹345",
@@ -300,7 +303,9 @@
    "dates": [
     "2027-01-02",
     "2027-01-03",
-    "2027-01-04"
+    "2027-01-04",
+    "2027-01-05",
+    "2027-01-06"
    ],
    "seats": [
     "3D CLASSIC ₹345",
@@ -491,6 +496,7 @@
   "Avengers: Doomsday | Prasads Multiplex: Hyderabad | HDR By Barco | PCX HDR by BARCO": {
    "dates": [
     "2027-01-04",
+    "2027-01-05",
     "2027-01-06"
    ],
    "seats": [
@@ -776,7 +782,8 @@
   "Dune: Part Three | Prasads Multiplex: Hyderabad | HDR By Barco | PCX HDR by BARCO": {
    "dates": [
     "2027-01-04",
-    "2027-01-05"
+    "2027-01-05",
+    "2027-01-06"
    ],
    "seats": [
     "EXECUTIVE ₹295"
@@ -1199,6 +1206,14 @@
   "ET00439706|AMBH|20270102|124936": {
    "open": true,
    "what": "[AMB Gachibowli] Avengers: Doomsday · AMB Cinemas: Gachibowli · Sat 02 Jan 07:20 PM · 2D · VIP SCREEN"
+  },
+  "ET00439706|AMBH|20270103|124987": {
+   "open": true,
+   "what": "[AMB Gachibowli] Avengers: Doomsday · AMB Cinemas: Gachibowli · Sun 03 Jan 07:20 PM · 2D · VIP SCREEN"
+  },
+  "ET00439706|AMBH|20270103|125015": {
+   "open": true,
+   "what": "[AMB Gachibowli] Avengers: Doomsday · AMB Cinemas: Gachibowli · Sun 03 Jan 10:30 PM · 2D · VIP SCREEN"
   },
   "ET00439706|PRHN|20261219|259350": {
    "open": true,
@@ -3124,6 +3139,10 @@
    "open": true,
    "what": "[Prasads] Dune: Part Three · Prasads Multiplex: Hyderabad · Tue 05 Jan 07:50 PM · HDR By Barco · PCX HDR by BARCO"
   },
+  "ET00526390|PRHN|20270106|260999": {
+   "open": true,
+   "what": "[Prasads] Dune: Part Three · Prasads Multiplex: Hyderabad · Wed 06 Jan 07:50 PM · HDR By Barco · PCX HDR by BARCO"
+  },
   "ET00526396|PRHN|20261219|259413": {
    "open": false,
    "what": "[Prasads] Avengers: Doomsday · Prasads Multiplex: Hyderabad · Sat 19 Dec 11:30 AM · HDR By Barco · PCX HDR by BARCO"
@@ -3239,6 +3258,14 @@
   "ET00526396|PRHN|20270104|260946": {
    "open": true,
    "what": "[Prasads] Avengers: Doomsday · Prasads Multiplex: Hyderabad · Mon 04 Jan 10:50 PM · HDR By Barco · PCX HDR by BARCO"
+  },
+  "ET00526396|PRHN|20270105|260977": {
+   "open": true,
+   "what": "[Prasads] Avengers: Doomsday · Prasads Multiplex: Hyderabad · Tue 05 Jan 02:35 PM · HDR By Barco · PCX HDR by BARCO"
+  },
+  "ET00526396|PRHN|20270105|260980": {
+   "open": true,
+   "what": "[Prasads] Avengers: Doomsday · Prasads Multiplex: Hyderabad · Tue 05 Jan 10:50 PM · HDR By Barco · PCX HDR by BARCO"
   },
   "ET00526396|PRHN|20270106|260997": {
    "open": true,
