@@ -3,7 +3,10 @@
   "Avengers: Doomsday | AAA Cinemas: Ameerpet | 2D | LASER DOLBY DIGITAL 7.1": {
    "dates": [
     "2027-01-02",
-    "2027-01-03"
+    "2027-01-03",
+    "2027-01-04",
+    "2027-01-05",
+    "2027-01-06"
    ],
    "seats": [
     "GOLD ₹295",
@@ -40,7 +43,8 @@
    "dates": [
     "2027-01-02",
     "2027-01-03",
-    "2027-01-04"
+    "2027-01-04",
+    "2027-01-05"
    ],
    "seats": [
     "PLATINUM ₹350"
@@ -81,7 +85,10 @@
   "Avengers: Doomsday | ART CINEMAS: Vanasthalipuram | 2D | 4K ": {
    "dates": [
     "2027-01-02",
-    "2027-01-03"
+    "2027-01-03",
+    "2027-01-04",
+    "2027-01-05",
+    "2027-01-06"
    ],
    "seats": [
     "GOLD ₹295",
@@ -91,7 +98,11 @@
   "Avengers: Doomsday | Aparna Cinemas: Nallagandla | 2D | 4K DOLBY 7.1": {
    "dates": [
     "2027-01-02",
-    "2027-01-03"
+    "2027-01-03",
+    "2027-01-04",
+    "2027-01-05",
+    "2027-01-06",
+    "2027-01-07"
    ],
    "seats": [
     "EXECUTIVE ₹295",
@@ -101,7 +112,11 @@
   "Avengers: Doomsday | Aparna Cinemas: Nallagandla | 2D | VIP SCREEN": {
    "dates": [
     "2027-01-02",
-    "2027-01-03"
+    "2027-01-03",
+    "2027-01-04",
+    "2027-01-05",
+    "2027-01-06",
+    "2027-01-07"
    ],
    "seats": [
     "GOLD ₹350"
@@ -121,7 +136,11 @@
   "Avengers: Doomsday | Aparna Cinemas: Shamshabad | 2D | VIP SCREEN": {
    "dates": [
     "2027-01-02",
-    "2027-01-03"
+    "2027-01-03",
+    "2027-01-04",
+    "2027-01-05",
+    "2027-01-06",
+    "2027-01-07"
    ],
    "seats": [
     "GOLD ₹350"
@@ -245,12 +264,20 @@
   "Avengers: Doomsday | INOX: SMR Vinay Metro Mall, Dolby ATMOS: Miyapur | 2D | (no label)": {
    "dates": [
     "2027-01-02",
-    "2027-01-03"
+    "2027-01-03",
+    "2027-01-04",
+    "2027-01-05",
+    "2027-01-06"
    ],
    "seats": [
+    "CLASSIC ROWS ₹149",
+    "CLASSIC ROWS ₹249",
     "CLASSIC ROWS ₹295",
+    "PRIME PLUS ROWS ₹149",
     "PRIME PLUS ROWS ₹295",
+    "PRIME ROWS ₹149",
     "PRIME ROWS ₹295",
+    "RECLINER ROWS ₹249",
     "RECLINER ROWS ₹354"
    ]
   },
@@ -403,9 +430,11 @@
   "Avengers: Doomsday | PVR: Central Mall, Panjagutta | MS INFVSN 2D | (no label)": {
    "dates": [
     "2027-01-02",
-    "2027-01-03"
+    "2027-01-03",
+    "2027-01-06"
    ],
    "seats": [
+    "CLASSIC ₹249",
     "CLASSIC ₹295"
    ]
   },
@@ -540,7 +569,8 @@
   "Dune: Part Three | ALLU Cinemas: Kokapet | DOLBY CINEMA 2D | DOLBY CINEMA": {
    "dates": [
     "2027-01-02",
-    "2027-01-03"
+    "2027-01-03",
+    "2027-01-04"
    ],
    "seats": [
     "DIRECTOR CHOICE ₹350",
@@ -553,7 +583,8 @@
    "dates": [
     "2027-01-02",
     "2027-01-03",
-    "2027-01-04"
+    "2027-01-04",
+    "2027-01-05"
    ],
    "seats": [
     "GOLD ₹295",
@@ -564,7 +595,10 @@
   "Dune: Part Three | ART CINEMAS: Vanasthalipuram | 2D | 4K ": {
    "dates": [
     "2027-01-02",
-    "2027-01-03"
+    "2027-01-03",
+    "2027-01-04",
+    "2027-01-05",
+    "2027-01-06"
    ],
    "seats": [
     "GOLD ₹200",
@@ -576,7 +610,11 @@
   "Dune: Part Three | Aparna Cinemas: Nallagandla | 2D | VIP SCREEN": {
    "dates": [
     "2027-01-02",
-    "2027-01-03"
+    "2027-01-03",
+    "2027-01-04",
+    "2027-01-05",
+    "2027-01-06",
+    "2027-01-07"
    ],
    "seats": [
     "GOLD ₹350"
@@ -585,11 +623,17 @@
   "Dune: Part Three | Cinepolis: DSL Virtue Mall Uppal, Hyderabad | 2D | (no label)": {
    "dates": [
     "2027-01-02",
-    "2027-01-03"
+    "2027-01-03",
+    "2027-01-04",
+    "2027-01-05",
+    "2027-01-06"
    ],
    "seats": [
+    "EXECUTIVE ₹105",
     "EXECUTIVE ₹295",
+    "NORMAL ₹105",
     "NORMAL ₹295",
+    "VIP ₹250",
     "VIP ₹354"
    ]
   },
@@ -611,15 +655,31 @@
   "Dune: Part Three | INOX: GSM Mall, Hyderabad | 2D | (no label)": {
    "dates": [
     "2027-01-02",
-    "2027-01-03"
+    "2027-01-03",
+    "2027-01-04",
+    "2027-01-05",
+    "2027-01-06"
    ],
    "seats": [
+    "EXECUTIVE ₹105",
     "EXECUTIVE ₹149",
     "EXECUTIVE ₹199",
     "EXECUTIVE ₹295",
     "ROYAL ₹249",
+    "ROYAL ₹250",
     "ROYAL ₹299",
     "ROYAL ₹354"
+   ]
+  },
+  "Dune: Part Three | INOX: Odeon 4K, LASER, ATMOS, DTS-X: RTC X Roads | 2D | (no label)": {
+   "dates": [
+    "2027-01-04",
+    "2027-01-05",
+    "2027-01-06"
+   ],
+   "seats": [
+    "PRIME ROWS ₹105",
+    "PRIME ROWS ₹149"
    ]
   },
   "Dune: Part Three | INOX: Odeon 4K, LASER, ATMOS, DTS-X: RTC X Roads | 2D | ATMOS": {
@@ -636,11 +696,17 @@
   "Dune: Part Three | INOX: Sattva Necklace Mall, Kavadiguda | 2D | Atmos": {
    "dates": [
     "2027-01-02",
-    "2027-01-03"
+    "2027-01-03",
+    "2027-01-04",
+    "2027-01-05",
+    "2027-01-06"
    ],
    "seats": [
+    "Executive ₹105",
+    "Executive ₹149",
     "Executive ₹199",
     "Executive ₹295",
+    "Royal ₹249",
     "Royal ₹299",
     "Royal ₹354"
    ]
@@ -648,12 +714,17 @@
   "Dune: Part Three | PVR ICON: Hitech, Madhapur, Hyderabad | 2D | (no label)": {
    "dates": [
     "2027-01-02",
-    "2027-01-03"
+    "2027-01-03",
+    "2027-01-04",
+    "2027-01-05",
+    "2027-01-06"
    ],
    "seats": [
+    "CLASSIC ₹105",
     "CLASSIC ₹149",
     "CLASSIC ₹199",
     "CLASSIC ₹295",
+    "RECLINER ₹249",
     "RECLINER ₹299",
     "RECLINER ₹354"
    ]
@@ -661,13 +732,18 @@
   "Dune: Part Three | PVR Lakeshore PXL 4K Laser ATMOS DTS-X Y Junction | 2D | (no label)": {
    "dates": [
     "2027-01-02",
-    "2027-01-03"
+    "2027-01-03",
+    "2027-01-04",
+    "2027-01-05",
+    "2027-01-06"
    ],
    "seats": [
+    "CLASSIC ROWS ₹105",
     "CLASSIC ROWS ₹149",
     "CLASSIC ROWS ₹199",
     "CLASSIC ROWS ₹295",
     "LOUNGER ROWS ₹354",
+    "PRIME ROWS ₹105",
     "PRIME ROWS ₹149",
     "PRIME ROWS ₹199",
     "PRIME ROWS ₹295",
@@ -677,7 +753,10 @@
   "Dune: Part Three | PVR Superplex Inorbit: LUXE, PXL, 4DX: Cyberabad | 2D | LUXE": {
    "dates": [
     "2027-01-02",
-    "2027-01-03"
+    "2027-01-03",
+    "2027-01-04",
+    "2027-01-05",
+    "2027-01-06"
    ],
    "seats": [
     "ROYAL ROWS ₹500",
@@ -699,9 +778,13 @@
   "Dune: Part Three | PVR: Atrium Gachibowli, Hyderabad | 2D | ATMOS": {
    "dates": [
     "2027-01-02",
-    "2027-01-03"
+    "2027-01-03",
+    "2027-01-04",
+    "2027-01-05",
+    "2027-01-06"
    ],
    "seats": [
+    "CLASSIC ₹105",
     "CLASSIC ₹149",
     "CLASSIC ₹199",
     "CLASSIC ₹295",
@@ -713,9 +796,13 @@
   "Dune: Part Three | PVR: Irrum Manzil, Hyderabad | 2D | (no label)": {
    "dates": [
     "2027-01-02",
-    "2027-01-03"
+    "2027-01-03",
+    "2027-01-04",
+    "2027-01-05",
+    "2027-01-06"
    ],
    "seats": [
+    "CLASSIC ₹105",
     "CLASSIC ₹149",
     "CLASSIC ₹199",
     "CLASSIC ₹295",
@@ -736,9 +823,13 @@
   "Dune: Part Three | PVR: Musarambagh, Hyderabad | 2D | (no label)": {
    "dates": [
     "2027-01-02",
-    "2027-01-03"
+    "2027-01-03",
+    "2027-01-04",
+    "2027-01-05",
+    "2027-01-06"
    ],
    "seats": [
+    "CLASSIC ₹105",
     "CLASSIC ₹149",
     "CLASSIC ₹199",
     "CLASSIC ₹295",
@@ -748,9 +839,13 @@
   "Dune: Part Three | PVR: Next Galleria Mall, Panjagutta | 2D | (no label)": {
    "dates": [
     "2027-01-02",
-    "2027-01-03"
+    "2027-01-03",
+    "2027-01-04",
+    "2027-01-05",
+    "2027-01-06"
    ],
    "seats": [
+    "CLASSIC ₹105",
     "CLASSIC ₹149",
     "CLASSIC ₹199",
     "CLASSIC ₹295",
@@ -760,13 +855,18 @@
   "Dune: Part Three | PVR: Nexus Mall Kukatpally, Hyderabad | 2D | (no label)": {
    "dates": [
     "2027-01-02",
-    "2027-01-03"
+    "2027-01-03",
+    "2027-01-04",
+    "2027-01-05",
+    "2027-01-06"
    ],
    "seats": [
+    "CLASSIC ₹105",
     "CLASSIC ₹149",
     "CLASSIC ₹199",
     "CLASSIC ₹295",
     "RECLINER ₹249",
+    "RECLINER ₹250",
     "RECLINER ₹299",
     "RECLINER ₹354"
    ]
@@ -824,6 +924,24 @@
    "type": "2D",
    "web_name": "avengers-doomsday"
   },
+  "ET00439706|20270105": {
+   "language": "English",
+   "movie": "Avengers: Doomsday",
+   "type": "2D",
+   "web_name": "avengers-doomsday"
+  },
+  "ET00439706|20270106": {
+   "language": "English",
+   "movie": "Avengers: Doomsday",
+   "type": "2D",
+   "web_name": "avengers-doomsday"
+  },
+  "ET00439706|20270107": {
+   "language": "English",
+   "movie": "Avengers: Doomsday",
+   "type": "2D",
+   "web_name": "avengers-doomsday"
+  },
   "ET00491771|20270102": {
    "language": "English",
    "movie": "Dune: Part Three",
@@ -854,6 +972,12 @@
    "type": "2D",
    "web_name": "dune-part-three"
   },
+  "ET00491771|20270107": {
+   "language": "English",
+   "movie": "Dune: Part Three",
+   "type": "2D",
+   "web_name": "dune-part-three"
+  },
   "ET00526287|20270102": {
    "language": "English",
    "movie": "Avengers: Doomsday",
@@ -873,6 +997,12 @@
    "web_name": "avengers-doomsday-ms-infinity-vision-2d"
   },
   "ET00526287|20270105": {
+   "language": "English",
+   "movie": "Avengers: Doomsday",
+   "type": "MS INFVSN 2D",
+   "web_name": "avengers-doomsday-ms-infinity-vision-2d"
+  },
+  "ET00526287|20270106": {
    "language": "English",
    "movie": "Avengers: Doomsday",
    "type": "MS INFVSN 2D",
@@ -1011,6 +1141,12 @@
    "web_name": "dune-part-three-dolby-cinema-2d"
   },
   "ET00526401|20270103": {
+   "language": "English",
+   "movie": "Dune: Part Three",
+   "type": "DOLBY CINEMA 2D",
+   "web_name": "dune-part-three-dolby-cinema-2d"
+  },
+  "ET00526401|20270104": {
    "language": "English",
    "movie": "Dune: Part Three",
    "type": "DOLBY CINEMA 2D",
@@ -1249,6 +1385,14 @@
   "ET00439706|AMBH|20270104|125040": {
    "open": true,
    "what": "[AMB Gachibowli] Avengers: Doomsday · AMB Cinemas: Gachibowli · Mon 04 Jan 10:30 PM · 2D · VIP SCREEN"
+  },
+  "ET00439706|AMBH|20270105|125084": {
+   "open": true,
+   "what": "[AMB Gachibowli] Avengers: Doomsday · AMB Cinemas: Gachibowli · Tue 05 Jan 07:25 PM · 2D · VIP SCREEN"
+  },
+  "ET00439706|AMBH|20270105|125085": {
+   "open": true,
+   "what": "[AMB Gachibowli] Avengers: Doomsday · AMB Cinemas: Gachibowli · Tue 05 Jan 10:30 PM · 2D · VIP SCREEN"
   },
   "ET00439706|PRHN|20261219|259350": {
    "open": true,
@@ -1609,6 +1753,10 @@
   "ET00491771|AMBH|20270104|125048": {
    "open": true,
    "what": "[AMB Gachibowli] Dune: Part Three · AMB Cinemas: Gachibowli · Mon 04 Jan 04:35 PM · 2D · BARCO FLAGSHIP  DOLBY ATMOS"
+  },
+  "ET00491771|AMBH|20270105|125079": {
+   "open": true,
+   "what": "[AMB Gachibowli] Dune: Part Three · AMB Cinemas: Gachibowli · Tue 05 Jan 04:35 PM · 2D · BARCO FLAGSHIP  DOLBY ATMOS"
   },
   "ET00491771|PRHN|20261219|259425": {
    "open": true,
@@ -3405,6 +3553,10 @@
   "ET00526401|ALUC|20270103|8577": {
    "open": true,
    "what": "[Allu Cinemas] Dune: Part Three · ALLU Cinemas: Kokapet · Sun 03 Jan 04:10 PM · DOLBY CINEMA 2D · DOLBY CINEMA"
+  },
+  "ET00526401|ALUC|20270104|8626": {
+   "open": true,
+   "what": "[Allu Cinemas] Dune: Part Three · ALLU Cinemas: Kokapet · Mon 04 Jan 04:35 PM · DOLBY CINEMA 2D · DOLBY CINEMA"
   }
  }
 }
